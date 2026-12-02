@@ -857,6 +857,21 @@
         "Martin Casado",
         "Podcast"
       ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Latent Space: Cristina Cordova (Linear COO) on steering a startup to enterprise success and the pivot into AI",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_linear_says_issue_tracking_is_dead_cristina_cordova_coo",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350?i=1000803024910",
+      "datePublished": "2026-11-19",
+      "keywords": [
+        "Business",
+        "Startup",
+        "AI",
+        "Linear",
+        "Cristina Cordova",
+        "Podcast"
+      ]
     }
   ]
 }

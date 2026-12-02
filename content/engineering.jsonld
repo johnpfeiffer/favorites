@@ -2404,6 +2404,20 @@
         "Thierry de Pauw",
         "Video"
       ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Linear Digressions: Procella - YouTube's super-system for analytics data storage",
+      "url": "https://soundcloud.com/linear-digressions/procella-youtubes-super-system-for-analytics-data-storage-1",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/procella-youtubes-super-system-for-analytics-data-storage/id941219323?i=1000482794820",
+      "datePublished": "2019-10-21",
+      "keywords": [
+        "Engineering",
+        "Data Engineering",
+        "Databases",
+        "YouTube",
+        "Podcast"
+      ]
     }
   ]
 }
