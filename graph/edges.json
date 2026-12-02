@@ -1779,6 +1779,21 @@
       "source": "6B32C1D0-16A8-4845-B65B-6510DC9D95E0",
       "target": "87F3F7E3-4D6E-4C37-9F30-B8A9C968B433",
       "type": "Previous_Employee_of"
+    },
+    {
+      "source": "C96264E4-C6E8-412C-8BBF-64FD04BBF9F1",
+      "target": "7F1906A3-5B15-4F10-A9EE-99BF74A5507B",
+      "type": "Current_Employee_of"
+    },
+    {
+      "source": "C96264E4-C6E8-412C-8BBF-64FD04BBF9F1",
+      "target": "1BD40B6C-0014-4CC6-8F92-3410DC5A5C0D",
+      "type": "Previous_Employee_of"
+    },
+    {
+      "source": "C96264E4-C6E8-412C-8BBF-64FD04BBF9F1",
+      "target": "DBD24B0A-C8C4-495C-B856-B690453A8E95",
+      "type": "Previous_Employee_of"
     }
   ]
 }
