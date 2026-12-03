@@ -839,6 +839,11 @@
       "source": "16EB9DB7-4FF7-43AC-96DB-DF198A235DA2",
       "target": "ABF87056-80F0-44D6-ACEC-D077031B641D",
       "type": "Is_a_Company"
+    },
+    {
+      "source": "F51B3587-0DD4-4F94-B2DB-EBE4C3CFA261",
+      "target": "ABF87056-80F0-44D6-ACEC-D077031B641D",
+      "type": "Is_a_Company"
     }
   ]
 }

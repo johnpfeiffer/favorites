@@ -1121,6 +1121,36 @@
         "Lada Kesseler",
         "Article"
       ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Agentic Conversations: Dave Nunez (Falconer) - Why Stripe cut 500,000 internal docs down to 5,000 (less-is-more documentation for agentic context)",
+      "url": "https://home.mlops.community/public/videos/why-stripe-cut-500000-internal-docs-down-to-5000",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/agentic-conversations-formally-mlops-community/id1505372978?i=1000801637091",
+      "datePublished": "2026-11-13",
+      "keywords": [
+        "AI",
+        "Agents",
+        "Documentation",
+        "Context Engineering",
+        "Stripe",
+        "Dave Nunez",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "name": "Uber: Designing MCP Gateway (Uber's MCP management platform)",
+      "url": "https://www.uber.com/us/en/blog/designing-mcp-gateway/",
+      "archivedAt": "https://web.archive.org/web/20261105193259/https://www.uber.com/us/en/blog/designing-mcp-gateway/",
+      "datePublished": "2026-10-01",
+      "keywords": [
+        "AI",
+        "MCP",
+        "Agents",
+        "Uber",
+        "Blog"
+      ]
     }
   ]
 }

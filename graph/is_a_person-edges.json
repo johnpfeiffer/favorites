@@ -1479,6 +1479,16 @@
       "source": "B5617E78-BD24-4024-A238-6921A677F2D3",
       "target": "B82DE2C3-1545-46AF-803D-B9A68E8901DC",
       "type": "Is_a_Person"
+    },
+    {
+      "source": "C96264E4-C6E8-412C-8BBF-64FD04BBF9F1",
+      "target": "B82DE2C3-1545-46AF-803D-B9A68E8901DC",
+      "type": "Is_a_Person"
+    },
+    {
+      "source": "17B23028-C687-4964-8176-197BE35B2821",
+      "target": "B82DE2C3-1545-46AF-803D-B9A68E8901DC",
+      "type": "Is_a_Person"
     }
   ]
 }
