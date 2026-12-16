@@ -1794,6 +1794,31 @@
       "source": "C96264E4-C6E8-412C-8BBF-64FD04BBF9F1",
       "target": "DBD24B0A-C8C4-495C-B856-B690453A8E95",
       "type": "Previous_Employee_of"
+    },
+    {
+      "source": "EBD29CE2-D490-40D8-84C3-AB28360F9B5B",
+      "target": "916159B2-4ACD-4C45-AD95-7FC96EB9E56F",
+      "type": "Founder_of"
+    },
+    {
+      "source": "969D3A01-8BC5-457F-BDB1-4A68FA2EBF80",
+      "target": "FFD6A183-D636-4BB1-85CD-383DE089F285",
+      "type": "Founder_of"
+    },
+    {
+      "source": "19ACDC75-B7C5-4888-97F0-825FA93F6A9D",
+      "target": "BC47D7D0-A439-4BDD-9103-B8E2A368E9E7",
+      "type": "Founder_of"
+    },
+    {
+      "source": "B8E9CF77-7FC6-419D-9DFD-91AC39D06A43",
+      "target": "31108BF8-FC8E-464B-9D1F-22B996941E5E",
+      "type": "Founder_of"
+    },
+    {
+      "source": "5C01AC8C-331A-4634-8A84-657D87EAB0EB",
+      "target": "31108BF8-FC8E-464B-9D1F-22B996941E5E",
+      "type": "Founder_of"
     }
   ]
 }

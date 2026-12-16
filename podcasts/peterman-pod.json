@@ -5,8 +5,33 @@
   "feedUrl": "https://anchor.fm/s/106346b90/podcast/rss",
   "homeUrl": "https://www.developing.dev",
   "canonicalPattern": "https://www.developing.dev/p/<slug>",
-  "episodeCount": 75,
+  "episodeCount": 80,
   "episodes": [
+    {
+      "title": "How To Be A Great Engineer In The AI Era | Mitchell Hashimoto",
+      "published": "2026-12-14",
+      "url": "https://podcasters.spotify.com/pod/show/peterman-pod/episodes/How-To-Be-A-Great-Engineer-In-The-AI-Era--Mitchell-Hashimoto-e3u44bv"
+    },
+    {
+      "title": "Head of Model Training: A Primer On Key Concepts In AI Research | Charlie O’Neill",
+      "published": "2026-12-07",
+      "url": "https://podcasters.spotify.com/pod/show/peterman-pod/episodes/Head-of-Model-Training-A-Primer-On-Key-Concepts-In-AI-Research--Charlie-ONeill-e3tjp3e"
+    },
+    {
+      "title": "Ex-OpenAI Eng Lead: Building Sora, IG’s Algorithm, Career Growth & Promos",
+      "published": "2026-11-30",
+      "url": "https://podcasters.spotify.com/pod/show/peterman-pod/episodes/Ex-OpenAI-Eng-Lead-Building-Sora--IGs-Algorithm--Career-Growth--Promos-e3t6aaf"
+    },
+    {
+      "title": "Alan Kay: Steve Jobs, Xerox PARC, Marijuana",
+      "published": "2026-11-23",
+      "url": "https://podcasters.spotify.com/pod/show/peterman-pod/episodes/Alan-Kay-Steve-Jobs--Xerox-PARC--Marijuana-e3so6cn"
+    },
+    {
+      "title": "How Two First-Timers Created the World’s Most Popular Processor | Steve Furber",
+      "published": "2026-11-16",
+      "url": "https://podcasters.spotify.com/pod/show/peterman-pod/episodes/How-Two-First-Timers-Created-the-Worlds-Most-Popular-Processor--Steve-Furber-e3scsu2"
+    },
     {
       "title": "Nobel Prize Winner: AI’s Impact On Drug Discovery And Biology | Venki Ramakrishnan",
       "published": "2026-11-09",

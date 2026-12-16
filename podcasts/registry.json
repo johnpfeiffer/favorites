@@ -216,6 +216,15 @@
       "homeUrl": "https://www.youtube.com/@NoPriorsPodcast",
       "canonicalPattern": "https://www.youtube.com/watch?v=<video-id>",
       "notes": "Megaphone feed (~177 items) has no per-item <link> and the show has no episode web pages, so the canonical we store is the official YouTube upload (channel @NoPriorsPodcast, same-day as the feed pubDate; titles there are prefixed 'No Priors Ep. <n> |'). Match feed title to YouTube upload via search; the YouTube oEmbed endpoint works even though youtube.com pages 429 curl."
+    },
+    {
+      "slug": "latent-space",
+      "name": "Latent Space: The AI Engineer Podcast",
+      "appleId": 1674008350,
+      "feedUrl": "https://podcast.latent.space/feed.xml",
+      "homeUrl": "https://latent.space",
+      "canonicalPattern": "https://latent.space/p/<slug>",
+      "notes": "Feed item links point at the episode webpage on latent.space or the lspace.beehiiv.com podcast mirror; use the supplied episode page as canonical and keep the Apple episode URL as archivedAt."
     }
   ]
 }

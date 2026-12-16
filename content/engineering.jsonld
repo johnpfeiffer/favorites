@@ -2419,6 +2419,22 @@
         "YouTube",
         "Podcast"
       ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Peterman Pod: Great Terminals and How To Be A Great Engineer In The AI Era (Mitchell Hashimoto)",
+      "url": "https://www.developing.dev/p/e079-mitchell-hashimoto",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835?i=1000807410798",
+      "datePublished": "2026-12-14",
+      "keywords": [
+        "Engineering",
+        "AI",
+        "Coding",
+        "Agents",
+        "Ghostty",
+        "Mitchell Hashimoto",
+        "Podcast"
+      ]
     }
   ]
 }
