@@ -1151,6 +1151,55 @@
         "Uber",
         "Blog"
       ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Latent Space: How Harbor Became the Standard for AI Agent Evals (Alex Shaw, Manifest)",
+      "url": "https://latent.space/p/harbor/",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350?i=1000807724534",
+      "datePublished": "2026-12-15",
+      "keywords": [
+        "AI",
+        "Agents",
+        "Evals",
+        "Harbor",
+        "Alex Shaw",
+        "Manifest",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Peterman Pod: Head of Model Training - A Primer On Key Concepts In AI Research (Charlie O’Neill)",
+      "url": "https://www.developing.dev/p/e078-charlie-oneill",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835?i=1000806159069",
+      "datePublished": "2026-12-07",
+      "keywords": [
+        "AI",
+        "Machine Learning",
+        "LLM",
+        "Model Training",
+        "Charlie O’Neill",
+        "Baseten",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Latent Space: Inside Artificial Analysis v5 - How the AI Leaderboard Got Rebuilt (Micah Hill-Smith and George Cameron)",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350?i=1000805747727",
+      "datePublished": "2026-12-04",
+      "keywords": [
+        "AI",
+        "Agents",
+        "Evals",
+        "Benchmarks",
+        "Artificial Analysis",
+        "Micah Hill-Smith",
+        "George Cameron",
+        "Podcast"
+      ]
     }
   ]
 }

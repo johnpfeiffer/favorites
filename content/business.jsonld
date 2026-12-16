@@ -872,6 +872,24 @@
         "Cristina Cordova",
         "Podcast"
       ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Latent Space: Inside Ode with Anthropic's $1.5B AI Services Bet - Forward Deployed Engineering (Eddie Siegel and Hugh Wimberly)",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350?i=1000805757926",
+      "datePublished": "2026-12-04",
+      "keywords": [
+        "Business",
+        "AI",
+        "Forward Deployed Engineering",
+        "AI Services",
+        "Ode",
+        "Anthropic",
+        "Eddie Siegel",
+        "Hugh Wimberly",
+        "Podcast"
+      ]
     }
   ]
 }
