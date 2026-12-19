@@ -7,6 +7,8 @@ description: Add or reclassify links in content/*.jsonld with verified metadata 
 
 Add or reclassify links in `content/*.jsonld` (schema.org ItemList storage) so they pass `./validate-json.sh`, dedupe cleanly against `./count-urls.sh` and `fav lint`, and match the user's curation intent.
 
+For every new link, including single additions and imports, use [Favorites Title](../favorites-title/SKILL.md) after verifying the source and before writing `name`. Reuse evidence collected during metadata and placement checks.
+
 For category-only work, use [Placement](#placement) and [Checks before committing](#checks-before-committing). Do not refresh dates, URLs, podcast indexes, or graph relationships just because an entry changes files.
 
 ## Batch order
@@ -18,7 +20,7 @@ For multi-link batches, run the cheapest, most-eliminating steps first — local
 3. `tools/fav/fav date` (network) to identify and date the survivors. Then re-run `fav dedupe` on each *resolved canonical* before writing: a stored entry may already carry that URL under a name your query words missed, and catching the collision here is cheaper than at round-trip or lint time (one "new" SE Radio episode turned out to be stored already under a differently worded name with no Apple mirror).
 4. `tools/fav/fav check` on the canonical candidates.
 5. `tools/fav/fav wayback` last — it is the slowest and flakiest step (8s delays), and only survivors need alternates.
-6. Tags and placement → write entries → round-trip `fav dedupe` on the new canonicals and any submitted alternate forms (each new entry must come back `url-match`; a hit on an *older* index means you just wrote a duplicate — count-urls.sh catches the same class, but dedupe shows the colliding record and proves the new entries load) → `fav lint` + validators → graph → finalize the PR.
+6. Choose each display name with `favorites-title` → tags and placement → write entries → round-trip `fav dedupe` on the new canonicals and any submitted alternate forms (each new entry must come back `url-match`; a hit on an *older* index means you just wrote a duplicate — count-urls.sh catches the same class, but dedupe shows the colliding record and proves the new entries load) → `fav lint` + validators → graph → finalize the PR.
 
 Batch N URLs per tool invocation (one process, one content-file load). The early draft PR (see PR section) captures intent before any of this work.
 
@@ -51,11 +53,8 @@ Storage is schema.org JSON-LD: each `content/<category>.jsonld` is an `ItemList`
 - When the original link is defunct (dead site, error page, or redirect to unrelated content), make the archive.org snapshot the canonical `url` and omit the bare broken original from `archivedAt` (the snapshot URL already embeds it); if a *different* working copy exists (podcast mirror, moved canonical), that goes in `archivedAt`. Flag the defunct link in the PR body.
 - Media type is a capitalized keyword, conventionally last in the array, and `@type` derives from it (mapping above). The complete set in use: `Podcast`, `Blog`, `Article`, `Video`, `Book`, `Paper`.
 - First keyword is the file's category (`AI`, `Business`, `Engineering`, `History`, `People`). Person/source keywords exist (e.g. `Manager Tools`, `Charity Majors`, `Leslie Lamport`).
-- Names often carry a source prefix (`Manager Tools: ...`, `Honeycomb: ...`) or are descriptive (`Leslie Lamport interviewed about ...`). Match nearby entries.
-- Sanitize stored names; they are searchable metadata, not verbatim transcriptions. Drop double quotes rather than JSON-escaping them (store `Russ Laraway Shares Why The Big 3 Are ...`, never `\"The Big 3\"`), and write `and` for `&` (`Layoffs, Interviewing and Career Growth`, `CircleCI and MongoDB`). Apply after resolving the source page's title, and keep its wording otherwise intact.
-- The UI auto-appends the entry's year from `datePublished`, so don't add year parentheticals like `(1982 lecture)` to names.
-- Hacker News threads use the prefix `HN Discussion: <headline>` and conventionally carry no media-type keyword.
-- If the requester includes shorthand notes about a link, use them: they capture why the link matters. Enrich the name with that nuance when the source page's title doesn't convey it (paraphrase, don't copy verbatim), and let the notes steer tags and placement.
+- Let `favorites-title` decide whether to keep, enrich, or rewrite the source headline. Apply its attribution and punctuation rules to the curated `name`. Keep publisher titles in the podcast indexes unchanged.
+- Use the requester's shorthand to guide the name, tags, and placement. Hacker News threads conventionally carry no media-type keyword.
 - An entry can be framed as a `Book` even when the canonical URL is the author's companion article about it: name and keywords reflect the book, `datePublished` is the book's release date, and the framing is noted in the PR body.
 
 ## Placement
@@ -107,7 +106,7 @@ Use these as contrast cases, not speaker- or show-wide rules: Booch's UML retros
 
 Canonical URL and `archivedAt` work stays here. Before trusting a URL, verify the live page still serves the expected content. Run `tools/fav/fav check <url>...` first: it follows the redirect chain (flagging cross-host hops), extracts `<title>` and `rel=canonical`/`og:url` (catching moved domains), and classifies the response (`ok` / `bot-block-suspect` / `forbidden` / `not-found` / `server-error`). When the original link is defunct (a 301 redirect to unrelated content, an error page, or a JS-heavy page that renders blank), use the Wayback snapshot as the canonical `url`, leave the bare broken original out of `archivedAt` (the snapshot URL already contains it; store only working copies there), and flag it in the PR.
 
-Distinguish bot-blocking from defunct. A 403 or a Cloudflare "Attention Required" page (NYT, Medium, hbr.org, and nsa.gov all bot-block curl) usually means the site is alive but refusing non-browser clients — retry with FetchUrl or a browser user-agent, and keep the original as canonical (paywalled-but-live stays canonical too; the Wayback snapshot goes in `archivedAt`). A few sites (e.g. mckinsey.com) reject this environment at the TLS/network layer entirely; use FetchUrl for those. Only flip fields when the content is actually gone: 404, dead or parked domain, redirect to unrelated content. When a link 404s, first web-search the article title for a moved canonical on the same site (publishers re-slug posts, and shows rebrand — e.g. an art19 show moved to omny.fm); use the moved URL as canonical if it serves the content, and only apply the defunct flip if the moved URL is dead too. If a slug now serves a retitled version of the same article, keep the URL and reflect the current page title (the submitter's framing can survive as a parenthetical).
+Distinguish bot-blocking from defunct. A 403 or a Cloudflare "Attention Required" page (NYT, Medium, hbr.org, and nsa.gov all bot-block curl) usually means the site is alive but refusing non-browser clients — retry with FetchUrl or a browser user-agent, and keep the original as canonical (paywalled-but-live stays canonical too; the Wayback snapshot goes in `archivedAt`). A few sites (e.g. mckinsey.com) reject this environment at the TLS/network layer entirely; use FetchUrl for those. Only flip fields when the content is actually gone: 404, dead or parked domain, redirect to unrelated content. When a link 404s, first web-search the article title for a moved canonical on the same site (publishers re-slug posts, and shows rebrand — e.g. an art19 show moved to omny.fm); use the moved URL as canonical if it serves the content, and only apply the defunct flip if the moved URL is dead too. If a slug now serves a retitled version of the same article, keep the URL and use the current page title as evidence for `favorites-title`.
 
 The Wayback APIs occasionally return 503s for long stretches. Retry once or twice, then omit the unverified alternates rather than guessing, note the outage in the PR body, and backfill later. When the API does cooperate, add the latest 200 capture as `archivedAt` even for healthy live links — sites rot eventually. Confirm the capture loads and shows the content (a snapshotted error page is archaeology, not a working copy).
 
@@ -162,7 +161,7 @@ Tag generously within the established patterns: an interview or talk earns a per
 
 ## Importing old-format exports
 
-When the requester pastes records from an older export (`{"url", "title", "type", "tags"}` with string-valued tags), convert each record to the current schema: `type` becomes the trailing media-type tag, `tags` strings map onto the existing vocabulary (e.g. `Software Engineering` → `Engineering`, `History/Computing` → `History` plus specific tags), and titles get normalized to the title conventions above (fix submitter typos, e.g. "crockford" → Cockcroft). Every imported entry still goes through the full metadata sleuthing — don't trust the export's dates, which it usually lacks anyway.
+When the requester pastes records from an older export (`{"url", "title", "type", "tags"}` with string-valued tags), convert each record to the current schema: `type` becomes the trailing media-type tag, `tags` strings map onto the existing vocabulary (e.g. `Software Engineering` → `Engineering`, `History/Computing` → `History` plus specific tags), and each submitted `title` is a draft for `favorites-title` (verify spellings such as Adrian Cockcroft against the source). Every imported entry still goes through the full metadata sleuthing — don't trust the export's dates, which it usually lacks anyway.
 
 ## Graph
 
@@ -188,7 +187,7 @@ Adding a link often surfaces pre-existing issues: invalid JSON, duplicate URLs, 
 
 ## PR
 
-Branch off latest `main` (`git checkout main && git pull --ff-only && git checkout -b <branch>`), commit with a short lowercase message, push, and open a PR with `gh pr create --base main`. The PR body should include a table of added links (URL, published date, file, tags) and notes on date sources and placement reasoning.
+Branch off latest `main` (`git checkout main && git pull --ff-only && git checkout -b <branch>`), commit with a short lowercase message, push, and open a PR with `gh pr create --base main`. The PR body should include a table of added links (final `name`, URL, published date, file, tags) and notes on date sources and placement reasoning.
 
 Open the PR early as a draft when the requester wants the intent captured up front (or when a batch will take a while): create the branch, `git commit --allow-empty` a marker commit, push, and `gh pr create --draft --base main` with a body that records the intent — the submitted links with the requester's annotations, the planned handling per link, and a checklist (dedupe → resolve → tags/placement → graph → validators, per the Batch order section). Push real commits as they land, and replace the intent section with the final evidence tables before marking the PR ready for review.
 
