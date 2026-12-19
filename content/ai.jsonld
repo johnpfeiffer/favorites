@@ -112,7 +112,7 @@
     },
     {
       "@type": "VideoObject",
-      "name": "AI Engineer: How to Build AI Agents that Actually Work (Patrick Dougherty)",
+      "name": "How to Build AI Agents that Actually Work (Patrick Dougherty)",
       "url": "https://youtube.com/watch?v=7MiFIhlkBoE&list=PLcfpQ4tk2k0VetQVGT1EqTbcr-qcgbfFs&index=4&pp=iAQB",
       "datePublished": "2025-02-22",
       "keywords": [
@@ -659,7 +659,7 @@
     },
     {
       "@type": "VideoObject",
-      "name": "AI Engineer: Building Closed-Loop Evals for a Multimodal Agent at Scale (Soumya Gupta and Jai Chopra, Uber)",
+      "name": "Building Closed-Loop Evals for a Multimodal Agent at Scale (Soumya Gupta and Jai Chopra, Uber)",
       "url": "https://www.youtube.com/watch?v=31GUkCBD-Uc",
       "archivedAt": "https://web.archive.org/web/20260807155947/https://www.youtube.com/watch?v=31GUkCBD-Uc",
       "datePublished": "2026-07-24",
@@ -938,7 +938,7 @@
     },
     {
       "@type": "VideoObject",
-      "name": "AI Engineer: Stop Telling Agents How — Dan Barrett, Raymond Weitekamp and Jose Montes de Oca on OpenProse",
+      "name": "Stop Telling Agents How — Dan Barrett, Raymond Weitekamp and Jose Montes de Oca on OpenProse",
       "url": "https://www.youtube.com/watch?v=7T-gldvgfpo",
       "datePublished": "2026-10-18",
       "keywords": [
