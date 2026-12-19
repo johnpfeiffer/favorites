@@ -1524,6 +1524,16 @@
       "source": "5C01AC8C-331A-4634-8A84-657D87EAB0EB",
       "target": "B82DE2C3-1545-46AF-803D-B9A68E8901DC",
       "type": "Is_a_Person"
+    },
+    {
+      "source": "EDFC4960-BBAB-476B-87CA-771473DCB84E",
+      "target": "B82DE2C3-1545-46AF-803D-B9A68E8901DC",
+      "type": "Is_a_Person"
+    },
+    {
+      "source": "35E26D23-D7FB-45C9-9094-DA8C1AA19780",
+      "target": "B82DE2C3-1545-46AF-803D-B9A68E8901DC",
+      "type": "Is_a_Person"
     }
   ]
 }
