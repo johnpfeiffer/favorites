@@ -31,7 +31,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Lex Fridman: Gustav Soderstrom on AI in Spotify Music",
+      "name": "Lex Fridman: Gustav Soderstrom (Spotify Chief R&D Officer) on AI in music",
       "url": "https://lexfridman.com/gustav-soderstrom/",
       "datePublished": "2019-07-29",
       "keywords": [
@@ -42,7 +42,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Biography of Demis Hassabis co-founder of DeepMind",
+      "name": "Tech Brew Ride Home: The Life of Demis Hassabis (DeepMind co-founder)",
       "url": "https://youtube.com/watch?v=QnpPY5ubgPU",
       "datePublished": "2026-04-03",
       "keywords": [
@@ -53,7 +53,7 @@
     },
     {
       "@type": "VideoObject",
-      "name": "Karpathy high level summary explaining Large Language Models aka LLMs",
+      "name": "Andrej Karpathy: Intro to Large Language Models (1-hour high-level explainer)",
       "url": "https://m.youtube.com/watch?v=zjkBMFhNj_g",
       "datePublished": "2023-11-22",
       "keywords": [
@@ -65,7 +65,7 @@
     },
     {
       "@type": "Article",
-      "name": "Shanahan: stochastic token generation - deanthropomorphize the illusion",
+      "name": "Murray Shanahan: Talking about Large Language Models - deanthropomorphizing stochastic token generation",
       "url": "https://dl.acm.org/doi/pdf/10.1145/3624724",
       "datePublished": "2024-01-25",
       "keywords": [
@@ -76,7 +76,7 @@
     },
     {
       "@type": "Article",
-      "name": "Apple AI researchers question OpenAI's claims about o1's reasoning capabilities - not logical",
+      "name": "The Decoder: Apple's GSM-Symbolic study questions OpenAI's o1 reasoning claims",
       "url": "https://the-decoder.com/apple-ai-researchers-question-openais-claims-about-o1s-reasoning-capabilities/",
       "datePublished": "2024-10-12",
       "keywords": [
@@ -87,7 +87,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Invest Like the Best: 2024-03 Aravind Srinivas (founder of Perplexity) on Building an Answer Engine",
+      "name": "Invest Like the Best: Aravind Srinivas (founder of Perplexity) on Building an Answer Engine",
       "url": "https://colossus.com/episode/srinivas-building-an-answer-engine/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/invest-like-the-best-with-patrick-oshaughnessy/id1154105909?i=1000648050144",
       "datePublished": "2024-03-05",
@@ -112,7 +112,7 @@
     },
     {
       "@type": "VideoObject",
-      "name": "AI engineer Patrick Dougherty with Practical tips on AI Agents in Production",
+      "name": "AI Engineer: How to Build AI Agents that Actually Work (Patrick Dougherty)",
       "url": "https://youtube.com/watch?v=7MiFIhlkBoE&list=PLcfpQ4tk2k0VetQVGT1EqTbcr-qcgbfFs&index=4&pp=iAQB",
       "datePublished": "2025-02-22",
       "keywords": [
@@ -123,7 +123,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "No Priors How AI changes the economy with Cloudfare CEO Matthew Prince",
+      "name": "No Priors: How AI changes the economy with Cloudflare CEO Matthew Prince",
       "url": "https://www.youtube.com/watch?v=ZttW75ys0BQ&list=PLMKa0PxGwad7jf8hwwX8w5FHitXZ1L_h1&index=10",
       "datePublished": "2025-08-07",
       "keywords": [
@@ -135,7 +135,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Could AI Datacenter Spending Blow Up The Economy? With Paul Kedrosky",
+      "name": "Tech Brew Ride Home: Could AI Datacenter Spending Blow Up The Economy? With Paul Kedrosky",
       "url": "https://www.youtube.com/watch?v=t_ey5z30gf0",
       "archivedAt": "https://podcasts.apple.com/us/podcast/tech-brew-ride-home/id1355212895?i=1000721311400",
       "datePublished": "2025-08-06",
@@ -148,7 +148,7 @@
     },
     {
       "@type": "Article",
-      "name": "How Carta pragmatically ramped up using AI agents by solving internal business needs",
+      "name": "First Round: The Dynamic Context Problem - Inside Carta's Internal Agents",
       "url": "https://www.firstround.com/ai/carta",
       "datePublished": "2025-07-22",
       "keywords": [
@@ -161,7 +161,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Creator of Redis (antirez) explains: judicious use of tools (llm) for maximum coding impact",
+      "name": "antirez (Redis creator): Coding with LLMs in the summer of 2025 (an update) - judicious tool use for maximum coding impact",
       "url": "https://antirez.com/news/154",
       "datePublished": "2025-07-20",
       "keywords": [
@@ -172,7 +172,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "A clever approach to using agents by combining models (sort of MoE at agent runtime)",
+      "name": "XBOW: Alloy Agents - Scaling Autonomous Vulnerability Detection (combining models, sort of MoE at agent runtime)",
       "url": "https://xbow.com/blog/alloy-agents/",
       "archivedAt": "https://web.archive.org/web/20260819000435/https://xbow.com/blog/alloy-agents",
       "datePublished": "2025-07-17",
@@ -185,7 +185,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Pragmatic coders are getting utility from LLMs by Thomas Ptacek",
+      "name": "Thomas Ptacek (Fly): My AI Skeptic Friends Are All Nuts - pragmatic coders are getting utility from LLMs",
       "url": "https://fly.io/blog/youre-all-nuts/",
       "archivedAt": "https://web.archive.org/web/20260902071741/https://fly.io/blog/youre-all-nuts/",
       "datePublished": "2025-06-02",
@@ -236,7 +236,7 @@
     },
     {
       "@type": "Article",
-      "name": "Inference optimization using speculative decoding - spending more infra and inference to guess at probabilistic tokens",
+      "name": "Google Research: Looking back at speculative decoding - spending extra inference compute to guess probabilistic tokens",
       "url": "https://research.google/blog/looking-back-at-speculative-decoding/",
       "datePublished": "2024-12-06",
       "keywords": [
@@ -249,7 +249,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio interviews Sahaj Garg CTO of wispr.ai on low latency voice AI",
+      "name": "SE Radio 703: Sahaj Garg (CTO, wispr.ai) on low latency voice AI",
       "url": "https://se-radio.net/2026/01/se-radio-703-sahaj-garg-on-low-latency-ai/",
       "datePublished": "2026-01-14",
       "keywords": [
@@ -275,7 +275,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Simply manage your context - like not leaving debug logs on in prod",
+      "name": "HumanLayer: Context-Efficient Backpressure for Coding Agents - manage context like not leaving debug logs on in prod",
       "url": "https://www.humanlayer.dev/blog/context-efficient-backpressure",
       "datePublished": "2025-12-09",
       "keywords": [
@@ -312,7 +312,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Agents are Just While Loops with Hamza Tahir (ZenML)",
+      "name": "Agentic Conversations: Agents are Just While Loops with Hamza Tahir (ZenML)",
       "url": "https://podcasts.apple.com/us/podcast/agents-are-just-while-loops/id1505372978?i=1000767970107",
       "datePublished": "2026-05-15",
       "keywords": [
@@ -338,7 +338,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Invest Like the Best: Dylan Patel - The Infinite Demand for Tokens, Claude Mythos, and Supply Constraints",
+      "name": "Invest Like the Best: Dylan Patel (founder of SemiAnalysis) - The Infinite Demand for Tokens, Claude Mythos, and Supply Constraints",
       "url": "https://colossus.com/episode/supply-demand-of-tokens/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/invest-like-the-best-with-patrick-oshaughnessy/id1154105909?i=1000763216172",
       "datePublished": "2026-04-23",
@@ -406,7 +406,7 @@
     },
     {
       "@type": "Article",
-      "name": "Modern-Day Oracles or Bullshit Machines (Bergstrom & West): Lesson 1 - Autocomplete in Overdrive",
+      "name": "Modern-Day Oracles or Bullshit Machines (Bergstrom and West): Lesson 1 - Autocomplete in Overdrive",
       "url": "https://thebullshitmachines.com/lesson-1-autocomplete-in-overdrive/index.html",
       "archivedAt": "https://web.archive.org/web/20260726121651/https://thebullshitmachines.com/lesson-1-autocomplete-in-overdrive/index.html",
       "datePublished": "2025-02-05",
@@ -543,7 +543,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Lenny's Podcast: The future of AI in software development with Inbal Shani",
+      "name": "Lenny's Podcast: The future of AI in software development with Inbal Shani (GitHub CPO)",
       "url": "https://www.lennysnewsletter.com/p/the-future-of-ai-in-software-development",
       "archivedAt": "https://podcasts.apple.com/us/podcast/lennys-podcast-product-career-growth/id1627920305?i=1000637179313",
       "datePublished": "2023-12-01",
@@ -659,7 +659,7 @@
     },
     {
       "@type": "VideoObject",
-      "name": "AI Engineer: Building Closed-Loop Evals for a Multimodal Agent at Scale (Soumya Gupta & Jai Chopra, Uber)",
+      "name": "AI Engineer: Building Closed-Loop Evals for a Multimodal Agent at Scale (Soumya Gupta and Jai Chopra, Uber)",
       "url": "https://www.youtube.com/watch?v=31GUkCBD-Uc",
       "archivedAt": "https://web.archive.org/web/20260807155947/https://www.youtube.com/watch?v=31GUkCBD-Uc",
       "datePublished": "2026-07-24",
@@ -675,7 +675,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "ELC: How Box Builds AI Agents, Redefines Technical Vision, and Balances Speed with Security w/ Ben Kus #230",
+      "name": "ELC 230: How Box Builds AI Agents, Redefines Technical Vision, and Balances Speed with Security (Ben Kus)",
       "url": "https://sfelc.com/podcasts/how-box-builds-ai-agents-redefines-technical-vision-and-balances-speed-with-security-ben-kus-box",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000723614270",
       "datePublished": "2025-08-26",
