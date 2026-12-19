@@ -1,6 +1,6 @@
 # Episode lookup
 
-Stop once the exact episode, canonical and original release are verified. Keep feed titles intact.
+Stop once the exact episode, canonical and original release are verified. Keep feed titles intact. Each `episodes[]` record in the [generated index](../../../../podcasts/peterman-pod.json) has `title`, `published` and `url` (nullable strings in the [Go model](../../../../tools/fav/podcast.go)).
 
 1. Run `tools/fav/fav podcast lookup --show <slug> <keyword>` or search `podcasts/<slug>.json`. Compare guest, topic, show and date. Episode numbers, slugs and mirror headlines can drift. Inspect `canonicalPattern` and `notes` in `podcasts/registry.json`. Prefer the publisher's specific episode page over a player or show homepage.
 2. For Apple `/id<showId>?i=<trackId>` run `tools/fav/fav date <apple-url>`. Match the track ID exactly. A bare track lookup fails. From a video or transcript verify the show spelling and ID via `itunes.apple.com/search?term=<show>&entity=podcast`, then match `trackName`, `releaseDate` and `trackViewUrl` in `itunes.apple.com/lookup?id=<showId>&entity=podcastEpisode&limit=200`.

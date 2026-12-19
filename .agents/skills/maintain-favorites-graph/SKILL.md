@@ -33,7 +33,7 @@ Write each applicable classification once, directed to the single matching class
 
 ## Write and verify
 
-1. Inspect `graph/entities.json` (`entities` with `id` and `name`), `graph/edges.json` and `graph/is_a_{person,company,tag}-edges.json`. Edge files contain `edges` with `source` and `target` UUIDs and `type`. Keep classifications in their respective files and relationships in `edges.json`.
+1. Inspect `graph/entities.json` (`entities` with `id` and `name`), `graph/edges.json` and `graph/is_a_{person,company,tag}-edges.json`. Edge files contain `edges` with `source` and `target` UUIDs and `type`. Keep classifications in their respective files and relationships in `edges.json`. See [graph examples](references/records.md) for exact shapes.
 2. Run `tools/fav/fav graph add-edge --dry-run "Source" Type "Target"` with the intended triples, then rerun without `--dry-run`. See [CLI examples](../../../tools/fav/README.md#fav-graph-add-edge). Mint uppercase UUID4s only for new entities. For removals edit JSON narrowly, preserving unrelated data and IDs. Remove newly isolated nodes except admitted subject companies. Propose a migration before extending fields or edge types.
 3. Run `python3 .agents/skills/maintain-favorites-graph/scripts/validate_graph.py .` from the repo root. Check the diff for intended changes only. About one batch in ten, verify append-only additions by eye and cross-check a bio candidate directly with Wikidata.
 4. Report validation, entity and edge counts by type, canonicalizations, removals, uncertain or omitted candidates, tooling discrepancies and time-sensitive employment evidence.

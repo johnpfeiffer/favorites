@@ -36,7 +36,7 @@ For close calls see [reviewed examples](references/placement.md). Ask about genu
 
 ## Entry schema
 
-Append to `itemListElement` in `content/<lowercase-category>.jsonld`. Include `name`, `url`, `datePublished` (ISO day or explicit `null`), `keywords` and `@type`. Include `archivedAt` only for a verified alternate or an explicitly requested reference page.
+Append to `itemListElement` in the schema.org `ItemList` at `content/<lowercase-category>.jsonld`. See the [JSON-LD example](references/entry.md) for the exact shape. Include `name`, `url`, `datePublished` (ISO day or explicit `null`), `keywords` and `@type`. Include `archivedAt` only for a verified alternate or an explicitly requested reference page.
 
 - Order keywords as category, topics, relevant people and companies, media last. Reuse exact vocabulary across files. Add a new tag only for an established pattern with no suitable match. Include interview subjects and central companies. HN discussions normally omit media.
 - Map media to `@type`. `Podcast → PodcastEpisode`, `Blog → BlogPosting`, `Video → VideoObject`, `Paper → ScholarlyArticle`. Keep `Book` and `Article` as spelled. Existing `TechArticle` maps to itself, though lint recognizes only the six standard media tags. Default to `Article`. Resolve competing types by `Book > BlogPosting > Article`. Combine independent types in keyword order as an array.
