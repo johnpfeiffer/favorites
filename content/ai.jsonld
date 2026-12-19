@@ -42,7 +42,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Tech Brew Ride Home: The Life of Demis Hassabis (DeepMind co-founder)",
+      "name": "The Life of Demis Hassabis (DeepMind co-founder)",
       "url": "https://youtube.com/watch?v=QnpPY5ubgPU",
       "datePublished": "2026-04-03",
       "keywords": [
@@ -135,7 +135,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Tech Brew Ride Home: Could AI Datacenter Spending Blow Up The Economy? With Paul Kedrosky",
+      "name": "Could AI Datacenter Spending Blow Up The Economy? With Paul Kedrosky",
       "url": "https://www.youtube.com/watch?v=t_ey5z30gf0",
       "archivedAt": "https://podcasts.apple.com/us/podcast/tech-brew-ride-home/id1355212895?i=1000721311400",
       "datePublished": "2025-08-06",
