@@ -1200,6 +1200,22 @@
         "George Cameron",
         "Podcast"
       ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Latent Space: The Inference Engineering Masterclass - Philip Kiely and Ali Taha (Baseten)",
+      "url": "https://latent.space/p/inference-eng/",
+      "archivedAt": "https://web.archive.org/web/20261219064700/https://latent.space/p/inference-eng/",
+      "datePublished": "2026-08-03",
+      "keywords": [
+        "AI",
+        "Inference",
+        "LLM",
+        "Baseten",
+        "Philip Kiely",
+        "Ali Taha",
+        "Podcast"
+      ]
     }
   ]
 }
