@@ -5,6 +5,14 @@ description: Add new links to Favorites, review placement, or move selected JSON
 
 # Add or reclassify a favorite
 
+Help readers find, choose and revisit a worthwhile resource. Judge new entries in this order.
+
+1. **Destination.** The link must open the intended work. If identity or access remains unresolved after recovery, hold that entry and report why. A successful HTTP response alone is insufficient.
+2. **Title.** Readers can tell what they will learn and whose perspective they will get.
+3. **Tags.** Readers can find this item beside relevant resources, even across categories.
+4. **Backup.** Seek a verified second route to the same work. Report missing coverage without blocking a valid original.
+5. **Context.** Verify the original date, key people and organizations where possible. Leave uncertainty explicit. Never guess to fill a field.
+
 For **category reviews**, jump to [Placement](#placement). Run [checks and PR](#checks-and-pr) only for edits. For **additions**, follow the steps below. Run commands from the repo root. `fav` means `tools/fav/fav`. Build if missing with `(cd tools/fav && go build -o fav .)`.
 
 Start edits on a fresh branch from latest `main`. For long work or when requested, open a draft early with submitted links, notes and planned checks. Replace it with findings before marking ready.
@@ -14,9 +22,9 @@ Start edits on a fresh branch from latest `main`. For long work or when requeste
 1. **Dedupe locally first.** Send one line per link to `fav dedupe` on stdin. Include distinctive name words after podcast/video URLs to catch other mirrors. Inspect matches against both `url` and `archivedAt` and within the submission. Skip confirmed duplicates and report them. Stop if none remain.
 2. **Identify the work and date it.** Use [resolve-published-date](../resolve-published-date/SKILL.md). For episodes, prefer the show's own episode page and keep the submitted Apple link as the alternate.
 3. **Verify the destination.** Repeat dedupe for resolved canonicals and skip confirmed matches. Run `fav check` and confirm the actual work. For moves, blocks, missing pages or broken alternates use [URL recovery](references/urls.md). Deduplicate any changed destination again.
-4. **Find a working alternate** if the slot is free. Run `fav wayback --mode latest` on surviving URLs last. Check the capture serves the work. Omit unverified alternates. Batch URLs per command.
+4. **Find a working alternate** if the slot is free. Run `fav wayback --mode latest` on surviving URLs last. Verify every alternate, including mirrors, serves the same work. Omit unverified alternates. Batch URLs per command.
 5. **Curate each name** with [favorites-title](../favorites-title/SKILL.md) using the same source evidence and requester notes. Choose [placement](#placement), then [write the entry](#entry-schema).
-6. **Verify and connect.** Re-run `fav dedupe` on new URLs and submitted mirrors. Expect `url-match` or `archivedAt-match` against the new record, never an older index. Run content checks, then apply [maintain-favorites-graph](../maintain-favorites-graph/SKILL.md) to new entries in a separate commit on the same branch.
+6. **Verify and connect.** Re-run `fav dedupe` on new URLs and stored alternates. Expect `url-match` or `archivedAt-match` against the new record, never an older index. Run content checks, then apply [maintain-favorites-graph](../maintain-favorites-graph/SKILL.md) to new entries in a separate commit on the same branch.
 
 ## Placement
 
@@ -48,4 +56,4 @@ Run `tools/fav/fav lint`, `./validate-json.sh` and `./count-urls.sh`. Fix new er
 
 Spot-check about one result per ten links against the raw source. Report discrepancies and anomalies in the PR and reply. Isolate verified corrections in their own commit. Ask before ambiguous, destructive or unverifiable changes such as deletion or tag merges.
 
-For completed edits use short lowercase commits. Push and open or update the PR against `main`. Include final name, URL, date and evidence, file, tags and placement rationale per addition, plus skips, unresolved issues and check results. For moves list old and new categories and reasons. If the previous branch was merged, carry follow-ups onto fresh `main` in a new PR.
+For completed edits use short lowercase commits. Push and open or update the PR against `main`. Include final name, URL, backup status, date and evidence, file, tags and placement rationale per addition, plus skips, unresolved issues and check results. For moves list old and new categories and reasons. If the previous branch was merged, carry follow-ups onto fresh `main` in a new PR.

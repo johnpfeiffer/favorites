@@ -5,13 +5,15 @@ description: Audit, design or refactor agent skills and SKILL.md libraries for c
 
 # How to organize and refactor skills
 
-Preserve the decisions and actions users rely on. Minimize what the agent must read to make the next correct decision. If asked for review only, report findings without editing.
+Help agents make the right decision with the least necessary context. Preserve outcomes and constraints first, then reduce reading and tool cost. If asked for review only, report findings without editing.
 
-## 1. Map the work before cutting
+## 1. Define success before cutting
+
+Start the target skill with who benefits and what they should accomplish. Rank observable success criteria by user value. Separate blockers from best-effort enrichment and state what to do when evidence is missing. Keep this ranking independent of execution order. For example, deduplication can run first because it is cheap while reaching the right resource matters most.
 
 - Identify the target skills, callers, linked resources, scripts, applicable repo instructions and runtime. Read recent corrections and real requests. Check the live schema and CLI before trusting prose.
 - Record the existing trigger, inputs, outputs, stop conditions, permissions, evidence requirements, side effects and checks. For each requested retirement, name the adjacent behavior to keep. Preserve other behavior by default.
-- Pick representative cases and expected outcomes **before** editing. Save the baseline and note the files each path needs. Prioritize costly mistakes and frequently loaded instructions.
+- Pick representative cases and expected outcomes **before** editing. Save the baseline and note the files each path needs. Give each critical outcome a check, including a case that passes structural validation but fails the user’s goal.
 
 ## 2. Choose a structure per decision
 
@@ -29,7 +31,7 @@ Combine locally. A workflow can call a table at a fork and principles for a judg
 - Give each decision one authoritative owner. Keep the caller's handoff short and explicit. Split a sibling skill when it has a distinct trigger and reusable outcome. Keep a rare branch in a reference if it serves only the parent.
 - **Structured output:** Link the authoritative schema and a minimal valid example. Require deterministic validation before handoff. Keep judgment and exceptions in prose. If no formal schema exists, preserve the embedded contract, point to the reader or validator and flag unchecked rules. Never remove the only example just to shorten a skill.
 - **Discovery:** Choose a specific name. Describe the job, trigger and nearest exclusion. Check overlap with siblings. Preserve working invocation names or update every caller.
-- **Core:** Lead with scope, shortcuts and the first decision. Keep required checks and safety constraints visible before the affected action. Put completion criteria where work ends.
+- **Core:** Follow the purpose and priorities with scope, shortcuts and the first decision. Keep required checks and safety constraints visible before the affected action. Put completion criteria where work ends.
 - **On demand:** Link directly to optional examples, edge cases and recovery procedures at the point of use. Say when to open each file. Avoid chains of references. Moving text that every run still reads saves little.
 - **Executable work:** Reuse tested tools for repeatable mechanics. Document inputs, output interpretation and failure handling. Keep judgment in prose. Remove stale counts, historical narration, boilerplate and duplicate commands. Preserve exceptions that change an outcome.
 
