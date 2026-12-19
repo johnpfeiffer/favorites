@@ -5,7 +5,7 @@ description: Choose or review the curated JSON-LD name for a Favorites link duri
 
 # Favorites Title
 
-**With tags hidden, can a reader tell what they'll learn, whose perspective they're getting and why this link stands out?** Make it easy to recognize again months later.
+**With tags hidden, can a reader tell what they'll learn, whose perspective they're getting and why this link stands out?** Could another episode use this title unchanged? If so, name what sets this one apart. Read just the opening after the source. Move the distinguishing detail forward if buried.
 
 1. **Verify the work.** Match the canonical page, byline or episode ID and read enough text, chapters or transcript to confirm the subject. Distinguish originals, recaps, transcripts and discussions. Mirrors can have different headlines. Resolve identity conflicts first. When evidence is thin keep verified wording and flag gaps separately.
 2. **Lead with the reason to click.** Translate curator shorthand into the decision, mechanism, result or open question. Name the insight when supported. A memorable aside can earn a phrase without becoming the whole promise. Keep scope and numbers accurate. Attribute predictions and contested claims. Preserve explicitly requested personal observations as curator notes. Never invent opinions or access advice.

@@ -23,6 +23,6 @@ Review `triage.tsv` and `results.json` in that directory. Check coverage against
 | DNS failure | Confirm twice with serial checks. |
 | 404/410 or unrelated destination | Verify the rendered page and search for a move before declaring loss. |
 
-Compare `finalUrl` and `canonical` with the saved work. Ignore misleading homepage canonicals on client-rendered apps and rewritten Wayback canonicals. Distinguish working moves, dead originals retained for provenance, bad alternates and missing works. Verify suspicious redirects manually.
+Compare `finalUrl` and `canonical` with the saved work. Ignore misleading homepage canonicals on client-rendered apps and rewritten Wayback canonicals. Distinguish working moves, dead originals retained for provenance, bad alternates and missing works. Verify suspicious redirects manually. For clusters of errors, check for [audit-induced failures](../add-favorite/references/urls.md#bulk-checks).
 
 Report counts by class, confirmed failures, moves, false positives, exclusions and unresolved retries. For requested repairs use [URL recovery](../add-favorite/references/urls.md) and [checks](../add-favorite/SKILL.md#checks-and-pr). Keep bulk repairs separate from new-link PRs.

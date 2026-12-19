@@ -13,7 +13,7 @@ Use **initial distribution**. Prefer the original event, airing or edition over 
 | Live talk, panel, lecture or its transcript | Event date from program or recording. If unavailable, identify upload date as a fallback. |
 | Interview on audio and video, transcript or rerun | Original podcast release. For Apple canonicals use wide release over paid early access. For feed or mirror resolution use [episode lookup](references/episodes.md). |
 | Book or paper | Original publication, journal issue or conference. Check the artifact, publisher or library record. |
-| Article or post | Original byline or first publication line. Check chronology against events described. |
+| Article or post | Original byline or first publication line. Check chronology. A migration can restamp a decade-old essay. A postmortem cannot predate its outage. |
 
 ## Gather evidence only as needed
 
@@ -21,4 +21,4 @@ Use **initial distribution**. Prefer the original event, airing or edition over 
 2. Prefer a date printed on the work over metadata. Check JSON-LD `datePublished`, `dateCreated`, `article:published_time` and relevant `time` elements against the byline. Exclude sidebars, update stamps, file creation times and archive banners. On Medium, distrust conflicting epoch and Open Graph values. For YouTube, search the video ID if blocked. oEmbed identifies the video but gives no date.
 3. For blocked pages follow [URL recovery](../add-favorite/references/urls.md) and inspect the saved HTML. For academic work match Crossref title and DOI, then read `issued.date-parts`. For ACM Queue the DOI suffix must match the article ID. Check publisher, MARC or issue records for missing months. A bestseller debut may support a release month.
 4. For versioned work inspect the source file's first commit. For an undated blog use the first matching HN submission month only as a disclosed estimate. An earliest Wayback capture establishes existence by that date, never publication.
-5. Report conflicts, reissues, upload lag and missing evidence in the PR. Spot-check roughly one in ten dates against the original source. For date-only work compare by URL and verify only requested `datePublished` fields changed. Run the [content checks](../add-favorite/SKILL.md#checks-and-pr).
+5. Report conflicts, reissues, upload lag and missing evidence in the PR. When filling missing dates, require an explicit JSON `"datePublished": null` at write time. Preserve living nulls and known dates unless correcting them by request. For date-only work compare by URL and verify only requested `datePublished` fields changed. Run the [content checks](../add-favorite/SKILL.md#checks-and-pr).

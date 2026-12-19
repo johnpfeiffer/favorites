@@ -13,6 +13,7 @@ Start the target skill with who benefits and what they should accomplish. Rank o
 
 - Identify the target skills, callers, linked resources, scripts, applicable repo instructions and runtime. Read recent corrections and real requests. Check the live schema and CLI before trusting prose.
 - Record the existing trigger, inputs, outputs, stop conditions, permissions, evidence requirements, side effects and checks. For each requested retirement, name the adjacent behavior to keep. Preserve other behavior by default.
+- **Preserve learned behavior.** Trace corrections to the failure or preference behind them. Keep the decision and its trigger together. Move useful incidents to references and turn repeatable failures into regression cases. A mandatory check hidden behind an optional branch can silently disappear.
 - Pick representative cases and expected outcomes **before** editing. Save the baseline and note the files each path needs. Give each critical outcome a check, including a case that passes structural validation but fails the user’s goal.
 
 ## 2. Choose a structure per decision
@@ -40,6 +41,6 @@ Combine locally. A workflow can call a table at a fork and principles for a judg
 1. Validate frontmatter, names, relative links, anchors, caller references, commands and script behavior against the target runtime. For structured output, test a valid example and an invalid variant. Report any invalid data the validator accepts. Check the diff for unintended edits.
 2. Test discovery with natural requests, including a near miss. Separately exercise the normal path, a shortcut or early exit, and a failure or ambiguity. Compare old and new results on identical inputs. Check required actions **and forbidden side effects**. Use fixtures or dry runs for writes. Record what was actually run.
 3. Compare instructions loaded for the same task, including required sibling skills and references. Count actual tokens when available. Otherwise use [measure.py](scripts/measure.py) on explicit file lists before and after. It counts unique-file characters, excluding runtime overhead. Report any estimates and separate them from observed usage.
-4. Fix regressions before claiming savings. Report removed scope, preserved behavior, measured change, tests and remaining gaps. Distinguish expected changes from accidental drift.
+4. Account for each substantive rule as retained, moved (where), automated (which check), superseded (by what) or retired (why). Group unchanged rules. Verify replacements catch the original failure using independent inputs. Fix unexplained losses before claiming savings. Report intentional changes, measurements, tests and gaps.
 
 For concrete tradeoffs and reusable test cases see [Favorites examples](references/favorites.md). For format rules, runtime differences or evaluation design consult [primary sources](references/sources.md).

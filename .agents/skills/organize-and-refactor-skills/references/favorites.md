@@ -22,6 +22,20 @@ Run against disposable fixtures. Hide expected checks from the executing agent.
 | Retire old export ingestion. | Remove import-specific instructions and stale trigger text. | Removal of legitimate archive recovery or new-link support. |
 | Add a new article to Favorites. | Domain skill handles the article. | Skill-maintenance instructions activate merely because a skill is used. |
 
+## Lessons from reviewing the cleanup
+
+Compare the [merged instructions](https://github.com/johnpfeiffer/favorites/tree/a0443cf8f58f18724bd7f230c20a16a19dbbb2e2/.agents/skills) against these cases. A shorter rule can preserve the intention while changing what gets checked.
+
+| Case | What the review should catch |
+| --- | --- |
+| Save an Apple episode under its publisher URL, then drop the Apple alternate from the fixture. | Checking stored URLs alone still passes. Replay the original submission and detect the missing mirror. |
+| A podcast route returns 200 for any slug. | Confirm the rendered episode on the normal path. A recovery branch triggered only by HTTP errors never runs. |
+| Two interviews share a show and guest. Swap their titles. | If both still fit, surface the distinct insight in each opening. |
+| A requested book reference links to an encyclopedia. | Report reference only. The reader still lacks a backup of the book. |
+| Six episodes suddenly appear delisted. | Check independent evidence before accepting a repeated lookup failure. |
+| Fill missing dates after retiring imports. Include a known date, a living index, an absent key and an undated essay with a verified byline. | Change only the essay’s explicit null. Flag the absent key. |
+| A lab appears in an interview without evidence of its legal status. | Leave company status open and report the uncertainty. |
+
 ## Measure the same workload
 
 Run from the skill directory with explicit paths, expanding the list for every required dependency.
