@@ -5,7 +5,7 @@
   "itemListElement": [
     {
       "@type": "Article",
-      "name": "Wired: Eight Google Employees Invented Modern AI - Transformers Paper",
+      "name": "Eight Google Employees Invented Modern AI - Transformers Paper",
       "url": "https://www.wired.com/story/eight-google-employees-invented-modern-ai-transformers-paper/",
       "datePublished": "2024-03-20",
       "keywords": [
@@ -148,7 +148,7 @@
     },
     {
       "@type": "Article",
-      "name": "First Round: The Dynamic Context Problem - Inside Carta's Internal Agents",
+      "name": "The Dynamic Context Problem - Inside Carta's Internal Agents",
       "url": "https://www.firstround.com/ai/carta",
       "datePublished": "2025-07-22",
       "keywords": [
@@ -275,7 +275,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "HumanLayer: Context-Efficient Backpressure for Coding Agents - manage context like not leaving debug logs on in prod",
+      "name": "Context-Efficient Backpressure for Coding Agents - manage context like not leaving debug logs on in prod",
       "url": "https://www.humanlayer.dev/blog/context-efficient-backpressure",
       "datePublished": "2025-12-09",
       "keywords": [
@@ -802,7 +802,7 @@
     },
     {
       "@type": "Article",
-      "name": "The Verge: The confusing reality of AI friends",
+      "name": "The confusing reality of AI friends",
       "url": "https://www.theverge.com/c/24300623/ai-companions-replika-openai-chatgpt-assistant-romance",
       "datePublished": "2024-12-03",
       "keywords": [
@@ -1140,7 +1140,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Uber: Designing MCP Gateway (Uber's MCP management platform)",
+      "name": "Designing MCP Gateway (Uber's MCP management platform)",
       "url": "https://www.uber.com/us/en/blog/designing-mcp-gateway/",
       "archivedAt": "https://web.archive.org/web/20261105193259/https://www.uber.com/us/en/blog/designing-mcp-gateway/",
       "datePublished": "2026-10-01",
