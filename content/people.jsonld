@@ -117,7 +117,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Go Time: Just About Managing (People)",
+      "name": "Just About Managing (People)",
       "url": "https://changelog.com/gotime/203",
       "datePublished": "2021-10-28",
       "keywords": [
@@ -285,7 +285,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Developing Leadership: The Art of Making Good Decisions",
+      "name": "The Art of Making Good Decisions",
       "url": "https://podcast.developingleadership.co/e/the-art-of-making-good-decisions/",
       "datePublished": "2021-08-10",
       "keywords": [
@@ -297,7 +297,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Developing Leadership: The Art of Making Good Decisions transcript",
+      "name": "The Art of Making Good Decisions transcript",
       "url": "https://web.archive.org/web/20240414011340/https://www.developingleadership.co/episode/episode-3-the-art-of-making-good-decisions#Transcript",
       "datePublished": "2021-08-10",
       "keywords": [
@@ -575,7 +575,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Developing Leadership: Let's Talk About OKRs",
+      "name": "Let's Talk About OKRs",
       "url": "https://podcast.developingleadership.co/e/episode-41-ok-let-s-talk-about-okrs/",
       "datePublished": "2023-03-21",
       "keywords": [
@@ -587,7 +587,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Developing Leadership: Let's Talk About OKRs transcript",
+      "name": "Let's Talk About OKRs transcript",
       "url": "https://web.archive.org/web/20240910081657/https://www.developingleadership.co/episode/lets-talk-about-okrs#Transcript",
       "datePublished": "2023-03-21",
       "keywords": [
@@ -924,7 +924,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Level Up Engineering: Interview with Michael Lopp (Rands)",
+      "name": "Interview with Michael Lopp (Rands)",
       "url": "https://www.apexlab.io/podcast/engineering-leadership/",
       "datePublished": "2020-07-08",
       "keywords": [
@@ -2494,7 +2494,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Managing Up Show: What If Meetings… Were Good, Actually?",
+      "name": "What If Meetings… Were Good, Actually?",
       "url": "https://www.managingup.show/episodes/what-if-meetings-were-good-actually",
       "archivedAt": "https://podcasts.apple.com/us/podcast/managing-up/id1412411569?i=1000642795296",
       "datePublished": "2024-01-24",
@@ -2999,7 +2999,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Peterman Pod: Retired Amazon VP Ethan Evans on how corporate politics work and how to win",
+      "name": "Retired Amazon VP Ethan Evans on how corporate politics work and how to win",
       "url": "https://www.developing.dev/p/amazon-vp-reveals-everything-hes",
       "archivedAt": "https://podcasts.apple.com/us/podcast/retired-amazon-vp-how-corporate-politics-work-and-how/id1777363835?i=1000758223897",
       "datePublished": "2026-03-30",
@@ -3416,7 +3416,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Managing Up Show: Personality Conflicts and the Us vs Them Mindset",
+      "name": "Personality Conflicts and the Us vs Them Mindset",
       "url": "https://www.managingup.show/episodes/overcoming-the-us-vs-them-mindset",
       "archivedAt": "https://podcasts.apple.com/us/podcast/managing-up/id1412411569?i=1000458005929",
       "datePublished": "2019-11-27",
@@ -3951,7 +3951,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Managing Up Show: CTO vs. VP Engineering - What's the Difference?",
+      "name": "CTO vs. VP Engineering - What's the Difference?",
       "url": "https://www.managingup.show/episodes/895bb722",
       "archivedAt": "https://podcasts.apple.com/us/podcast/managing-up/id1412411569?i=1000421871894",
       "datePublished": "2018-10-15",
