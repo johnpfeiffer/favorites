@@ -30,6 +30,10 @@ echo "== extracting URLs =="
 cat $GLOB \
   | jq -r '.itemListElement[]? | .url, (.archivedAt // empty)' \
   | sort -u > "$WORK/urls.txt"
+if [ ! -s "$WORK/urls.txt" ]; then
+  echo "FATAL: no URLs extracted from '$GLOB' (bad path, wrong directory or empty content?)" >&2
+  exit 1
+fi
 grep    'web\.archive\.org' "$WORK/urls.txt" > "$WORK/lane-b.txt" || true
 grep -v 'web\.archive\.org' "$WORK/urls.txt" | grep -E '^(https?://)?(www\.|m\.)?youtube\.com' > "$WORK/lane-c.txt" || true
 grep -v 'web\.archive\.org' "$WORK/urls.txt" | grep -vE '^(https?://)?(www\.|m\.)?youtube\.com' > "$WORK/lane-a.txt" || true
