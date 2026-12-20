@@ -11,7 +11,17 @@ The lookup uses [prior decisions](precedents.json) from the reviews below as sug
 | Different words serve the same search | [PR 91](https://github.com/johnpfeiffer/favorites/pull/91) consolidated `Career Development` into `Career` and `KPIs` and `Measurement` into `Metrics` for the reviewed items. Match the intended meaning before reusing a mapping. |
 | Related filters serve different searches | Keep `Recruiting` and `Hiring` distinct. `Interviewing` covers interview skills and process. A podcast interview alone does not qualify. Inspect both senses of `Networking` (computer networks and professional relationships) before proposing a split. |
 
-A keyword does not prove a relationship. For example, Stripe is the documentation case in the Dave Nunez episode. His affiliation with Falconer belongs in the title. Never infer employment at Stripe from the tag.
+## Company or credential?
+
+Try finishing “I’d send this to someone researching [company] because it explains how they [specific action].” Point to a passage or chapter that delivers on that promise. A lesson can transfer to other companies and still be worth finding under the company that learned it.
+
+| Work | Decision | Why |
+| --- | --- | --- |
+| [Dave Nunez on documentation](https://home.mlops.community/public/videos/why-stripe-cut-500000-internal-docs-down-to-5000) | Tag `Stripe`. Keep Falconer in the title. | The episode explains how Stripe narrowed roughly 500,000 internal documents to 5,000 worth maintaining. Falconer identifies the guest’s role at recording time. Never infer employment at Stripe from the tag. |
+| [Tobi Lütke on innovation](https://colossus.com/episode/building-islands-of-innovation/) | Tag `Shopify` even though the curated title omits it. | The chapter at 37:10 covers Shopify’s path from personal project to public company. A reader following Shopify gets a concrete story within a broader interview. |
+| [Emily Nakashima on becoming a VP](https://leaddev.com/career-development/reality-being-vp-engineering) | Keep Honeycomb in the title only. | The transition at Honeycomb sets up her advice about the VP role. The brief internal example gives context. A reader seeking a study of how Honeycomb runs engineering would get little detail. |
+
+For multiple employers, customers or competitors, repeat the test for each. If the only answer is “the guest worked there,” check [title guidance](../../favorites-title/SKILL.md#which-details-earn-their-place) for whether that credit helps. Use [graph evidence rules](../../maintain-favorites-graph/SKILL.md#decide-what-belongs) for employment claims.
 
 ## Shareable filters
 
