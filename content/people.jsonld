@@ -286,14 +286,15 @@
     {
       "@type": "PodcastEpisode",
       "name": "The Art of Making Good Decisions",
-      "url": "https://podcast.developingleadership.co/e/the-art-of-making-good-decisions/",
+      "url": "https://web.archive.org/web/20260510103000/https://podcast.developingleadership.co/e/the-art-of-making-good-decisions/",
       "datePublished": "2021-08-10",
       "keywords": [
         "People",
         "Decision Making",
         "Leadership",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://podcast.developingleadership.co/e/the-art-of-making-good-decisions/"
     },
     {
       "@type": "PodcastEpisode",
@@ -576,14 +577,15 @@
     {
       "@type": "PodcastEpisode",
       "name": "Let's Talk About OKRs",
-      "url": "https://podcast.developingleadership.co/e/episode-41-ok-let-s-talk-about-okrs/",
+      "url": "https://web.archive.org/web/20250906075616/https://podcast.developingleadership.co/e/episode-41-ok-let-s-talk-about-okrs/",
       "datePublished": "2023-03-21",
       "keywords": [
         "People",
         "OKRs",
         "Goals",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://podcast.developingleadership.co/e/episode-41-ok-let-s-talk-about-okrs/"
     },
     {
       "@type": "PodcastEpisode",
@@ -2425,8 +2427,8 @@
     {
       "@type": "PodcastEpisode",
       "name": "ELC: Resource Advocacy, Frameworks for Saying Yes/No, and Removing Critical Points of Failure with Megan Kacholia",
-      "url": "https://sfelc.com/podcasts/resource-advocacy-frameworks-for-saying-yes-and-no",
-      "archivedAt": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000603131739",
+      "url": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000603131739",
+      "archivedAt": "https://sfelc.com/podcasts/resource-advocacy-frameworks-for-saying-yes-and-no",
       "datePublished": "2023-03-07",
       "keywords": [
         "People",
@@ -2455,7 +2457,7 @@
     {
       "@type": "PodcastEpisode",
       "name": "Developing Leadership: How Many EMs to Change a Lightbulb? (org chart exploration: what does a manager do?)",
-      "url": "https://podcast.developingleadership.co/e/how-many-ems-to-change-a-lightbulb/",
+      "url": "https://web.archive.org/web/20240810111537/https://podcast.developingleadership.co/e/how-many-ems-to-change-a-lightbulb/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/developing-leadership/id1575893623?i=1000611436637",
       "datePublished": "2023-05-02",
       "keywords": [
@@ -2509,8 +2511,8 @@
     {
       "@type": "PodcastEpisode",
       "name": "ELC: Increasing Capacity to Win in an Economic Downturn, Cultivating a Founder's Mindset, and Product Ownership in Engineering with Shadi Rostami",
-      "url": "https://sfelc.com/podcasts/increasing-capacity-to-win-in-an-economic-downturn",
-      "archivedAt": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000599538711",
+      "url": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000599538711",
+      "archivedAt": "https://sfelc.com/podcasts/increasing-capacity-to-win-in-an-economic-downturn",
       "datePublished": "2023-02-14",
       "keywords": [
         "People",
@@ -2524,7 +2526,7 @@
     {
       "@type": "PodcastEpisode",
       "name": "Developing Leadership: A Deep Dive Into Engineering Leadership Roles, Part 1 (CTO vs VP of Engineering vs Engineering Manager)",
-      "url": "https://podcast.developingleadership.co/e/episode-6-a-deep-dive-into-engineering-leadership-roles-part-1/",
+      "url": "https://web.archive.org/web/20240715203558/https://podcast.developingleadership.co/e/episode-6-a-deep-dive-into-engineering-leadership-roles-part-1/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/developing-leadership/id1575893623?i=1000536149069",
       "datePublished": "2021-09-21",
       "keywords": [
@@ -2593,7 +2595,7 @@
       "@type": "PodcastEpisode",
       "name": "Manager Tools: Horstman's Law - Project Management Part 3 (get the best people)",
       "url": "https://www.manager-tools.com/2009/01/horstman%E2%80%99s-law-project-management-part-3-hall-fame-guidance",
-      "archivedAt": "https://podcasts.apple.com/us/podcast/manager-tools-project-management/id1451618700?i=1000429235265",
+      "archivedAt": "https://web.archive.org/web/20240227004518/https://www.manager-tools.com/2009/01/horstman%E2%80%99s-law-project-management-part-3-hall-fame-guidance",
       "datePublished": "2009-01-18",
       "keywords": [
         "People",
@@ -3912,7 +3914,7 @@
     {
       "@type": "PodcastEpisode",
       "name": "Developing Leadership: The Episode You Should Send to Your CEO",
-      "url": "https://podcast.developingleadership.co/e/episode-10-the-episode-you-should-send-to-your-ceo/",
+      "url": "https://web.archive.org/web/20260214162520/https://podcast.developingleadership.co/e/episode-10-the-episode-you-should-send-to-your-ceo/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/developing-leadership/id1575893623?i=1000542095262",
       "datePublished": "2021-11-16",
       "keywords": [
@@ -3966,8 +3968,8 @@
     {
       "@type": "PodcastEpisode",
       "name": "ELC: How engineering leaders can better drive business outcomes and increase alignment between product and engineering (Gokul Rajaram)",
-      "url": "https://sfelc.com/podcasts/how-engineering-leaders-can-better-drive-business-outcomes-increase-alignment-between-product-and-engineering-w-gokul-rajaram",
-      "archivedAt": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000678261747",
+      "url": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000678261747",
+      "archivedAt": "https://sfelc.com/podcasts/how-engineering-leaders-can-better-drive-business-outcomes-increase-alignment-between-product-and-engineering-w-gokul-rajaram",
       "datePublished": "2024-11-26",
       "keywords": [
         "People",
