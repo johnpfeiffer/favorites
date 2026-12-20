@@ -31,7 +31,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Internet History Podcast: Gary Kildall - the man who could have been Bill Gates",
+      "name": "Gary Kildall - the man who could have been Bill Gates",
       "url": "https://www.internethistorypodcast.com/2016/03/the-man-who-could-have-been-bill-gates-the-gary-kildall-story/#tabpanel10",
       "archivedAt": "https://podcasts.apple.com/us/podcast/100-the-man-who-could-have-been-bill-gates-the/id829119009?i=1000364750587",
       "datePublished": "2016-03-13",
@@ -89,7 +89,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Internet History Podcast: Lou Montulli, Netscape founding engineer",
+      "name": "Lou Montulli, Netscape founding engineer",
       "url": "https://www.internethistorypodcast.com/2014/03/chapter-1-supplemental-1-an-interview-with-lou-montulli/",
       "archivedAt": "https://web.archive.org/web/20260606225602/https://www.internethistorypodcast.com/2014/03/chapter-1-supplemental-1-an-interview-with-lou-montulli/",
       "datePublished": "2014-03-06",
@@ -555,7 +555,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "New Books Network: Sally Smith Hughes on Genentech: The Beginnings of Biotech",
+      "name": "Sally Smith Hughes on Genentech: The Beginnings of Biotech",
       "url": "https://newbooksnetwork.com/sally-smith-hughes-genentech-the-beginnings-of-biotech-university-of-chicago-press-2011",
       "archivedAt": "https://podcasts.apple.com/us/podcast/new-books-in-biology-and-evolution/id1600136626?i=1000544860489",
       "datePublished": "2012-12-03",
@@ -745,7 +745,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Peterman Pod: Leslie Lamport (Turing Award winner) on thinking clearly, Paxos vs Raft, and working with Dijkstra",
+      "name": "Leslie Lamport (Turing Award winner) on thinking clearly, Paxos vs Raft, and working with Dijkstra",
       "url": "https://www.developing.dev/p/turing-award-winner-on-working-with",
       "datePublished": "2026-02-23",
       "keywords": [
@@ -798,7 +798,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Peterman Pod: Turing Award winner Barbara Liskov interviewed about data abstraction, Dijkstra, and distributed systems",
+      "name": "Turing Award winner Barbara Liskov interviewed about data abstraction, Dijkstra, and distributed systems",
       "url": "https://www.developing.dev/p/turing-award-winner-data-abstraction",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835?i=1000763787598",
       "datePublished": "2026-04-27",
