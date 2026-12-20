@@ -21,14 +21,14 @@ Keep bookmarks, generic topics, job titles, media tags and descriptive local tit
 | `Current_Employee_of` → organization | Current first-party confirmation. Episode-era titles, tags and mentions are insufficient. |
 | `Previous_Employee_of` → organization | Evidence of former employment. Update stale current edges only with evidence. |
 
-Use `tools/fav/fav graph bio <name>` for Wikidata leads. Verify each claim and omit uncertain relationships. Never infer employment from a missing end date.
+Use `tools/fav/fav graph bio <name>` for Wikidata leads. Identify the source supporting each relationship and omit uncertain claims. Never infer employment from a missing end date.
 
 ## Classify admitted entities
 
 Write each applicable classification once, directed to the single matching class. Classes are never sources.
 
 - `Is_a_Person` → `Person` for every confirmed named human. Ask about ambiguous identities before classifying.
-- `Is_a_Company` → `Company` for businesses including operating subsidiaries, VC firms and defunct companies. Exclude universities, nonprofits, agencies, publications, shows and technologies. Never classify a person as a company. For a shared show/company name require a founding or employment edge in the company sense and report the ambiguity.
+- `Is_a_Company` → `Company` for businesses including operating subsidiaries, VC firms and defunct companies. Exclude universities, nonprofits, agencies, publications, shows and technologies. Never classify a person as a company. Leave uncertain organizations unclassified and report them. For a shared show/company name require a founding or employment edge in the company sense and report the ambiguity.
 - `Is_a_Tag` → `Tag` **if and only if** the entity name exactly matches a `keywords` value, including case, spaces and accents. Check new tags against existing entities too. Correct verified tag variants to canonical names within scope and report renames.
 
 ## Write and verify

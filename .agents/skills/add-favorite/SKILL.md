@@ -21,10 +21,10 @@ Start edits on a fresh branch from latest `main`. For long work or when requeste
 
 1. **Dedupe locally first.** Send one line per link to `fav dedupe` on stdin. Include distinctive name words after podcast/video URLs to catch other mirrors. Inspect matches against both `url` and `archivedAt` and within the submission. Skip confirmed duplicates and report them. Stop if none remain.
 2. **Identify the work and date it.** Use [resolve-published-date](../resolve-published-date/SKILL.md). For episodes, prefer the show's own episode page and keep the submitted Apple link as the alternate.
-3. **Verify the destination.** Repeat dedupe for resolved canonicals and skip confirmed matches. Run `fav check` and confirm the actual work. For moves, blocks, missing pages or broken alternates use [URL recovery](references/urls.md). Deduplicate any changed destination again.
-4. **Find a working alternate** if the slot is free. Run `fav wayback --mode latest` on surviving URLs last. Verify every alternate, including mirrors, serves the same work. Omit unverified alternates. Batch URLs per command.
+3. **Verify the destination.** Repeat dedupe for resolved canonicals and skip confirmed matches. Run `fav check` and confirm the actual work. For JavaScript podcast pages, match the rendered episode heading and notes even on HTTP 200. For moves, blocks, missing pages or broken alternates use [URL recovery](references/urls.md). Deduplicate any changed destination again.
+4. **Find a working alternate** if the slot is free. Batch surviving URLs through `fav wayback --mode latest` after destination checks. Open each mirror or capture and verify the same work. Reject archived errors. Report a verified reference page as reference only, with backup still missing.
 5. **Curate each name** with [favorites-title](../favorites-title/SKILL.md) using the same source evidence and requester notes. Choose [placement](#placement), use [favorites-tags](../favorites-tags/SKILL.md) for discoverable keywords, then [write the entry](#entry-schema).
-6. **Verify and connect.** Re-run `fav dedupe` on new URLs and stored alternates. Expect `url-match` or `archivedAt-match` against the new record, never an older index. Run content checks, then apply [maintain-favorites-graph](../maintain-favorites-graph/SKILL.md) to new entries in a separate commit on the same branch.
+6. **Verify and connect.** Re-run `fav dedupe` on every submitted URL for each addition, its canonical and saved alternate. Inspect all matches. Stored URLs must return `url-match` or `archivedAt-match` for the intended record. Investigate other hits and explain any intentionally unmatched input. Run content checks, then apply [maintain-favorites-graph](../maintain-favorites-graph/SKILL.md) to new entries in a separate commit on the same branch.
 
 ## Placement
 
@@ -44,7 +44,7 @@ For close calls see [reviewed examples](references/placement.md). Ask about genu
 
 ## Entry schema
 
-Append to `itemListElement` in the schema.org `ItemList` at `content/<lowercase-category>.jsonld`. See the [JSON-LD example](references/entry.md) for the exact shape. Include `name`, `url`, `datePublished` (ISO day or explicit `null`), `keywords` and `@type`. Include `archivedAt` only for a verified alternate or an explicitly requested reference page.
+Append to `itemListElement` in the schema.org `ItemList` at `content/<lowercase-category>.jsonld`. See the [JSON-LD example](references/entry.md) for the exact shape. Include `name`, `url`, `datePublished` (ISO day or explicit `null`), `keywords` and `@type`. Include `archivedAt` only for a verified alternate or a verified reference page explicitly requested in its place.
 
 - Map media to `@type`. `Podcast → PodcastEpisode`, `Blog → BlogPosting`, `Video → VideoObject`, `Paper → ScholarlyArticle`. Keep `Book` and `Article` as spelled. Existing `TechArticle` maps to itself, though lint recognizes only the six standard media tags. Default to `Article`. Resolve competing types by `Book > BlogPosting > Article`. Combine independent types in keyword order as an array.
 - When saving a book via its companion article, use the book's name, tags and release date. Explain the choice in the PR.
@@ -53,6 +53,6 @@ Append to `itemListElement` in the schema.org `ItemList` at `content/<lowercase-
 
 Run `tools/fav/fav lint`, `./validate-json.sh` and `./count-urls.sh`. Fix new errors and investigate new warnings. For moves also run `python3 .agents/skills/maintain-favorites-graph/scripts/validate_graph.py .`
 
-Spot-check about one result per ten links against the raw source. Report discrepancies and anomalies in the PR and reply. Isolate verified corrections in their own commit. Ask before ambiguous, destructive or unverifiable changes such as deletion or tag merges.
+Randomly select about one result per ten links. Reproduce it independently, e.g. search raw records for a URL marked new. Resolve disagreements or flag affected results as uncertain before trusting the batch. Report anomalies in the PR and reply. Isolate verified corrections in their own commit. Ask before ambiguous, destructive or unverifiable changes such as deletion or tag merges.
 
 For completed edits use short lowercase commits. Push and open or update the PR against `main`. Include final name, URL, backup status, date and evidence, file, tags, reasons for new tags and placement rationale per addition, plus skips, unresolved issues and check results. For moves list old and new categories and reasons. If the previous branch was merged, carry follow-ups onto fresh `main` in a new PR.
