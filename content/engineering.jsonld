@@ -17,7 +17,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Dave Cheney about the Golang Context package",
+      "name": "Dave Cheney: Context isn't for cancellation (the Golang Context package)",
       "url": "https://dave.cheney.net/2017/08/20/context-isnt-for-cancellation",
       "datePublished": "2017-08-20",
       "keywords": [
@@ -40,7 +40,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Michael Feathers on Legacy Code",
+      "name": "SE Radio 295: Michael Feathers on Legacy Code",
       "url": "https://se-radio.net/2017/06/se-radio-episode-295-michael-feathers-on-legacy-code",
       "datePublished": "2017-06-27",
       "keywords": [
@@ -107,7 +107,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Becoming a Senior Engineer with Swizec Teller",
+      "name": "SE Radio 515: Becoming a Senior Engineer with Swizec Teller",
       "url": "https://se-radio.net/2022/06/episode-515-swizec-teller-on-becoming-a-senior-engineer/",
       "datePublished": "2022-06-08",
       "keywords": [
@@ -119,7 +119,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Becoming a Principal Engineer at Hashicorp: Evan Phoenix",
+      "name": "Becoming a Principal Engineer at HashiCorp: Evan Phoenix",
       "url": "https://fallthrough.transistor.fm/19",
       "archivedAt": "https://podcasts.apple.com/us/podcast/fallthrough/id1783181295?i=1000708052758",
       "datePublished": "2025-05-12",
@@ -143,7 +143,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Sandi Metz: ",
+      "name": "Sandi Metz: Why We Argue Style",
       "url": "https://sandimetz.com/blog/2017/6/1/why-we-argue-style",
       "datePublished": "2017-06-01",
       "keywords": [
@@ -230,7 +230,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Technical Debt with Sven Johann and Eberhard Wolff",
+      "name": "SE Radio 224: Technical Debt with Sven Johann and Eberhard Wolff",
       "url": "https://se-radio.net/2015/04/episode-224-sven-johann-and-eberhard-wolff-on-technical-debt",
       "datePublished": "2015-04-01",
       "keywords": [
@@ -290,7 +290,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Software Requirements Essentials with Karl Wiegers and Candase Hokanson",
+      "name": "SE Radio 604: Software Requirements Essentials with Karl Wiegers and Candase Hokanson",
       "url": "https://se-radio.net/2024/02/se-radio-604-karl-wiegers-and-candase-hokanson-on-software-requirements-essentials/",
       "datePublished": "2024-02-22",
       "keywords": [
@@ -334,7 +334,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Gerald Weinberg on Bugs, Errors, and Software Quality",
+      "name": "SE Radio 280: Gerald Weinberg on Bugs, Errors, and Software Quality",
       "url": "https://se-radio.net/2017/01/se-radio-episode-280-gerald-weinberg-on-bugs-errors-and-software-quality",
       "datePublished": "2017-01-24",
       "keywords": [
@@ -445,7 +445,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: The History of JUnit and the Future of Testing with Kent Beck",
+      "name": "SE Radio 167: The History of JUnit and the Future of Testing with Kent Beck",
       "url": "https://se-radio.net/2010/09/episode-167-the-history-of-junit-and-the-future-of-testing-with-kent-beck",
       "datePublished": "2010-09-26",
       "keywords": [
@@ -457,7 +457,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Release It! with Michael Nygard",
+      "name": "SE Radio 134: Release It! with Michael Nygard",
       "url": "https://se-radio.net/2009/05/episode-134-release-it-with-michael-nygard/",
       "datePublished": "2009-05-06",
       "keywords": [
@@ -469,7 +469,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Continuous Delivery with Jez Humble",
+      "name": "SE Radio 221: Continuous Delivery with Jez Humble",
       "url": "https://se-radio.net/2015/02/episode-221-jez-humble-on-continuous-delivery",
       "datePublished": "2015-02-24",
       "keywords": [
@@ -493,7 +493,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Borg and Kubernetes with John Wilkes",
+      "name": "SE Radio 246: Borg and Kubernetes with John Wilkes",
       "url": "https://se-radio.net/2016/01/se-radio-show-246-john-wilkes-on-borg-and-kubernetes",
       "datePublished": "2016-01-07",
       "keywords": [
@@ -505,7 +505,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Infrastructure as Code Best Practices with Yevgeniy Brikman",
+      "name": "SE Radio 405: Infrastructure as Code Best Practices with Yevgeniy Brikman",
       "url": "https://se-radio.net/2020/04/episode-405-yevgeniy-brikman-on-infrastructure-as-code-best-practices/",
       "datePublished": "2020-04-07",
       "keywords": [
@@ -576,7 +576,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Probabilistic Data Structures for Big Data Problems",
+      "name": "SE Radio 358: Probabilistic Data Structures for Big Data Problems",
       "url": "https://se-radio.net/2019/02/se-radio-episode-358-probabilistic-data-structure-for-big-data-problems/",
       "datePublished": "2019-02-27",
       "keywords": [
@@ -611,7 +611,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "ELC Preventing Over-Engineering aka Aspirational Mismatches by Lisa Dusseault",
+      "name": "ELC: Preventing Over-Engineering aka Aspirational Mismatches (Lisa Dusseault)",
       "url": "https://elc.community/public/podcasts/the-cost-of-aspirational-mismatches-and-how-to-avoid-them-lisa-dusseault-compaas",
       "datePublished": "2020-08-30",
       "keywords": [
@@ -624,7 +624,7 @@
     },
     {
       "@type": "Article",
-      "name": "Microsoft: Introduction to Domain Driven Design",
+      "name": "An Introduction to Domain Driven Design",
       "url": "https://learn.microsoft.com/en-us/archive/msdn-magazine/2009/february/best-practice-an-introduction-to-domain-driven-design",
       "archivedAt": "https://web.archive.org/web/20220824105801/https://docs.microsoft.com/en-us/archive/msdn-magazine/2009/february/best-practice-an-introduction-to-domain-driven-design",
       "datePublished": "2009-02-01",
@@ -636,7 +636,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Eric Evans on Domain Driven Design at 10 Years",
+      "name": "SE Radio 226: Eric Evans on Domain Driven Design at 10 Years",
       "url": "https://se-radio.net/2015/05/se-radio-episode-226-eric-evans-on-domain-driven-design-at-10-years",
       "datePublished": "2015-05-13",
       "keywords": [
@@ -672,7 +672,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Success Skills for Architects with Neil Ford",
+      "name": "SE Radio 287: Success Skills for Architects with Neil Ford",
       "url": "https://se-radio.net/2017/04/se-radio-episode-287-success-skills-for-architects-with-neil-ford",
       "datePublished": "2017-04-12",
       "keywords": [
@@ -684,7 +684,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: The Role of the Software Architect with Ori Saporta",
+      "name": "SE Radio 616: The Role of the Software Architect with Ori Saporta",
       "url": "https://se-radio.net/2024/05/se-radio-616-ori-saporta-on-the-role-of-the-software-architect/",
       "datePublished": "2024-05-15",
       "keywords": [
@@ -707,7 +707,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: The Twelve-Factor App with Joe Kutner",
+      "name": "SE Radio 409: The Twelve-Factor App with Joe Kutner",
       "url": "https://se-radio.net/2020/05/episode-409-joe-kutner-on-the-twelve-factor-app/",
       "datePublished": "2020-05-14",
       "keywords": [
@@ -718,7 +718,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Serverless Paradigm with Nate Taggart",
+      "name": "SE Radio 320: Serverless Paradigm with Nate Taggart",
       "url": "https://se-radio.net/2018/03/se-radio-episode-320-nate-taggart-on-serverless-paradigm",
       "datePublished": "2018-03-27",
       "keywords": [
@@ -742,7 +742,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Immutable Architecture with Michael Perry",
+      "name": "SE Radio 447: Immutable Architecture with Michael Perry",
       "url": "https://se-radio.net/2021/02/episode-447-michael-perry-on-immutable-architecture/",
       "datePublished": "2021-02-18",
       "keywords": [
@@ -792,7 +792,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Evolving Architecture and Organization at eBay with Randy Shoup",
+      "name": "SE Radio 525: Evolving Architecture and Organization at eBay with Randy Shoup",
       "url": "https://se-radio.net/2022/08/episode-525-randy-shoup-on-evolving-architecture-and-organization-at-ebay/",
       "datePublished": "2022-08-17",
       "keywords": [
@@ -930,7 +930,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Fallacies of Distributed Computing with L. Peter Deutsch",
+      "name": "SE Radio 470: Fallacies of Distributed Computing with L. Peter Deutsch",
       "url": "https://se-radio.net/2021/07/episode-470-l-peter-deutsch-on-the-fallacies-of-distributed-computing/",
       "datePublished": "2021-07-27",
       "keywords": [
@@ -953,7 +953,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Consensus in Distributed Systems with Kyle Kingsbury",
+      "name": "SE Radio 241: Consensus in Distributed Systems with Kyle Kingsbury",
       "url": "https://se-radio.net/2015/11/se-radio-episode-241-kyle-kingsbury-on-consensus-in-distributed-systems",
       "datePublished": "2015-11-03",
       "keywords": [
@@ -966,7 +966,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Debugging Distributed Systems with Donny Nadolny",
+      "name": "SE Radio 282: Debugging Distributed Systems with Donny Nadolny",
       "url": "https://se-radio.net/2017/02/se-radio-episode-282-donny-nadolny-on-debugging-distributed-systems",
       "datePublished": "2017-02-14",
       "keywords": [
@@ -978,7 +978,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Dropbox's Distributed Storage System with James Cowling",
+      "name": "SE Radio 285: Dropbox's Distributed Storage System with James Cowling",
       "url": "https://se-radio.net/2017/03/se-radio-episode-285-james-cowling-on-dropboxs-distributed-storage-system",
       "datePublished": "2017-03-14",
       "keywords": [
@@ -990,7 +990,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Hadoop with Philip Zeyliger",
+      "name": "SE Radio 157: Hadoop with Philip Zeyliger",
       "url": "https://se-radio.net/2010/03/episode-157-hadoop-with-philip-zeyliger",
       "datePublished": "2010-03-08",
       "keywords": [
@@ -1040,7 +1040,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "name": "Tony Hoare: 1980 Turing Award Speech on learning from failure and simple reduces risk",
+      "name": "Tony Hoare: The Emperor's Old Clothes (1980 Turing Award speech) - learning from failure and simple reduces risk",
       "url": "https://www.labouseur.com/projects/codeReckon/papers/The-Emperors-Old-Clothes.pdf",
       "datePublished": "1980-10-27",
       "keywords": [
@@ -1105,7 +1105,7 @@
     },
     {
       "@type": "Article",
-      "name": "Wired: Confessions of Marcus Hutchins - Hacker Who Saved the Internet",
+      "name": "Confessions of Marcus Hutchins - Hacker Who Saved the Internet",
       "url": "https://www.wired.com/story/confessions-marcus-hutchins-hacker-who-saved-the-internet/",
       "datePublished": "2020-05-12",
       "keywords": [
@@ -1128,7 +1128,7 @@
     },
     {
       "@type": "Article",
-      "name": "Segment: A Brief History of the UUID",
+      "name": "A Brief History of the UUID",
       "url": "https://www.twilio.com/en-us/blog/developers/a-brief-history-of-the-uuid",
       "archivedAt": "https://web.archive.org/web/20170607205117/https://segment.com/blog/a-brief-history-of-the-uuid/",
       "datePublished": "2017-06-07",
@@ -1166,7 +1166,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: HTTP/2 with Mark Nottingham",
+      "name": "SE Radio 232: HTTP/2 with Mark Nottingham",
       "url": "https://se-radio.net/2015/07/episode-232-mark-nottingham-on-http2/",
       "datePublished": "2015-07-16",
       "keywords": [
@@ -1260,7 +1260,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Memory Grid Architecture with Nati Shalom",
+      "name": "SE Radio 169: Memory Grid Architecture with Nati Shalom",
       "url": "https://se-radio.net/2010/11/episode-169-memory-grid-architecture-with-nati-shalom",
       "datePublished": "2010-11-30",
       "keywords": [
@@ -1296,7 +1296,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "BBC: In Our Time - Game Theory",
+      "name": "In Our Time: Game Theory",
       "url": "https://www.bbc.co.uk/programmes/b01h75xp",
       "datePublished": "2012-05-10",
       "keywords": [
@@ -1394,7 +1394,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "name": "AWS Lambdas are Powered by Firecracker OS",
+      "name": "Firecracker: Lightweight Virtualization for Serverless Applications - the OS powering AWS Lambda",
       "url": "https://www.usenix.org/system/files/nsdi20-paper-agache.pdf",
       "datePublished": "2020-02-01",
       "keywords": [
@@ -1518,7 +1518,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Netflix: Artwork Personalization at Netflix (contextual bandits)",
+      "name": "Artwork Personalization at Netflix (contextual bandits)",
       "url": "https://netflixtechblog.com/artwork-personalization-c589f074ad76",
       "archivedAt": "https://web.archive.org/web/20250516025317/https://netflixtechblog.com/artwork-personalization-c589f074ad76",
       "datePublished": "2017-12-07",
@@ -1543,7 +1543,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Pragmatic Engineer: How Microsoft Does Quality Assurance (QA) - the SDET role and its 2014 retirement",
+      "name": "The Pragmatic Engineer: How Microsoft Does Quality Assurance (QA) - the SDET role and its 2014 retirement",
       "url": "https://blog.pragmaticengineer.com/how-microsoft-does-qa/",
       "archivedAt": "https://web.archive.org/web/20260420101812/https://blog.pragmaticengineer.com/how-microsoft-does-qa/",
       "datePublished": "2023-09-19",
@@ -1570,7 +1570,7 @@
     },
     {
       "@type": "Article",
-      "name": "Bright Journey: Why Would OkCupid Write Their Own Web Server? (answered by co-founder Chris Coyne)",
+      "name": "Why Would OkCupid Write Their Own Web Server? (answered by co-founder Chris Coyne)",
       "url": "https://web.archive.org/web/20250906201441/http://www.brightjourney.com/q/okcupid-write-web-server",
       "archivedAt": "https://www.brightjourney.com/q/okcupid-write-web-server",
       "datePublished": "2011-03-10",
@@ -1632,7 +1632,7 @@
     },
     {
       "@type": "Article",
-      "name": "The Scale: Talking Microservices with the Man Who Made Netflix's Cloud Famous (Adrian Cockcroft)",
+      "name": "Talking Microservices with the Man Who Made Netflix's Cloud Famous (Adrian Cockcroft)",
       "url": "https://medium.com/s-c-a-l-e/talking-microservices-with-the-man-who-made-netflix-s-cloud-famous-1032689afed3",
       "archivedAt": "https://web.archive.org/web/20151028201630/https://medium.com/s-c-a-l-e/talking-microservices-with-the-man-who-made-netflix-s-cloud-famous-1032689afed3",
       "datePublished": "2015-05-30",
@@ -1670,7 +1670,7 @@
     },
     {
       "@type": "Article",
-      "name": "ACM Queue: Zero Tolerance for Bias (unbiased shuffling; PRNG seed and modulo bias)",
+      "name": "Zero Tolerance for Bias (unbiased shuffling; PRNG seed and modulo bias)",
       "url": "https://queue.acm.org/detail.cfm?id=3664645",
       "datePublished": "2024-05-29",
       "keywords": [
@@ -1720,7 +1720,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Murat Erder and Eoin Woods on Continuous Architecture",
+      "name": "SE Radio 705: Murat Erder and Eoin Woods on Continuous Architecture",
       "url": "https://se-radio.net/2026/01/se-radio-705-murat-erder-and-eoin-woods-on-continuous-architecture/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/software-engineering-radio-the-podcast-for/id120906714?i=1000746934669",
       "datePublished": "2026-01-27",
@@ -1745,7 +1745,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Incredibuild: A Comprehensive Guide to E2E Testing",
+      "name": "A Comprehensive Guide to E2E Testing",
       "url": "https://www.incredibuild.com/blog/a-comprehensive-guide-to-e2e-testing",
       "datePublished": "2024-07-15",
       "keywords": [
@@ -1891,7 +1891,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Kent Beck on 'Tidy First?'",
+      "name": "SE Radio 615: Kent Beck on 'Tidy First?'",
       "url": "https://se-radio.net/2024/05/se-radio-615-kent-beck-on-tidy-first/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/software-engineering-radio-the-podcast-for/id120906714?i=1000655195504",
       "datePublished": "2024-05-10",
@@ -1904,7 +1904,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "GOTO: From XP to TCR & Limbo - Kent Beck & Daniel Terhorst-North",
+      "name": "GOTO: From XP to TCR and Limbo - Kent Beck and Daniel Terhorst-North",
       "url": "https://gotopia.tech/articles/355/from-extreme-programming-to-tcr-and-limbo",
       "archivedAt": "https://podcasts.apple.com/us/podcast/goto-the-brightest-minds-in-tech/id1559093928?i=1000709558831",
       "datePublished": "2025-05-23",
@@ -1931,7 +1931,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "ELC: Speed v. Quality, Measuring Productivity & Cross-Functional Relationships - Tackling the Top 10 Eng Leadership Challenges! #186",
+      "name": "ELC 186: Speed v. Quality, Measuring Productivity and Cross-Functional Relationships (Top 10 Eng Leadership Challenges)",
       "url": "https://sfelc.com/podcasts/speed-v-quality-measuring-productivity-and-cross-functional-relationships-tackling-the-top-10-eng-leadership-challenges",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000661628400",
       "datePublished": "2024-07-09",
@@ -2011,7 +2011,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "GOTO Book Club: Software Design X-Rays - Adam Tornhill & Sven Johann",
+      "name": "GOTO Book Club: Software Design X-Rays - Adam Tornhill and Sven Johann",
       "url": "https://podcasts.apple.com/us/podcast/software-design-x-rays-adam-tornhill-sven-johann/id1559093928?i=1000541588555",
       "datePublished": "2021-11-12",
       "keywords": [
@@ -2088,7 +2088,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "ELC: Specs as the new source of truth, synthetic data as the next wave of defensibility, product vision & decision making frameworks w/ Ruslan Belkin #237",
+      "name": "ELC 237: Specs as the new source of truth, synthetic data as the next wave of defensibility, product vision and decision making frameworks (Ruslan Belkin)",
       "url": "https://sfelc.com/podcasts/specs-as-the-new-source-of-truth-synthetic-data-as-the-next-wave-of-defensibility-product-vision-and-decision-making-frameworks-ruslan-belkini-inflection-ai",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000737606935",
       "datePublished": "2025-11-20",
@@ -2145,7 +2145,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Dev Interrupted: Why Are Teams Only Aligned During a Crisis? (CircleCI & MongoDB)",
+      "name": "Dev Interrupted: Why Are Teams Only Aligned During a Crisis? (CircleCI and MongoDB)",
       "url": "https://linearb.io/dev-interrupted/podcast/why-are-teams-only-aligned-during-a-crisis",
       "archivedAt": "https://podcasts.apple.com/us/podcast/dev-interrupted/id1537003676?i=1000695657611",
       "datePublished": "2025-02-25",
@@ -2186,7 +2186,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Stack Overflow: The problem with the tech debt mindset (Jon Bevan)",
+      "name": "The problem with the tech debt mindset (Jon Bevan)",
       "url": "https://stackoverflow.blog/2024/07/23/the-problem-with-the-tech-debt-mindset/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-stack-overflow-podcast/id1483510527?i=1000663051400",
       "datePublished": "2024-07-23",
@@ -2415,7 +2415,7 @@
         "Engineering",
         "Data Engineering",
         "Databases",
-				"Analytics",
+        "Analytics",
         "YouTube",
         "Podcast"
       ]
