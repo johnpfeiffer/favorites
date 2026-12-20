@@ -2,6 +2,17 @@
 
 Use these excerpts to resolve close calls. The links point to edits on the Favorites main branch. Treat a direct edit as stronger evidence than an untouched title. Agent revisions show what landed, even when the conversation behind them is unavailable. The reasons below are editorial interpretations.
 
+## Which credits help?
+
+| Reviewed contrast | What changes for the reader? |
+| --- | --- |
+| [AI](https://github.com/johnpfeiffer/favorites/pull/111) kept Dave Nunez (Falconer) discussing Stripe and dropped Agentic Conversations. Thomas Ptacek lost (Fly). | Falconer prevents a mistaken inference about who employed Nunez. Fly adds little to Ptacek’s personal argument. The channel alone adds no perspective here. |
+| [Business](https://github.com/johnpfeiffer/favorites/pull/115) dropped A16z from *Why Software is Eating the World* by Marc Andreessen. The architecture links below gained source credits. | Andreessen already identifies the viewpoint. For two similar architecture resources, the organizations distinguish the approaches. |
+| [History](https://github.com/johnpfeiffer/favorites/pull/114) changed *BBC: Alan Turing* to *In Our Time: Alan Turing*. | The panel format tells readers what to expect. BBC alone identifies the broadcaster. Keep *13 Minutes to the Moon* too. The duration names the series. |
+| [AI](https://github.com/johnpfeiffer/favorites/pull/111) kept *Andrej Karpathy: Intro to Large Language Models*. | “Intro” already conveys “high-level explainer”. A one-hour runtime adds no subject detail. |
+
+In the same AI review, Tech Brew Ride Home, AI Engineer, The Decoder and HumanLayer served only as distribution credits on the links in question. Reassess their role on each new work.
+
 ## Direct edits by johnpfeiffer
 
 | Edit | What to learn |
