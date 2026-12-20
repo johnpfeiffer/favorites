@@ -21,6 +21,8 @@ description: Choose or review the curated JSON-LD name for a Favorites link duri
 
 **Maximize information per word.** Remove each name, prefix, affiliation and parenthetical in turn. What would a reader lose? Keep the detail if it changes how they understand, evaluate or recognize this work. Give it the opening only if it helps them choose faster.
 
+**The first words are the scarcest real estate in a title: spend them on the subject, guest or promise, never on noise.** Never add, keep or move a show/outlet prefix for symmetry with other entries; each one must independently pass the removal test, and generic distribution branding belongs to the Sources view.
+
 | Detail | Reason to keep it |
 | --- | --- |
 | Guest, author, speaker or team | Identifies whose experience or claim matters. Normally name the principal interviewee in full. A shared work or group can identify a panel better than a roster. |
