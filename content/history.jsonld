@@ -10,9 +10,10 @@
       "archivedAt": "https://web.archive.org/web/20260623091748/https://www.bbc.co.uk/programmes/m000ncmw",
       "datePublished": "2020-10-15",
       "keywords": [
-        "Engineering",
-        "Alan Turing",
         "History",
+        "Engineering",
+        "AI",
+        "Alan Turing",
         "Podcast"
       ]
     },
@@ -23,10 +24,13 @@
       "archivedAt": "https://web.archive.org/web/20210726160017/https://spectrum.ieee.org/tech-history/silicon-revolution/hans-peter-luhn-and-the-birth-of-the-hashing-algorithm",
       "datePublished": "2018-01-30",
       "keywords": [
+        "History",
         "Engineering",
         "Hashing",
-        "History",
-        "Algorithms"
+        "Algorithms",
+        "Search",
+        "Hans Peter Luhn",
+        "Article"
       ]
     },
     {
@@ -37,9 +41,11 @@
       "datePublished": "2016-03-13",
       "keywords": [
         "History",
-        "Microsoft",
-        "Gary Kildall",
         "Business",
+        "Operating Systems",
+        "Gary Kildall",
+        "Bill Gates",
+        "Microsoft",
         "Podcast"
       ]
     },
@@ -51,9 +57,13 @@
       "datePublished": "2024-04-21",
       "keywords": [
         "History",
+        "Business",
+        "Operating Systems",
+        "Startup",
+        "Bill Gates",
+        "Paul Allen",
         "Microsoft",
         "Acquired",
-        "Business",
         "Podcast"
       ]
     },
@@ -64,10 +74,12 @@
       "archivedAt": "https://web.archive.org/web/20260212160743/https://guykawasaki.com/steve-wozniak/",
       "datePublished": "2020-02-05",
       "keywords": [
-        "Engineering",
-        "Steve Wozniak",
-        "Apple",
         "History",
+        "Engineering",
+        "Startup",
+        "Steve Wozniak",
+        "Steve Jobs",
+        "Apple",
         "Podcast"
       ]
     },
@@ -79,11 +91,11 @@
       "datePublished": "2014-01-31",
       "keywords": [
         "History",
-        "Netscape",
+        "Business",
+        "Startup",
         "Jim Clark",
         "Marc Andreessen",
-        "Startup",
-        "Business",
+        "Netscape",
         "Podcast"
       ]
     },
@@ -95,8 +107,9 @@
       "datePublished": "2014-03-06",
       "keywords": [
         "History",
-        "Netscape",
         "Business",
+        "HTTP",
+        "Netscape",
         "Podcast"
       ]
     },
@@ -108,9 +121,11 @@
       "datePublished": "2015-02-16",
       "keywords": [
         "History",
-        "Amazon",
-        "Jeff Bezos",
         "Business",
+        "E-Commerce",
+        "Startup",
+        "Jeff Bezos",
+        "Amazon",
         "Podcast"
       ]
     },
@@ -122,9 +137,12 @@
       "datePublished": "2022-08-16",
       "keywords": [
         "History",
-        "Amazon",
-        "Jeff Bezos",
         "Business",
+        "E-Commerce",
+        "Startup",
+        "Jeff Bezos",
+        "Amazon",
+        "Acquired",
         "Podcast"
       ]
     },
@@ -136,9 +154,14 @@
       "datePublished": "2016-12-31",
       "keywords": [
         "History",
-        "Amazon",
-        "Jeff Bezos",
         "Business",
+        "E-Commerce",
+        "Startup",
+        "VC",
+        "Tom Alberg",
+        "Jeff Bezos",
+        "Amazon",
+        "Acquired",
         "Podcast"
       ]
     },
@@ -148,9 +171,14 @@
       "url": "https://web.archive.org/web/20191023202844/https://www.cake.co/conversations/VXHSjBG/the-untold-origin-story-of-ebay-that-i-lived-and-the-times-that-could-have-killed-it",
       "datePublished": "2018-08-14",
       "keywords": [
-        "Engineering",
-        "eBay",
         "History",
+        "Engineering",
+        "E-Commerce",
+        "Startup",
+        "Pierre Omidyar",
+        "Chris MacAskill",
+        "eBay",
+        "General Magic",
         "Blog"
       ]
     },
@@ -162,9 +190,11 @@
       "datePublished": "2015-05-25",
       "keywords": [
         "History",
-        "eBay",
-        "Startup",
         "Business",
+        "E-Commerce",
+        "Startup",
+        "Pierre Omidyar",
+        "eBay",
         "Podcast"
       ]
     },
@@ -176,8 +206,10 @@
       "datePublished": "2020-12-15",
       "keywords": [
         "History",
-        "AltaVista",
         "Business",
+        "Search",
+        "AltaVista",
+        "Digital Equipment Corporation",
         "Blog"
       ]
     },
@@ -188,9 +220,12 @@
       "datePublished": "2018-07-26",
       "keywords": [
         "History",
-        "Apple",
-        "Steve Jobs",
         "Business",
+        "Startup",
+        "Steve Jobs",
+        "Chris MacAskill",
+        "Apple",
+        "NeXT",
         "Blog"
       ]
     },
@@ -202,9 +237,11 @@
       "datePublished": "2016-10-23",
       "keywords": [
         "History",
-        "Apple",
-        "Steve Jobs",
         "Business",
+        "Startup",
+        "Steve Jobs",
+        "Apple",
+        "NeXT",
         "Acquired",
         "Podcast"
       ]
@@ -217,8 +254,11 @@
       "datePublished": "2017-09-17",
       "keywords": [
         "History",
-        "AOL",
         "Business",
+        "Dot-Com Bubble",
+        "AOL",
+        "Time Warner",
+        "Acquired",
         "Podcast"
       ]
     },
@@ -230,9 +270,11 @@
       "datePublished": "2017-09-17",
       "keywords": [
         "History",
-        "AOL",
-        "Acquired",
         "Business",
+        "Dot-Com Bubble",
+        "AOL",
+        "Time Warner",
+        "Acquired",
         "Podcast"
       ]
     },
@@ -258,10 +300,15 @@
       "datePublished": "2019-05-04",
       "keywords": [
         "History",
+        "Business",
+        "Career",
+        "AI",
+        "CTO",
         "Kevin Scott",
         "Microsoft",
-        "Business",
-        "CTO",
+        "Google",
+        "LinkedIn",
+        "AdMob",
         "Podcast"
       ]
     },
@@ -275,6 +322,8 @@
         "History",
         "Business",
         "Startup",
+        "Joshua Schachter",
+        "Delicious",
         "Podcast"
       ]
     },
@@ -288,6 +337,10 @@
         "History",
         "Business",
         "Startup",
+        "Engineering",
+        "Decision Making",
+        "Dan McKinley",
+        "Etsy",
         "Podcast"
       ]
     },
@@ -300,8 +353,12 @@
       "keywords": [
         "History",
         "Business",
-        "Etsy",
+        "Engineering",
+        "Architecture",
+        "Decision Making",
         "Startup",
+        "Dan McKinley",
+        "Etsy",
         "Blog"
       ]
     },
@@ -313,8 +370,12 @@
       "datePublished": "2019-05-03",
       "keywords": [
         "History",
-        "Amazon",
         "Business",
+        "E-Commerce",
+        "Product Management",
+        "Jeff Bezos",
+        "Amazon",
+        "Amazon Prime",
         "Article"
       ]
     },
@@ -326,9 +387,13 @@
       "datePublished": "2006-06-30",
       "keywords": [
         "History",
-        "AWS",
-        "Werner Vogels",
+        "Engineering",
+        "Architecture",
+        "Distributed Systems",
         "Cloud",
+        "Werner Vogels",
+        "AWS",
+        "Amazon",
         "Article"
       ]
     },
@@ -340,9 +405,13 @@
       "datePublished": "2016-07-02",
       "keywords": [
         "History",
-        "AWS",
-        "Andy Jassy",
+        "Engineering",
+        "Architecture",
+        "Infrastructure",
         "Cloud",
+        "Andy Jassy",
+        "AWS",
+        "Amazon",
         "Article"
       ]
     },
@@ -354,9 +423,14 @@
       "datePublished": "2015-01-29",
       "keywords": [
         "History",
-        "AWS",
-        "Andy Jassy",
+        "Business",
+        "Engineering",
+        "Architecture",
+        "Infrastructure",
         "Cloud",
+        "Andy Jassy",
+        "AWS",
+        "Amazon",
         "Article"
       ]
     },
@@ -368,9 +442,15 @@
       "datePublished": "2022-09-05",
       "keywords": [
         "History",
-        "AWS",
-        "Andy Jassy",
+        "Business",
+        "Engineering",
+        "Architecture",
+        "Infrastructure",
         "Cloud",
+        "Andy Jassy",
+        "AWS",
+        "Amazon",
+        "Acquired",
         "Podcast"
       ]
     },
@@ -382,9 +462,14 @@
       "datePublished": "2011-10-12",
       "keywords": [
         "History",
-        "AWS",
-        "Google",
+        "Engineering",
+        "Architecture",
+        "Distributed Systems",
         "Cloud",
+        "Steve Yegge",
+        "AWS",
+        "Amazon",
+        "Google",
         "Blog"
       ]
     },
@@ -396,10 +481,14 @@
       "datePublished": "2011-10-12",
       "keywords": [
         "History",
-        "AWS",
-        "Google",
+        "Engineering",
+        "Architecture",
+        "Distributed Systems",
         "Cloud",
-        "Blog"
+        "Steve Yegge",
+        "AWS",
+        "Amazon",
+        "Google"
       ]
     },
     {
@@ -410,10 +499,13 @@
       "datePublished": "2017-05-03",
       "keywords": [
         "History",
+        "Business",
+        "Startup",
+        "Scaling",
+        "Product Management",
         "Brian Chesky",
         "Airbnb",
-        "Business",
-        "Scaling",
+        "Y Combinator",
         "Podcast"
       ]
     },
@@ -425,12 +517,15 @@
       "datePublished": "2017-05-03",
       "keywords": [
         "History",
-        "Brian Chesky",
-        "Airbnb",
         "Business",
         "Startup",
         "Scaling",
-        "Transcript"
+        "Product Management",
+        "Brian Chesky",
+        "Airbnb",
+        "Y Combinator",
+        "Transcript",
+        "Article"
       ]
     },
     {
@@ -441,11 +536,15 @@
       "datePublished": "2017-11-15",
       "keywords": [
         "History",
-        "Stewart Butterfield",
-        "Slack",
-        "Pivots",
         "Business",
         "Startup",
+        "Pivots",
+        "Gaming",
+        "Leadership",
+        "Communication",
+        "Stewart Butterfield",
+        "Slack",
+        "Flickr",
         "Podcast"
       ]
     },
@@ -457,9 +556,9 @@
       "datePublished": "2021-10-12",
       "keywords": [
         "History",
-        "Slack",
         "Culture",
         "Communication",
+        "Slack",
         "Article"
       ]
     },
@@ -471,9 +570,13 @@
       "datePublished": "2025-09-19",
       "keywords": [
         "History",
-        "Datadog",
         "Business",
         "Startup",
+        "DevOps",
+        "Product Management",
+        "Scaling",
+        "Olivier Pomel",
+        "Datadog",
         "Podcast"
       ]
     },
@@ -488,10 +591,11 @@
         "AI",
         "Business",
         "Economics",
+        "Productivity",
+        "Change Management",
         "Electricity",
         "Steam Power",
         "Tim Harford",
-        "Change Management",
         "Article"
       ]
     },
@@ -508,6 +612,7 @@
         "Electricity",
         "Steam Power",
         "Change Management",
+        "John Maeda",
         "Blog"
       ]
     },
@@ -518,9 +623,13 @@
       "archivedAt": "https://podcasts.apple.com/us/podcast/nvidia-part-i-the-gpu-company-1993-2006/id1050462261?i=1000606224351",
       "datePublished": "2022-03-27",
       "keywords": [
-        "Nvidia",
-        "AI",
         "History",
+        "Engineering",
+        "Business",
+        "Gaming",
+        "Jensen Huang",
+        "Nvidia",
+        "Acquired",
         "Podcast"
       ]
     },
@@ -531,10 +640,17 @@
       "archivedAt": "https://podcasts.apple.com/us/podcast/nvidia-part-ii-the-machine-learning-company-2006-2022/id1050462261?i=1000606224474",
       "datePublished": "2022-04-20",
       "keywords": [
-        "Nvidia",
-        "Acquired",
-        "Business",
         "History",
+        "Engineering",
+        "Business",
+        "AI",
+        "Machine Learning",
+        "Gaming",
+        "Crypto",
+        "Jensen Huang",
+        "Nvidia",
+        "CUDA",
+        "Acquired",
         "Podcast"
       ]
     },
@@ -545,11 +661,17 @@
       "archivedAt": "https://podcasts.apple.com/us/podcast/nvidia-part-iii-the-dawn-of-the-ai-era-2022-2023/id1050462261?i=1000626913736",
       "datePublished": "2023-09-05",
       "keywords": [
-        "Nvidia",
-        "Acquired",
+        "History",
+        "Engineering",
         "Business",
         "AI",
-        "History",
+        "Machine Learning",
+        "LLM",
+        "Jensen Huang",
+        "Nvidia",
+        "CUDA",
+        "OpenAI",
+        "Acquired",
         "Podcast"
       ]
     },
@@ -564,6 +686,8 @@
         "Business",
         "Startup",
         "BioTech",
+        "Sally Smith Hughes",
+        "Genentech",
         "Podcast"
       ]
     },
@@ -575,10 +699,11 @@
       "datePublished": "2016-10-24",
       "keywords": [
         "History",
-        "Jason Calacanis",
+        "Business",
+        "Startup",
         "Dot-Com Bubble",
         "Silicon Alley",
-        "Web 2.0",
+        "Jason Calacanis",
         "Podcast"
       ]
     },
@@ -590,8 +715,13 @@
       "datePublished": "2024-08-22",
       "keywords": [
         "History",
-        "AWS",
+        "Engineering",
         "Infrastructure",
+        "Distributed Systems",
+        "Performance",
+        "Marc Olson",
+        "AWS",
+        "EBS",
         "Blog"
       ]
     },
@@ -603,8 +733,13 @@
       "datePublished": "2021-12-29",
       "keywords": [
         "History",
-        "Discord",
+        "Business",
         "Startup",
+        "Gaming",
+        "Communication",
+        "Pivots",
+        "Jason Citron",
+        "Discord",
         "Article"
       ]
     },
@@ -616,6 +751,7 @@
       "datePublished": "1982-08-19",
       "keywords": [
         "History",
+        "Leadership",
         "Grace Hopper",
         "Article"
       ]
@@ -628,8 +764,11 @@
       "datePublished": "2006-08-10",
       "keywords": [
         "History",
+        "Business",
         "Radio",
+        "Patents",
         "Edwin Armstrong",
+        "RCA",
         "Article"
       ]
     },
@@ -641,9 +780,12 @@
       "datePublished": "2024-01-22",
       "keywords": [
         "History",
-        "Novo Nordisk",
-        "Acquired",
         "Business",
+        "Healthcare",
+        "Diabetes",
+        "Novo Nordisk",
+        "Ozempic",
+        "Acquired",
         "Podcast"
       ]
     },
@@ -655,9 +797,14 @@
       "datePublished": "2001-03-23",
       "keywords": [
         "History",
-        "Gaming",
-        "Wizards of the Coast",
+        "Business",
         "Startup",
+        "Gaming",
+        "Culture",
+        "John Tynes",
+        "Peter Adkison",
+        "Wizards of the Coast",
+        "Magic: The Gathering",
         "Article"
       ]
     },
@@ -669,9 +816,15 @@
       "datePublished": "2001-03-26",
       "keywords": [
         "History",
-        "Gaming",
-        "Wizards of the Coast",
+        "Business",
         "Startup",
+        "Gaming",
+        "Culture",
+        "Brand Management",
+        "John Tynes",
+        "Peter Adkison",
+        "Wizards of the Coast",
+        "Magic: The Gathering",
         "Article"
       ]
     },
@@ -685,7 +838,10 @@
         "History",
         "Business",
         "Healthcare",
+        "Startup",
+        "Judith Faulkner",
         "Epic Systems",
+        "Acquired",
         "Podcast"
       ]
     },
@@ -697,9 +853,11 @@
       "datePublished": "2025-06-02",
       "keywords": [
         "History",
-        "Acquired",
-        "Microsoft",
+        "Business",
+        "Cloud",
         "Steve Ballmer",
+        "Microsoft",
+        "Acquired",
         "Podcast"
       ]
     },
@@ -711,8 +869,11 @@
       "datePublished": "2026-05-18",
       "keywords": [
         "History",
+        "Engineering",
         "Programming Languages",
+        "C++",
         "Bjarne Stroustrup",
+        "Bell Labs",
         "Podcast"
       ]
     },
@@ -727,7 +888,9 @@
         "Engineering",
         "Turing Award",
         "Security",
+        "Cryptography",
         "Martin Hellman",
+        "NSA",
         "Podcast"
       ]
     },
@@ -740,6 +903,8 @@
       "keywords": [
         "History",
         "Healthcare",
+        "Cholesterol",
+        "Statins",
         "Podcast"
       ]
     },
@@ -754,7 +919,10 @@
         "Turing Award",
         "Algorithms",
         "Distributed Systems",
+        "Concurrency",
+        "Paxos",
         "Leslie Lamport",
+        "Edsger Dijkstra",
         "Podcast"
       ]
     },
@@ -767,6 +935,8 @@
         "History",
         "Engineering",
         "Quality",
+        "Apollo 11",
+        "Margaret Hamilton",
         "Podcast"
       ]
     },
@@ -780,6 +950,9 @@
         "Engineering",
         "Design Patterns",
         "Architecture",
+        "Erich Gamma",
+        "Richard Helm",
+        "Ralph Johnson",
         "Podcast"
       ]
     },
@@ -792,9 +965,13 @@
       "keywords": [
         "History",
         "Engineering",
+        "Business",
         "Startup",
+        "Analytics",
+        "Urchin",
+        "Google Analytics",
         "Google",
-        "Analytics"
+        "Article"
       ]
     },
     {
@@ -807,8 +984,11 @@
         "History",
         "Engineering",
         "Turing Award",
+        "Programming Languages",
         "Distributed Systems",
+        "Paxos",
         "Barbara Liskov",
+        "Edsger Dijkstra",
         "Podcast"
       ]
     },
@@ -824,6 +1004,7 @@
         "Architecture",
         "UML",
         "Grady Booch",
+        "IBM",
         "Podcast"
       ]
     },
@@ -837,7 +1018,14 @@
         "History",
         "Engineering",
         "Agile",
+        "Extreme Programming",
+        "Testing",
+        "Design Patterns",
+        "AI",
         "Kent Beck",
+        "Ward Cunningham",
+        "Apple",
+        "Facebook",
         "Podcast"
       ]
     },
@@ -850,8 +1038,14 @@
       "keywords": [
         "History",
         "People",
+        "Engineering",
         "Quality",
+        "Performance",
+        "Career",
+        "Gaming",
         "Casey Muratori",
+        "Donald Knuth",
+        "Edsger Dijkstra",
         "Podcast"
       ]
     },
@@ -863,8 +1057,12 @@
       "datePublished": "2026-10-26",
       "keywords": [
         "History",
+        "Engineering",
         "Programming Languages",
+        "Unix",
         "Brian Kernighan",
+        "Dennis Ritchie",
+        "Bell Labs",
         "Podcast"
       ]
     },
@@ -876,7 +1074,11 @@
       "datePublished": "2026-10-19",
       "keywords": [
         "History",
+        "Engineering",
         "Networking",
+        "DNS",
+        "Distributed Systems",
+        "Scaling",
         "Paul Mockapetris",
         "Podcast"
       ]
@@ -889,11 +1091,15 @@
       "datePublished": "2022-11-01",
       "keywords": [
         "History",
-        "Chris Urmson",
-        "Aurora",
         "Business",
+        "Startup",
         "Scaling",
         "Self-Driving Cars",
+        "Chris Urmson",
+        "Aurora",
+        "Google",
+        "Waymo",
+        "Uber",
         "Podcast"
       ]
     }
