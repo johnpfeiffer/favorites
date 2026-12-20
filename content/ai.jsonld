@@ -185,7 +185,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Thomas Ptacek (Fly): My AI Skeptic Friends Are All Nuts - pragmatic coders are getting utility from LLMs",
+      "name": "Thomas Ptacek: My AI Skeptic Friends Are All Nuts - pragmatic coders are getting utility from LLMs",
       "url": "https://fly.io/blog/youre-all-nuts/",
       "archivedAt": "https://web.archive.org/web/20260902071741/https://fly.io/blog/youre-all-nuts/",
       "datePublished": "2025-06-02",
@@ -312,7 +312,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Agentic Conversations: Agents are Just While Loops with Hamza Tahir (ZenML)",
+      "name": "Agents are Just While Loops with Hamza Tahir (ZenML)",
       "url": "https://podcasts.apple.com/us/podcast/agents-are-just-while-loops/id1505372978?i=1000767970107",
       "datePublished": "2026-05-15",
       "keywords": [
@@ -1124,7 +1124,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Agentic Conversations: Dave Nunez (Falconer) - Why Stripe cut 500,000 internal docs down to 5,000 (less-is-more documentation for agentic context)",
+      "name": "Dave Nunez (Falconer) - Why Stripe cut 500,000 internal docs down to 5,000 (less-is-more documentation for agentic context)",
       "url": "https://home.mlops.community/public/videos/why-stripe-cut-500000-internal-docs-down-to-5000",
       "archivedAt": "https://podcasts.apple.com/us/podcast/agentic-conversations-formally-mlops-community/id1505372978?i=1000801637091",
       "datePublished": "2026-11-13",
