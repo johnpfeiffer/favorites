@@ -5,7 +5,7 @@
   "itemListElement": [
     {
       "@type": "PodcastEpisode",
-      "name": "Go Time: Golang context.Context package",
+      "name": "Golang context.Context package",
       "url": "https://changelog.com/gotime/143",
       "datePublished": "2020-08-20",
       "keywords": [
@@ -1420,7 +1420,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Peterman Pod: Turing Award winner Mike Stonebraker interviewed about Postgres, disagreeing with Google, and future problems",
+      "name": "Turing Award winner Mike Stonebraker interviewed about Postgres, disagreeing with Google, and future problems",
       "url": "https://www.developing.dev/p/turing-award-winner-postgres-disagreeing",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835?i=1000762376752",
       "datePublished": "2026-04-20",
