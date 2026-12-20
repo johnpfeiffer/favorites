@@ -1,6 +1,7 @@
 """Read local Favorites keywords and titles. No network or writes."""
 import argparse
 import json
+import re
 import unicodedata
 from collections import defaultdict
 from pathlib import Path
@@ -19,11 +20,43 @@ def matches_term(query, value):
     return query in fold(value)
 
 
+def filter_key(label):
+    # Match johnpfeiffer/links app/src/models/tag.ts (Tag.fromLabel).
+    return re.sub(r"[^a-zA-Z0-9]+", "-", label).strip("-").lower()
+
+
+def examples(hits, limit):
+    # Spread examples across categories before repeating any one category.
+    first, rest = {}, []
+    for item in hits:
+        category = item["keywords"][0] if item["keywords"] else None
+        if category in first:
+            rest.append(item)
+        else:
+            first[category] = item
+    for item in (list(first.values()) + rest)[:limit]:
+        print(f"    {item['name']} | {', '.join(item['keywords'])}")
+
+
+def preview_filter(keys, labels, records, limit):
+    print("https://feneky.com/links/tags/" + "/".join(keys))
+    for key, terms in keys.items():
+        stored = {label for label in labels if filter_key(label) == key}
+        if len(stored | terms) > 1:
+            print(f"  Filter key collision ({key}): {', '.join(sorted(stored | terms))}")
+    hits = [item for item in records
+            if keys.keys() <= {filter_key(tag) for tag in item["keywords"]}]
+    print(f"  local records: {len(hits)}")
+    examples(hits, limit)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("terms", nargs="*", help="one or more tag or title fragments")
-    parser.add_argument("--all", action="store_true", help="list all tags and counts")
-    parser.add_argument("--limit", type=int, default=3, help="examples per term")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--all", action="store_true", help="list all tags and counts")
+    mode.add_argument("--filter", action="store_true", help="preview one Links URL matching all labels locally")
+    parser.add_argument("--limit", type=int, default=3, help="examples per group")
     args = parser.parse_args()
     if args.limit < 0:
         parser.error("--limit must be nonnegative")
@@ -46,6 +79,16 @@ def main():
             print(f"{len(labels[name])}\t{name}")
         return
 
+    if args.filter:
+        keys = defaultdict(set)
+        for term in args.terms:
+            key = filter_key(term)
+            if not key:
+                parser.error(f"no usable Links filter key for {term!r}")
+            keys[key].add(term)
+        preview_filter(keys, labels, records, args.limit)
+        return
+
     entities = json.loads(Path("graph/entities.json").read_text(encoding="utf-8"))["entities"]
     path = Path(__file__).resolve().parents[1] / "references" / "precedents.json"
     precedents = {k.casefold(): v for k, v in json.loads(path.read_text(encoding="utf-8")).items()}
@@ -65,24 +108,18 @@ def main():
             print(f"  {tag} ({len(labels[tag])})")
         if len(matches) > 8:
             print(f"  {len(matches) - 8} more tags, narrow the query")
-        hits = labels[matches[0]] if matches else [
-            r for r in records if matches_term(query, r["name"])]
-        if not hits:
+        # A tag can be well established and still missing from a relevant title.
+        matched = set(matches)
+        titles = [r for r in records if matched.isdisjoint(r["keywords"])
+                  and matches_term(query, r["name"])]
+        if not matches and not titles:
             print("  No matching tags or titles")
-            continue
-        if not args.limit:
-            continue
-        print(f"  Examples for {matches[0]}" if matches else "  Title matches only")
-        # Spread examples across categories before repeating any one category.
-        first, rest = {}, []
-        for item in hits:
-            category = item["keywords"][0] if item["keywords"] else None
-            if category in first:
-                rest.append(item)
-            else:
-                first[category] = item
-        for item in (list(first.values()) + rest)[:args.limit]:
-            print(f"    {item['name']} | {', '.join(item['keywords'])}")
+        if matches and args.limit:
+            print(f"  Examples for {matches[0]}")
+            examples(labels[matches[0]], args.limit)
+        if titles:
+            print(f"  Title matches only ({len(titles)}, review individually)")
+            examples(titles, args.limit)
 
 
 if __name__ == "__main__":
