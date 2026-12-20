@@ -23,7 +23,7 @@ jq -r '.itemListElement[] | select((.archivedAt // "") == "") | "archivedAt\t\(.
 jq -r '.itemListElement[] | select(.datePublished == null) | "datePublished\t\(.name)"' content/business.jsonld
 ```
 
-For alternates and blocked canonicals, `https://archive.org/wayback/available?url=<url>` returns the closest snapshot without save rate limits.
+For alternates and blocked canonicals, `https://archive.org/wayback/available?url=<url>` returns the closest snapshot without save rate limits. Treat an empty result as unproven, not absent: it missed existing captures twice in the business audit (gwern.net, bothsidesofthetable.com). Before saving fresh, confirm by resolving `https://web.archive.org/web/<year>/<url>` (redirects to the nearest snapshot) or CDX. Saves are target-specific: archive.org pages refuse with 523, gwern.net with 403, Medium with 520. When Wayback refuses, archive.today has precedent in `history.jsonld`: check `https://archive.ph/newest/<url>` for an existing capture, and never script fresh archive.today saves (they require a browser captcha). A capture whose body says "Got an HTTP 302 ... Redirecting" is a redirect record, not an archived copy; keep looking or retain the original URL for provenance.
 
 | Signal | Next action |
 | --- | --- |
