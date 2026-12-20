@@ -19,7 +19,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "The Social Radar: Y Combinator's secret weapon with Jessica Livingston",
+      "name": "Lenny's Podcast: The Social Radar - Y Combinator's secret weapon with Jessica Livingston",
       "url": "https://www.lennysnewsletter.com/p/the-social-radar-jessica-livingston",
       "datePublished": "2024-06-27",
       "keywords": [
@@ -108,7 +108,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Joel Spolsky on Startups, Growth, and Valuation",
+      "name": "SE Radio 373: Joel Spolsky on Startups, Growth, and Valuation",
       "url": "https://se-radio.net/2019/07/episode-373-joel-spolsky-on-startups-growth-and-valuation/",
       "datePublished": "2019-07-18",
       "keywords": [
@@ -136,7 +136,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "This Week In Startups e1062 with guests Acquired's Ben and David",
+      "name": "This Week in Startups e1062: News Roundtable with Acquired's Ben Gilbert and David Rosenthal",
       "url": "https://podcasts.apple.com/us/podcast/e1062-news-roundtable-acquired-fm-co-hosts-ben-gilbert/id315114957?i=1000475216938",
       "archivedAt": "https://www.youtube.com/watch?v=LDhsBistb3M",
       "datePublished": "2020-05-20",
@@ -149,7 +149,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "HBR How venture capital works (Bob Zider 1998)",
+      "name": "How venture capital works by Bob Zider",
       "url": "https://hbr.org/1998/11/how-venture-capital-works",
       "datePublished": "1998-11-01",
       "keywords": [
@@ -171,7 +171,7 @@
     },
     {
       "@type": "VideoObject",
-      "name": "Delian Asparouhov: Inside the Walls of Founders Fund, (how VCs think with interviewer Harry Stebbings)",
+      "name": "20VC: Delian Asparouhov - Inside the Walls of Founders Fund (how VCs think)",
       "url": "https://www.youtube.com/watch?v=ZAScF7kEzOw",
       "datePublished": "2024-07-29",
       "keywords": [
@@ -182,7 +182,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Invest Like the Best: A Conversation with Charlie Munger & John Collison (EP.355)",
+      "name": "Invest Like the Best: A Conversation with Charlie Munger and John Collison (EP.355)",
       "url": "https://colossus.com/episode/munger-a-conversation-with-charlie-munger-john-collison/",
       "archivedAt": "https://web.archive.org/web/20240720064950/https://joincolossus.com/episodes/76168278/munger-a-conversation-with-charlie-munger-john-collison",
       "datePublished": "2023-12-05",
@@ -196,7 +196,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Invest Like the Best: Founder vs Investor with Elizabeth Zalman & Jerry Neumann (EP.351)",
+      "name": "Invest Like the Best: Founder vs Investor with Elizabeth Zalman and Jerry Neumann (EP.351)",
       "url": "https://colossus.com/episode/zalman-founder-vs-investor/",
       "archivedAt": "https://web.archive.org/web/20240813142612/https://joincolossus.com/episodes/90886887/zalman-founder-vs-investor",
       "datePublished": "2023-11-07",
@@ -447,7 +447,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Reboot Podcast #45: What's Love Got to Do with It? - Brad Feld & Fred Wilson (candid VC board member and investor dynamics)",
+      "name": "Reboot Podcast #45: What's Love Got to Do with It? - Brad Feld and Fred Wilson (candid VC board member and investor dynamics)",
       "url": "https://www.reboot.io/episode/45-whats-love-got-to-do-with-it-fred-wilson-brad-feld/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-reboot-podcast/id918963927?i=1000373569252",
       "datePublished": "2016-08-01",
@@ -547,7 +547,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Techmeme Ride Home: How To Know When To Kill Your Startup (lessons from a startup shutdown)",
+      "name": "How To Know When To Kill Your Startup (lessons from a startup shutdown)",
       "url": "https://web.archive.org/web/20241119021851/https://www.ridehome.info/show/techmeme-ride-home/bns-how-to-know-when-to-kill-your-startup/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/techmeme-ride-home/id1355212895?i=1000677181602",
       "datePublished": "2024-11-16",
@@ -587,7 +587,7 @@
     },
     {
       "@type": "Article",
-      "name": "Bloomberg: Crypto Mystery - Where's the $69 Billion Backing the Stablecoin Tether?",
+      "name": "Crypto Mystery - Where's the $69 Billion Backing the Stablecoin Tether?",
       "url": "https://www.bloomberg.com/news/features/2021-10-07/crypto-mystery-where-s-the-69-billion-backing-the-stablecoin-tether",
       "archivedAt": "https://web.archive.org/web/20260723164146/https://www.bloomberg.com/news/features/2021-10-07/crypto-mystery-where-s-the-69-billion-backing-the-stablecoin-tether",
       "datePublished": "2021-10-07",
@@ -702,7 +702,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "SaaS Growth Blog: From Pre-Seed to Series C - Startup Funding Rounds Explained",
+      "name": "From Pre-Seed to Series C - Startup Funding Rounds Explained",
       "url": "https://medium.com/the-saas-growth-blog/from-pre-seed-to-series-c-startup-funding-rounds-explained-f6647156e28b",
       "archivedAt": "https://web.archive.org/web/20250720173437/https://medium.com/the-saas-growth-blog/from-pre-seed-to-series-c-startup-funding-rounds-explained-f6647156e28b",
       "datePublished": "2017-08-29",
@@ -728,7 +728,7 @@
     },
     {
       "@type": "Article",
-      "name": "A16z: Why Software is Eating the World (Marc Andreessen)",
+      "name": "Why Software is Eating the World (Marc Andreessen)",
       "url": "https://a16z.com/why-software-is-eating-the-world/",
       "archivedAt": "https://web.archive.org/web/20261005214928/https://a16z.com/why-software-is-eating-the-world/",
       "datePublished": "2011-08-20",
@@ -767,7 +767,7 @@
     },
     {
       "@type": "Article",
-      "name": "Visual Capitalist: How Big Tech Makes Their Billions",
+      "name": "How Big Tech Makes Their Billions",
       "url": "https://www.visualcapitalist.com/how-big-tech-makes-their-billions-2020/",
       "archivedAt": "https://web.archive.org/web/20260906160224/https://www.visualcapitalist.com/how-big-tech-makes-their-billions-2020/",
       "datePublished": "2020-07-06",
