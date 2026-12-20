@@ -29,7 +29,8 @@
         "Y Combinator",
         "Leadership",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261025210931/https://www.lennysnewsletter.com/p/the-social-radar-jessica-livingston"
     },
     {
       "@type": "Book",
@@ -41,19 +42,21 @@
         "Startup",
         "Entrepreneurship",
         "Book"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261216171315/https://theleanstartup.com/"
     },
     {
       "@type": "BlogPosting",
       "name": "Commoditize Your Complement",
       "url": "https://gwern.net/complement",
-      "datePublished": null,
+      "datePublished": "2018-03-17",
       "keywords": [
         "Business",
         "Strategy",
         "Open Source",
         "Blog"
-      ]
+      ],
+      "archivedAt": "https://archive.ph/20261014092731/https://gwern.net/complement"
     },
     {
       "@type": "PodcastEpisode",
@@ -77,7 +80,8 @@
         "Economics",
         "Psychology",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20240704182156/https://www.bloomberg.com/news/audio/2024-06-28/odd-lots-the-theory-on-why-everyone-went-crazy-podcast"
     },
     {
       "@type": "PodcastEpisode",
@@ -104,7 +108,8 @@
         "Philosophy",
         "Success",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260912084556/https://nav.al/accountability-leverage"
     },
     {
       "@type": "PodcastEpisode",
@@ -118,7 +123,8 @@
         "CTO",
         "Leadership",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260905110828/https://se-radio.net/2019/07/episode-373-joel-spolsky-on-startups-growth-and-valuation/"
     },
     {
       "@type": "Article",
@@ -132,7 +138,8 @@
         "LinkedIn",
         "Square",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://genius.com/Keith-rabois-lecture-14-how-to-operate-annotated?referent_id=4336630#note-4336630"
     },
     {
       "@type": "PodcastEpisode",
@@ -156,7 +163,8 @@
         "Business",
         "VC",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261115061124/https://hbr.org/1998/11/how-venture-capital-works"
     },
     {
       "@type": "Article",
@@ -167,7 +175,8 @@
         "Business",
         "VC",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260720192926/https://vcstarterkit.substack.com/p/how-vcs-make-money"
     },
     {
       "@type": "VideoObject",
@@ -178,7 +187,8 @@
         "Business",
         "VC",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260217231203/https://www.youtube.com/watch?v=ZAScF7kEzOw"
     },
     {
       "@type": "PodcastEpisode",
@@ -716,7 +726,7 @@
     {
       "@type": "BlogPosting",
       "name": "Both Sides of the Table: How Much Should You Raise in Your VC Round and What is a VC Looking at in Your Model",
-      "url": "https://bothsidesofthetable.com/how-much-should-you-raise-in-your-vc-round-and-what-is-a-vc-looking-at-in-your-model-3b79ff436b63",
+      "url": "https://medium.com/both-sides-of-the-table/how-much-should-you-raise-in-your-vc-round-and-what-is-a-vc-looking-at-in-your-model-3b79ff436b63",
       "datePublished": "2018-05-29",
       "keywords": [
         "Business",
@@ -724,7 +734,8 @@
         "Startup",
         "Mark Suster",
         "Blog"
-      ]
+      ],
+      "archivedAt": "https://bothsidesofthetable.com/how-much-should-you-raise-in-your-vc-round-and-what-is-a-vc-looking-at-in-your-model-3b79ff436b63"
     },
     {
       "@type": "Article",
@@ -814,7 +825,8 @@
         "Startup",
         "Jerry Colonna",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "http://thisweekinstartups.com/thisweekin-startups/advice-biggest-mistakes-founders-startups-jerry-colonna/"
     },
     {
       "@type": "PodcastEpisode",
