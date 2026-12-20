@@ -117,7 +117,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Just About Managing (People) - Go Time Podcast",
+      "name": "Just About Managing (People)",
       "url": "https://changelog.com/gotime/203",
       "datePublished": "2021-10-28",
       "keywords": [
@@ -129,7 +129,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Managing Programmers with Ron Lichty",
+      "name": "SE Radio 306: Managing Programmers with Ron Lichty",
       "url": "https://se-radio.net/2017/10/se-radio-episode-306-ron-lichty-on-managing-programmers",
       "datePublished": "2017-10-17",
       "keywords": [
@@ -140,7 +140,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Motivating Programmers with Marcus Blankenship",
+      "name": "SE Radio 374: Motivating Programmers with Marcus Blankenship",
       "url": "https://se-radio.net/2019/07/episode-374-marcus-blankenship-on-motivating-programmers/",
       "datePublished": "2019-07-25",
       "keywords": [
@@ -167,7 +167,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Scaling Technology and Organization with Randy Shoup",
+      "name": "SE Radio 355: Scaling Technology and Organization with Randy Shoup",
       "url": "https://se-radio.net/2019/02/se-radio-episode-355-randy-shoup-scaling-technology-and-organization/",
       "datePublished": "2019-02-08",
       "keywords": [
@@ -208,7 +208,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Revitalizing a Cross-functional Product Organization",
+      "name": "SE Radio 340: Revitalizing a Cross-functional Product Organization",
       "url": "https://se-radio.net/2018/10/se-radio-episode-340-lara-hogan-and-deepa-subramaniam-on-revitalizing-a-cross-functional-product-organization",
       "datePublished": "2018-10-03",
       "keywords": [
@@ -363,7 +363,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "The Happier Podcast: Shane Parrish on how to make Good Decisions",
+      "name": "10% Happier: Shane Parrish on how to make Good Decisions",
       "url": "https://podcasts.apple.com/us/podcast/how-to-make-good-decisions-shane-parrish/id1087147821?i=1000631441369",
       "datePublished": "2023-10-09",
       "keywords": [
@@ -376,7 +376,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "The Happier Podcast: Laura Vanderkam on Time Management",
+      "name": "10% Happier: Laura Vanderkam on Time Management",
       "url": "https://podcasts.apple.com/us/podcast/9-strategies-for-managing-your-time-laura-vanderkam/id1087147821?i=1000614544564",
       "datePublished": "2023-06-05",
       "keywords": [
@@ -388,7 +388,7 @@
     },
     {
       "@type": "Article",
-      "name": "Making Better Decisions with Annie Duke",
+      "name": "Lenny's Podcast: Making Better Decisions with Annie Duke",
       "url": "https://www.lennysnewsletter.com/p/making-better-decisions-annie-duke",
       "datePublished": "2024-05-02",
       "keywords": [
@@ -599,7 +599,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Manager-Tools: Assumptive Goal Setting - be proactive",
+      "name": "Manager Tools: Assumptive Goal Setting - be proactive",
       "url": "https://www.manager-tools.com/2011/01/assumptive-goal-setting",
       "datePublished": "2011-01-03",
       "keywords": [
@@ -613,7 +613,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Manager-Tools: Mid-Year review of goals and progress",
+      "name": "Manager Tools: Mid-Year review of goals and progress",
       "url": "https://www.manager-tools.com/2009/07/midyear-goals-review-part-1",
       "datePublished": "2009-07-16",
       "keywords": [
@@ -666,7 +666,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "HBR: How Do I Hold My Team Accountable?",
+      "name": "How Do I Hold My Team Accountable?",
       "url": "https://hbr.org/podcast/2022/05/how-do-i-hold-my-team-accountable",
       "datePublished": "2022-05-16",
       "keywords": [
@@ -988,7 +988,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Build Robust Relationships with Carole Robin",
+      "name": "Lenny's Podcast: Build Robust Relationships with Carole Robin",
       "url": "https://www.lennysnewsletter.com/p/build-robust-relationships-carole-robin",
       "datePublished": "2024-04-25",
       "keywords": [
@@ -1094,7 +1094,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "First Round: The Anatomy of the Perfect Technical Interview",
+      "name": "The Anatomy of the Perfect Technical Interview",
       "url": "https://review.firstround.com/the-anatomy-of-the-perfect-technical-interview-from-a-former-amazon-vp/",
       "archivedAt": "https://web.archive.org/web/20210211090045/https://firstround.com/review/The-anatomy-of-the-perfect-technical-interview-from-a-former-Amazon-VP/",
       "datePublished": "2015-02-05",
@@ -1108,7 +1108,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "First Round: What You Want in a VP Eng",
+      "name": "What You Want in a VP Eng",
       "url": "https://review.firstround.com/what-you-want-in-a-vp-eng-from-the-recruiters-behind-twitter-and-linkedin/",
       "archivedAt": "https://web.archive.org/web/20210127205748/https://firstround.com/review/What-You-Want-in-a-VP-Eng-from-the-Recruiters-Behind-Twitter-and-LinkedIn/",
       "datePublished": "2015-02-05",
@@ -1216,7 +1216,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "HBR: How Can I Get Along with My Difficult Boss?",
+      "name": "How Can I Get Along with My Difficult Boss?",
       "url": "https://hbr.org/podcast/2022/09/how-can-i-get-along-with-my-difficult-boss-from-hbrs-women-at-work",
       "datePublished": "2022-09-19",
       "keywords": [
@@ -1229,7 +1229,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "HBR: How Do I Overcome My Disillusionment with the Executive Team?",
+      "name": "How Do I Overcome My Disillusionment with the Executive Team?",
       "url": "https://hbr.org/podcast/2022/11/how-do-i-overcome-my-disillusionment-with-the-executive-team",
       "datePublished": "2022-11-28",
       "keywords": [
@@ -1242,7 +1242,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Engineering Maturity with Jean Denis Greze",
+      "name": "SE Radio 359: Engineering Maturity with Jean Denis Greze",
       "url": "https://se-radio.net/2019/03/se-radio-episode-359-engineering-maturity-with-jean-denis-greze/",
       "datePublished": "2019-03-08",
       "keywords": [
@@ -1281,7 +1281,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Speaking at Tech Conferences with Karl Hughes",
+      "name": "SE Radio 403: Speaking at Tech Conferences with Karl Hughes",
       "url": "https://se-radio.net/2020/03/episode-403-karl-hughes-on-speaking-at-tech-conferences/",
       "datePublished": "2020-03-18",
       "keywords": [
@@ -1356,7 +1356,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Lenny's Newsletter: The Essence of Product Management",
+      "name": "Lenny's Podcast: The Essence of Product Management",
       "url": "https://www.lennysnewsletter.com/p/the-essence-of-product-management",
       "datePublished": "2023-12-21",
       "keywords": [
@@ -1368,7 +1368,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Lenny's Newsletter: Product Management Theater with Marty Cagan",
+      "name": "Lenny's Podcast: Product Management Theater with Marty Cagan",
       "url": "https://www.lennysnewsletter.com/p/product-management-theater-marty",
       "datePublished": "2024-03-10",
       "keywords": [
@@ -1381,7 +1381,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Lenny's Newsletter: The Nature of Product with Marty Cagan",
+      "name": "Lenny's Podcast: The Nature of Product with Marty Cagan",
       "url": "https://www.lennysnewsletter.com/p/the-nature-of-product-marty-cagan",
       "datePublished": "2022-08-21",
       "keywords": [
@@ -1394,7 +1394,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Lenny's Newsletter: Mastering Product Strategy and Growing as a PM with Maggie Crowley",
+      "name": "Lenny's Podcast: Mastering Product Strategy and Growing as a PM with Maggie Crowley",
       "url": "https://www.lennysnewsletter.com/p/mastering-product-strategy-and-growing",
       "datePublished": "2023-11-05",
       "keywords": [
@@ -1432,7 +1432,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "First Round: 13 Exercises for Work's Toughest Situations",
+      "name": "13 Exercises for Work's Toughest Situations",
       "url": "https://review.firstround.com/these-13-exercises-will-prepare-you-for-works-toughest-situations/",
       "archivedAt": "https://web.archive.org/web/20210109052259/https://firstround.com/review/these-13-exercises-will-prepare-you-for-works-toughest-situations/",
       "datePublished": "2017-10-17",
@@ -1458,7 +1458,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "First Round: 6 Must Reads for Scaling Yourself as a Leader",
+      "name": "6 Must Reads for Scaling Yourself as a Leader",
       "url": "https://review.firstround.com/our-6-must-reads-for-scaling-yourself-as-a-leader/",
       "archivedAt": "https://web.archive.org/web/20210127203719/https://firstround.com/review/our-6-must-reads-for-scaling-yourself-as-a-leader/",
       "datePublished": "2017-07-20",
@@ -1485,7 +1485,7 @@
     },
     {
       "@type": "Article",
-      "name": "HN Discussion: Signs of a Great Manager (2019)",
+      "name": "HN Discussion: Signs of a Great Manager",
       "url": "https://news.ycombinator.com/item?id=20230133",
       "datePublished": "2019-06-20",
       "keywords": [
@@ -1496,7 +1496,7 @@
     },
     {
       "@type": "Article",
-      "name": "HN Discussion: Engineering Management (2017)",
+      "name": "HN Discussion: Engineering Management",
       "url": "https://news.ycombinator.com/item?id=14381264",
       "datePublished": "2017-05-20",
       "keywords": [
@@ -1656,7 +1656,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "HBR: 8 Ways Leaders Delegate Successfully",
+      "name": "8 Ways Leaders Delegate Successfully",
       "url": "https://hbr.org/2019/08/8-ways-leaders-delegate-successfully",
       "datePublished": "2019-08-15",
       "keywords": [
@@ -1697,7 +1697,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "HBR: How to Handle Feeling Overworked",
+      "name": "How to Handle Feeling Overworked",
       "url": "https://hbr.org/podcast/2021/12/how-to-handle-feeling-overworked",
       "datePublished": "2021-12-08",
       "keywords": [
@@ -1710,7 +1710,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "HBR: On the Brink of Burnout",
+      "name": "On the Brink of Burnout",
       "url": "https://hbr.org/podcast/2021/02/on-the-brink-of-burnout",
       "datePublished": "2021-02-01",
       "keywords": [
@@ -1724,7 +1724,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "HBR: How Can I Set the Right Boundaries in a New Job?",
+      "name": "How Can I Set the Right Boundaries in a New Job?",
       "url": "https://hbr.org/podcast/2024/05/how-can-i-set-the-right-boundaries-in-a-new-job",
       "datePublished": "2024-05-20",
       "keywords": [
@@ -1737,7 +1737,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "HBR: How Do I Get Results Without Feeling Burned Out?",
+      "name": "How Do I Get Results Without Feeling Burned Out?",
       "url": "https://hbr.org/podcast/2024/03/how-do-i-get-results-without-feeling-burned-out",
       "datePublished": "2024-03-25",
       "keywords": [
@@ -1789,7 +1789,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Reorganizations with Han Yuan",
+      "name": "SE Radio 601: Reorganizations with Han Yuan",
       "url": "https://se-radio.net/2024/02/se-radio-601-han-yuan-on-reorganizations/",
       "datePublished": "2024-02-01",
       "keywords": [
@@ -1981,7 +1981,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Growing Into a VPE - Patterns & Anti-Patterns (Cathy Polinsky and Jerry Krikheli and Richard Wong and Erica Lockheimer and Claire Lew)",
+      "name": "Growing Into a VPE - Patterns and Anti-Patterns (Cathy Polinsky and Jerry Krikheli and Richard Wong and Erica Lockheimer and Claire Lew)",
       "url": "https://sfelc.com/podcasts/growing-into-a-vpe-patterns-and-anti-patterns-cathy-polinsky-jerry-krikheli-richard-wong-erica-lockheimer-claire-lew",
       "archivedAt": "https://podcasts.apple.com/us/podcast/growing-into-a-vpe-patterns-anti-patterns-ft-cathy/id1481996448?i=1000490290588",
       "datePublished": "2020-09-06",
@@ -1997,7 +1997,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "HBR: What Only the CEO Can Do",
+      "name": "What Only the CEO Can Do",
       "url": "https://hbr.org/2009/05/what-only-the-ceo-can-do",
       "datePublished": "2009-05-01",
       "keywords": [
@@ -2049,7 +2049,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "HBR: How Do I Avoid a Career Plateau at Midlife?",
+      "name": "How Do I Avoid a Career Plateau at Midlife?",
       "url": "https://hbr.org/podcast/2024/04/how-do-i-avoid-a-career-plateau-at-midlife",
       "datePublished": "2024-04-22",
       "keywords": [
@@ -2166,7 +2166,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Honeycomb: An Engineering Manager's Bill of Rights (and Responsibilities)",
+      "name": "An Engineering Manager's Bill of Rights (and Responsibilities)",
       "url": "https://www.honeycomb.io/blog/an-engineering-managers-bill-of-rights-and-responsibilities",
       "archivedAt": "https://web.archive.org/web/20260419044642/https://www.honeycomb.io/blog/an-engineering-managers-bill-of-rights-and-responsibilities",
       "datePublished": "2022-08-18",
@@ -2181,7 +2181,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Stack Overflow: Paging Charity! How can engineering leaders avoid becoming Bond villains?",
+      "name": "Paging Charity! How can engineering leaders avoid becoming Bond villains?",
       "url": "https://stackoverflow.blog/2026/06/26/paging-charity-how-can-engineering-leaders-avoid-becoming-bond-villains/",
       "archivedAt": "https://web.archive.org/web/20260728044134/https://stackoverflow.blog/2026/06/26/paging-charity-how-can-engineering-leaders-avoid-becoming-bond-villains/",
       "datePublished": "2026-06-26",
@@ -2195,7 +2195,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Linear: Why and how we do work trials at Linear",
+      "name": "Why and how we do work trials at Linear",
       "url": "https://linear.app/now/why-and-how-we-do-work-trials-at-linear",
       "archivedAt": "https://web.archive.org/web/20260725204808/https://linear.app/now/why-and-how-we-do-work-trials-at-linear",
       "datePublished": "2023-12-13",
@@ -2278,7 +2278,7 @@
     },
     {
       "@type": "Article",
-      "name": "LeadDev: The reality of being a VP of Engineering (Honeycomb's Emily Nakashima)",
+      "name": "The reality of being a VP of Engineering (Honeycomb's Emily Nakashima)",
       "url": "https://leaddev.com/career-development/reality-being-vp-engineering",
       "archivedAt": "https://web.archive.org/web/20260315054719/https://leaddev.com/career-development/reality-being-vp-engineering",
       "datePublished": "2023-09-28",
@@ -2366,7 +2366,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Radical Candor: Closing the Loop - FAQ Finale 6 | 29",
+      "name": "Radical Candor: Closing the Loop - FAQ Finale (S6E29)",
       "url": "https://www.radicalcandor.com/podcast/radical-candor-faq-6-29",
       "archivedAt": "https://podcasts.apple.com/us/podcast/radical-candor-communication-at-work/id1188489488?i=1000662492841",
       "datePublished": "2024-07-31",
@@ -2424,7 +2424,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Engineering Leadership Podcast: Resource Advocacy, Frameworks for Saying Yes/No, and Removing Critical Points of Failure with Megan Kacholia",
+      "name": "ELC: Resource Advocacy, Frameworks for Saying Yes/No, and Removing Critical Points of Failure with Megan Kacholia",
       "url": "https://sfelc.com/podcasts/resource-advocacy-frameworks-for-saying-yes-and-no",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000603131739",
       "datePublished": "2023-03-07",
@@ -2494,7 +2494,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Managing Up: What If Meetings… Were Good, Actually?",
+      "name": "What If Meetings… Were Good, Actually?",
       "url": "https://www.managingup.show/episodes/what-if-meetings-were-good-actually",
       "archivedAt": "https://podcasts.apple.com/us/podcast/managing-up/id1412411569?i=1000642795296",
       "datePublished": "2024-01-24",
@@ -2508,7 +2508,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Engineering Leadership Podcast: Increasing Capacity to Win in an Economic Downturn, Cultivating a Founder's Mindset, and Product Ownership in Engineering with Shadi Rostami",
+      "name": "ELC: Increasing Capacity to Win in an Economic Downturn, Cultivating a Founder's Mindset, and Product Ownership in Engineering with Shadi Rostami",
       "url": "https://sfelc.com/podcasts/increasing-capacity-to-win-in-an-economic-downturn",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000599538711",
       "datePublished": "2023-02-14",
@@ -2550,7 +2550,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "The Knowledge Project: Shreyas Doshi - Better Teams, Better Products (#175)",
+      "name": "Knowledge Project: Shreyas Doshi - Better Teams, Better Products (#175)",
       "url": "https://fs.blog/knowledge-project-podcast/shreyas-doshi/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-knowledge-project-with-shane-parrish/id990149481?i=1000626771622",
       "datePublished": "2023-09-05",
@@ -2578,7 +2578,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Lenny's Podcast: Strategies for Becoming Less Distracted and Improving Focus with Nir Eyal (create and keep focus)",
+      "name": "Lenny's Podcast: Strategies for Becoming Less Distracted and Improving Focus with Nir Eyal",
       "url": "https://www.lennysnewsletter.com/p/strategies-for-becoming-less-distractible",
       "archivedAt": "https://podcasts.apple.com/us/podcast/lennys-podcast-product-career-growth/id1627920305?i=1000640007176",
       "datePublished": "2023-12-29",
@@ -2604,7 +2604,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Lenny's Podcast: Brian Chesky's New Playbook (Chesky takes over again)",
+      "name": "Lenny's Podcast: Brian Chesky's New Playbook",
       "url": "https://www.lennysnewsletter.com/p/brian-cheskys-contrarian-approach",
       "archivedAt": "https://podcasts.apple.com/us/podcast/lennys-podcast-product-career-growth/id1627920305?i=1000634526343",
       "datePublished": "2023-11-12",
@@ -2645,7 +2645,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Thomas Ptacek (sockpuppet.org): The Hiring Post - hilarious because it is true",
+      "name": "Thomas Ptacek: The Hiring Post - hilarious because it is true",
       "url": "https://sockpuppet.org/blog/2015/03/06/the-hiring-post/",
       "archivedAt": "https://web.archive.org/web/20260704094022/https://sockpuppet.org/blog/2015/03/06/the-hiring-post/",
       "datePublished": "2015-03-06",
@@ -2657,7 +2657,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Academy of Product Management: The Ultimate Guide to PRDs",
+      "name": "The Ultimate Guide to PRDs",
       "url": "https://blog.academyofpm.com/p/prds",
       "archivedAt": "https://web.archive.org/web/20260415100831/https://blog.academyofpm.com/p/prds",
       "datePublished": "2023-11-27",
@@ -2788,7 +2788,7 @@
     },
     {
       "@type": "Article",
-      "name": "Plato: Handling Layoffs for the First Time (Adi Khurana)",
+      "name": "Handling Layoffs for the First Time (Adi Khurana)",
       "url": "https://web.archive.org/web/20240524124946/https://www.platohq.com/articles/handling-layoffs-for-the-first-time-926003353",
       "datePublished": "2021-07-02",
       "keywords": [
@@ -2827,7 +2827,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "CodingSans: Building High-Performance Teams in Tech (interview with Álvaro Moya)",
+      "name": "Building High-Performance Teams in Tech (interview with Álvaro Moya)",
       "url": "https://web.archive.org/web/20240523070955/https://codingsans.com/blog/building-high-performance-teams",
       "archivedAt": "https://codingsans.com/blog/building-high-performance-teams",
       "datePublished": "2022-10-12",
@@ -2840,7 +2840,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Investing 101: The Talent Vortex - Mafias and Magnets by Kyle Harrison (talent density is self-perpetuating)",
+      "name": "The Talent Vortex - Mafias and Magnets by Kyle Harrison (talent density is self-perpetuating)",
       "url": "https://investing101.substack.com/p/talent-vortex",
       "archivedAt": "https://web.archive.org/web/20260516203747/https://investing101.substack.com/p/talent-vortex",
       "datePublished": "2022-04-14",
@@ -2870,7 +2870,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Interviewing.io: How to Sabotage Your Salary Negotiation Before You Even Start (Aline Lerner)",
+      "name": "How to Sabotage Your Salary Negotiation Before You Even Start (Aline Lerner)",
       "url": "https://interviewing.io/blog/sabotage-salary-negotiation-before-even-start",
       "archivedAt": "https://web.archive.org/web/20260420055716/https://interviewing.io/blog/sabotage-salary-negotiation-before-even-start",
       "datePublished": "2023-08-22",
@@ -2897,7 +2897,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Pragmatic Engineer: Measuring Developer Productivity? A Response to McKinsey (with Kent Beck)",
+      "name": "The Pragmatic Engineer: Measuring Developer Productivity? A Response to McKinsey (with Kent Beck)",
       "url": "https://newsletter.pragmaticengineer.com/p/measuring-developer-productivity",
       "archivedAt": "https://web.archive.org/web/20260505013817/https://newsletter.pragmaticengineer.com/p/measuring-developer-productivity",
       "datePublished": "2023-08-29",
@@ -2911,7 +2911,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Org Hacking: Pioneers, Settlers, Town Planners [Wardley] (Itamar Goldminz)",
+      "name": "Pioneers, Settlers, Town Planners [Wardley] (Itamar Goldminz)",
       "url": "https://orghacking.com/pioneers-settlers-town-planners-wardley-9dcd3709cde7",
       "archivedAt": "https://web.archive.org/web/20250402074303/https://orghacking.com/pioneers-settlers-town-planners-wardley-9dcd3709cde7",
       "datePublished": "2016-04-11",
@@ -2924,7 +2924,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Mode: Facebook's 'Aha' Moment Was Simpler Than You Think (Benn Stancil) - Product Market Fit and Retention",
+      "name": "Facebook's 'Aha' Moment Was Simpler Than You Think (Benn Stancil) - Product Market Fit and Retention",
       "url": "https://mode.com/blog/facebook-aha-moment-simpler-than-you-think/",
       "archivedAt": "https://web.archive.org/web/20260801182325/https://mode.com/blog/facebook-aha-moment-simpler-than-you-think/",
       "datePublished": "2015-01-30",
@@ -2950,7 +2950,7 @@
     },
     {
       "@type": "Article",
-      "name": "HBR: Crucibles of Leadership (Bennis & Thomas: shared meaning, authentic voice, integrity, adaptive capacity)",
+      "name": "Crucibles of Leadership (Bennis and Thomas: shared meaning, authentic voice, integrity, adaptive capacity)",
       "url": "https://hbr.org/2002/09/crucibles-of-leadership",
       "archivedAt": "https://web.archive.org/web/20221101090235/https://hbr.org/2002/09/crucibles-of-leadership",
       "datePublished": "2002-09-01",
@@ -2962,7 +2962,7 @@
     },
     {
       "@type": "VideoObject",
-      "name": "Shreyas Doshi: AI and Product Management (1-hour compilation of his videos on PM adapting to AI)",
+      "name": "Shreyas Doshi: AI and Product Management (compilation of his videos on PM adapting to AI)",
       "url": "https://www.youtube.com/watch?v=2M56QjV4nWw",
       "datePublished": "2026-01-14",
       "keywords": [
@@ -3013,7 +3013,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Level-up Engineering: Guide to building cross-functional collaboration in software engineering (Ritendra Datta on empathy sessions)",
+      "name": "Level Up Engineering: Guide to building cross-functional collaboration in software engineering (Ritendra Datta on empathy sessions)",
       "url": "https://web.archive.org/web/20241005041649/https://codingsans.com/blog/cross-functional-collaboration",
       "archivedAt": "https://podcasts.apple.com/us/podcast/guide-to-building-cross-functional-collaboration-in/id1482889491?i=1000574913111",
       "datePublished": "2022-08-03",
@@ -3130,7 +3130,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Interviewing.io: How software engineering behavioral interviews are evaluated at Meta (Lior Neu-ner)",
+      "name": "How software engineering behavioral interviews are evaluated at Meta (Lior Neu-ner)",
       "url": "https://interviewing.io/blog/how-software-engineering-behavioral-interviews-are-evaluated-meta",
       "datePublished": "2023-02-13",
       "keywords": [
@@ -3154,7 +3154,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Radical Candor: Managing Managers - How to Navigate the Jump from Manager to Director 7 | 32",
+      "name": "Radical Candor: Managing Managers - How to Navigate the Jump from Manager to Director (S7E32)",
       "url": "https://www.radicalcandor.com/podcast/managing-managers-7-32",
       "archivedAt": "https://podcasts.apple.com/us/podcast/radical-candor-communication-at-work/id1188489488?i=1000720856251",
       "datePublished": "2025-08-06",
@@ -3297,7 +3297,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Radical Candor: Building Pockets of Excellence - Introducing Radical Candor to Your Team 6 | 39",
+      "name": "Radical Candor: Building Pockets of Excellence - Introducing Radical Candor to Your Team (S6E39)",
       "url": "https://www.radicalcandor.com/podcast/introducing-radical-candor-6-39/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/radical-candor-communication-at-work/id1188489488?i=1000672326485",
       "datePublished": "2024-10-09",
@@ -3311,7 +3311,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Radical Candor: Guide for New Managers | 14",
+      "name": "Radical Candor: Guide for New Managers (S1E14)",
       "url": "https://www.radicalcandor.com/podcast/s1-e14-guide-for-new-managers",
       "archivedAt": "https://podcasts.apple.com/us/podcast/radical-candor-communication-at-work/id1188489488?i=1000383822647",
       "datePublished": "2017-04-04",
@@ -3324,7 +3324,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Radical Candor: Two Managers, One Team - Making Co-Management Work 6 | 20",
+      "name": "Radical Candor: Two Managers, One Team - Making Co-Management Work (S6E20)",
       "url": "https://www.radicalcandor.com/podcast/co-management-6-20/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/radical-candor-communication-at-work/id1188489488?i=1000656363705",
       "datePublished": "2024-05-22",
@@ -3376,7 +3376,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "Kalzumeus: Salary Negotiation - Make More Money, Be More Valued (Patrick McKenzie)",
+      "name": "Salary Negotiation - Make More Money, Be More Valued (Patrick McKenzie)",
       "url": "https://www.kalzumeus.com/2012/01/23/salary-negotiation/",
       "archivedAt": "https://web.archive.org/web/20260826234406/https://www.kalzumeus.com/2012/01/23/salary-negotiation/",
       "datePublished": "2012-01-23",
@@ -3390,7 +3390,7 @@
     },
     {
       "@type": "BlogPosting",
-      "name": "High Growth Engineer: The Journey to Staff Engineer - Main Takeaways (Jordan Cutler)",
+      "name": "The Journey to Staff Engineer - Main Takeaways (Jordan Cutler)",
       "url": "https://read.highgrowthengineer.com/p/the-journey-to-staff-engineer-main",
       "archivedAt": "https://careercutler.substack.com/p/the-journey-to-staff-engineer-main",
       "datePublished": "2023-09-10",
@@ -3402,7 +3402,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "HBR: How Do I Get Out of Constant Crisis Mode? (Coaching Real Leaders)",
+      "name": "How Do I Get Out of Constant Crisis Mode? (Coaching Real Leaders)",
       "url": "https://hbr.org/podcast/2025/05/how-do-i-get-out-of-constant-crisis-mode",
       "archivedAt": "https://podcasts.apple.com/us/podcast/coaching-real-leaders/id1545444200?i=1000706381257",
       "datePublished": "2025-05-05",
@@ -3416,7 +3416,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Managing Up: Personality Conflicts and the Us vs Them Mindset",
+      "name": "Personality Conflicts and the Us vs Them Mindset",
       "url": "https://www.managingup.show/episodes/overcoming-the-us-vs-them-mindset",
       "archivedAt": "https://podcasts.apple.com/us/podcast/managing-up/id1412411569?i=1000458005929",
       "datePublished": "2019-11-27",
@@ -3442,7 +3442,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "SE Radio: Charles Humble on Professional Skills for Software Engineers",
+      "name": "SE Radio 655: Charles Humble on Professional Skills for Software Engineers",
       "url": "https://se-radio.net/2025/02/se-radio-655-charles-humble-on-professional-skills-for-software-engineers/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/software-engineering-radio-the-podcast-for/id120906714?i=1000691963328",
       "datePublished": "2025-02-13",
@@ -3951,7 +3951,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Managing Up: CTO vs. VP Engineering - What's the Difference?",
+      "name": "CTO vs. VP Engineering - What's the Difference?",
       "url": "https://www.managingup.show/episodes/895bb722",
       "archivedAt": "https://podcasts.apple.com/us/podcast/managing-up/id1412411569?i=1000421871894",
       "datePublished": "2018-10-15",
@@ -4186,7 +4186,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "ELC: Pivotal Leadership Moments and Career Decision-Making with Thuan Pham and Li Fan #170",
+      "name": "ELC 170: Pivotal Leadership Moments and Career Decision-Making with Thuan Pham and Li Fan",
       "url": "https://sfelc.com/podcasts/pivotal-leadership-moments-and-career-decision-making-thuan-pham-uber-coupang-li-fan-circle",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000648875483",
       "datePublished": "2024-03-12",
@@ -4217,7 +4217,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "ELC: Building an Empowered Career with Jean Hsu and Cate Huston #261",
+      "name": "ELC 261: Building an Empowered Career with Jean Hsu and Cate Huston",
       "url": "https://sfelc.com/podcasts/building-an-empowered-career-jean-hsu-and-cate-huston-twill-range",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000772113781",
       "datePublished": "2026-06-10",
@@ -4260,7 +4260,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "ELC: Optimizing the Product Trio with Saumya Bhatnagar #102",
+      "name": "ELC 102: Optimizing the Product Trio with Saumya Bhatnagar",
       "url": "https://sfelc.com/podcasts/optimizing-the-product-trio-saumya-bhatnagar-involve-ai",
       "datePublished": "2022-10-05",
       "keywords": [
