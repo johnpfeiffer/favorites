@@ -1036,7 +1036,8 @@
         "Concurrency",
         "Tony Hoare",
         "Paper"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261109064615/https://www.cs.cmu.edu/~crary/819-f09/Hoare78.pdf"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1708,7 +1709,7 @@
     {
       "@type": "PodcastEpisode",
       "name": "ELC: Rapid prototyping and developing your product instinct with David Crawshaw",
-      "url": "https://sfelc.com/podcasts/rapid-prototyping-and-developing-your-product-instinct-david-crawshaw",
+      "url": "https://elc.community/public/podcasts/rapid-prototyping-and-developing-your-product-instinct-david-crawshaw-tailscale",
       "archivedAt": "https://podcasts.apple.com/us/podcast/rapid-prototyping-developing-your-product-instinct/id1481996448?i=1000617768828",
       "datePublished": "2023-06-20",
       "keywords": [
@@ -1812,7 +1813,7 @@
     {
       "@type": "PodcastEpisode",
       "name": "ELC: The End-to-End Engineer - How WorkOS Collapsed the Talent Stack for High-Velocity Execution, Ownership and Better Product Decisions, with Michael Grinich",
-      "url": "https://sfelc.com/podcasts/the-end-to-end-engineer-how-workos-collapsed-the-talent-stack-for-high-velocity-execution-ownership-better-product-decisions-w-michael-grinich",
+      "url": "https://elc.community/public/podcasts/the-end-to-end-engineer-how-workos-collapsed-the-talent-stack-for-extreme-velocity-and-alignment-michael-grinich-workos",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000720692757",
       "datePublished": "2025-08-05",
       "keywords": [
@@ -2175,7 +2176,7 @@
     {
       "@type": "PodcastEpisode",
       "name": "Developing Leadership: A Changing Engineering Landscape (history of tech stacks: DVCS and SaaS)",
-      "url": "https://podcast.developingleadership.co/e/episode-1-a-changing-engineering-landscape/",
+      "url": "https://web.archive.org/web/20260510112152/https://podcast.developingleadership.co/e/episode-1-a-changing-engineering-landscape/",
       "archivedAt": "https://podcasts.apple.com/us/podcast/developing-leadership/id1575893623?i=1000528348208",
       "datePublished": "2021-07-06",
       "keywords": [
