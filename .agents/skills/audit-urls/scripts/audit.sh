@@ -12,22 +12,28 @@
 #           parallelism from datacenter IPs; if it still 429s serially, fall back
 #           to the oEmbed endpoint for a liveness verdict.
 #
-# Usage: audit.sh <workdir>
-# Reads: content/*.jsonld in the current repo (run from the repo root)
+# Usage: audit.sh <workdir> [content-glob]
+# Reads: content/*.jsonld in the current repo (run from the repo root), or the
+#        optional glob, e.g. 'content/business.jsonld' for a single-file audit
 # Writes: <workdir>/results.json   merged findings, one object per URL
 #         <workdir>/triage.tsv     status-classified list for review
 set -uo pipefail
 
-WORK="${1:?usage: audit.sh <workdir>}"
-FAV="$(dirname "$0")/../../../tools/fav/fav"
+WORK="${1:?usage: audit.sh <workdir> [content-glob]}"
+GLOB="${2:-content/*.jsonld}"
+FAV="$(dirname "$0")/../../../../tools/fav/fav"
 [ -x "$FAV" ] || FAV=tools/fav/fav
 mkdir -p "$WORK"
-cd "$(dirname "$0")/../../.."  # repo root
+cd "$(dirname "$0")/../../../.."  # repo root
 
 echo "== extracting URLs =="
-cat content/*.jsonld \
+cat $GLOB \
   | jq -r '.itemListElement[]? | .url, (.archivedAt // empty)' \
   | sort -u > "$WORK/urls.txt"
+if [ ! -s "$WORK/urls.txt" ]; then
+  echo "FATAL: no URLs extracted from '$GLOB' (bad path, wrong directory or empty content?)" >&2
+  exit 1
+fi
 grep    'web\.archive\.org' "$WORK/urls.txt" > "$WORK/lane-b.txt" || true
 grep -v 'web\.archive\.org' "$WORK/urls.txt" | grep -E '^(https?://)?(www\.|m\.)?youtube\.com' > "$WORK/lane-c.txt" || true
 grep -v 'web\.archive\.org' "$WORK/urls.txt" | grep -vE '^(https?://)?(www\.|m\.)?youtube\.com' > "$WORK/lane-a.txt" || true
