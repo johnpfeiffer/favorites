@@ -705,7 +705,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Peterman Pod: Creator of C++ - Bell Labs, Negative Overhead Abstraction, Mistakes (Bjarne Stroustrup)",
+      "name": "Creator of C++ - Bell Labs, Negative Overhead Abstraction, Mistakes (Bjarne Stroustrup)",
       "url": "https://www.developing.dev/p/creator-of-c-bell-labs-negative-overhead",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835?i=1000768377530",
       "datePublished": "2026-05-18",
@@ -718,7 +718,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Peterman Pod: Turing Award Winner - NSA, Public Key Cryptography, Crypto Wars (Martin Hellman)",
+      "name": "Turing Award Winner - NSA, Public Key Cryptography, Crypto Wars (Martin Hellman)",
       "url": "https://www.developing.dev/p/turing-award-winner-nsa-public-key",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835?i=1000775630039",
       "datePublished": "2026-07-06",
@@ -842,7 +842,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Peterman Pod: Surprises in Computer History and Where Bad Code Comes From (Casey Muratori)",
+      "name": "Surprises in Computer History and Where Bad Code Comes From (Casey Muratori)",
       "url": "https://www.developing.dev/p/casey-muratori-surprises-in-computer",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835?i=1000789540404",
       "datePublished": "2026-09-14",
@@ -856,7 +856,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Peterman Pod: Brian Kernighan - Inside Bell Labs, The Best Programmer, Why C Won",
+      "name": "Brian Kernighan - Inside Bell Labs, The Best Programmer, Why C Won",
       "url": "https://www.developing.dev/p/e072-brian-kernighan",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835?i=1000798158735",
       "datePublished": "2026-10-26",
@@ -869,7 +869,7 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "Peterman Pod: The Story Behind Creating DNS (Paul Mockapetris)",
+      "name": "The Story Behind Creating DNS (Paul Mockapetris)",
       "url": "https://www.developing.dev/p/e071-paul-mockapetris",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835?i=1000797054655",
       "datePublished": "2026-10-19",
