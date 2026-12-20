@@ -2219,6 +2219,94 @@
     {
       "id": "35E26D23-D7FB-45C9-9094-DA8C1AA19780",
       "name": "Ali Taha"
+    },
+    {
+      "id": "F5D183E8-7114-4B5F-B456-30AAEE5E56C4",
+      "name": "AdMob"
+    },
+    {
+      "id": "C0A83C71-957B-4DDD-86EB-1E4B037C86CA",
+      "name": "Dennis Ritchie"
+    },
+    {
+      "id": "4054EC3B-BEA1-4829-B465-DF150BFF27F3",
+      "name": "Donald Knuth"
+    },
+    {
+      "id": "523E3140-F8F7-4191-BA51-867A037E9A06",
+      "name": "Edsger Dijkstra"
+    },
+    {
+      "id": "219AEB9F-3D6E-49D1-A3CD-304791C7B291",
+      "name": "Erich Gamma"
+    },
+    {
+      "id": "61D883BE-2E5B-4F25-A567-2D8D6722DC1F",
+      "name": "General Magic"
+    },
+    {
+      "id": "360D2B8F-5F01-4F5C-AC80-70047AC117B0",
+      "name": "IBM"
+    },
+    {
+      "id": "0FA12003-3998-41A0-9AD3-DB644B80E2C7",
+      "name": "Jason Citron"
+    },
+    {
+      "id": "866B9F01-6A00-4182-86AA-CCEB055235BB",
+      "name": "Jensen Huang"
+    },
+    {
+      "id": "A5625629-8D2B-497F-829C-40E9018B8280",
+      "name": "John Maeda"
+    },
+    {
+      "id": "0FAA1EC4-3421-45BF-B3EF-41CB9B7D3A7E",
+      "name": "John Tynes"
+    },
+    {
+      "id": "9153375E-83D3-4B7A-AFD9-E44ECFCE0ED0",
+      "name": "Judith Faulkner"
+    },
+    {
+      "id": "1320A96D-621C-4E9F-834D-855592D61FD4",
+      "name": "Marc Olson"
+    },
+    {
+      "id": "A8088EBD-1B14-421F-A08E-A025F44B582F",
+      "name": "Margaret Hamilton"
+    },
+    {
+      "id": "1ECFFDFB-E29C-4BB3-922C-F63A1E358AB7",
+      "name": "Paul Allen"
+    },
+    {
+      "id": "DFC297E0-E2E4-4A7B-B697-275052B131D1",
+      "name": "Pierre Omidyar"
+    },
+    {
+      "id": "8EA9983E-BA0D-4D80-A1C2-F047325FD521",
+      "name": "RCA"
+    },
+    {
+      "id": "FC5D43FC-31A9-48A4-90B1-48A6BFAA8126",
+      "name": "Ralph Johnson"
+    },
+    {
+      "id": "1FFE021F-BC89-4B7D-A7B2-8197CACDE416",
+      "name": "Richard Helm"
+    },
+    {
+      "id": "F28C6479-AC2A-4107-B2A7-7F29C8A3811E",
+      "name": "Urchin"
+    },
+    {
+      "id": "E92679B8-9915-43C3-B1BC-8092580D35B1",
+      "name": "Ward Cunningham"
+    },
+    {
+      "id": "EB8A096E-51BA-474B-AC30-4C8D921DBBA4",
+      "name": "Waymo"
     }
   ]
 }
