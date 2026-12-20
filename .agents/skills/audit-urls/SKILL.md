@@ -10,9 +10,20 @@ Default to a read-only report. For a domains-only request check each host once a
 ```bash
 workdir=$(mktemp -d)
 bash .agents/skills/audit-urls/scripts/audit.sh "$workdir"
+# single file, e.g. business only:
+bash .agents/skills/audit-urls/scripts/audit.sh "$workdir" 'content/business.jsonld'
 ```
 
 Review `triage.tsv` and `results.json` in that directory. Check coverage against unique `url` and `archivedAt` values. Inspect worker errors before interpreting gaps. Preserve the script's serial Wayback and YouTube lanes.
+
+Coverage gaps are separate from liveness and need no network. A `null` date is valid for living references; a missing `archivedAt` is a repair candidate, not rot:
+
+```bash
+jq -r '.itemListElement[] | select((.archivedAt // "") == "") | "archivedAt\t\(.name)"' content/business.jsonld
+jq -r '.itemListElement[] | select(.datePublished == null) | "datePublished\t\(.name)"' content/business.jsonld
+```
+
+For alternates and blocked canonicals, `https://archive.org/wayback/available?url=<url>` returns the closest snapshot without save rate limits.
 
 | Signal | Next action |
 | --- | --- |
@@ -20,6 +31,7 @@ Review `triage.tsv` and `results.json` in that directory. Check coverage against
 | 401/403, 202, 402, challenge | Verify in a browser. A block or paywall alone never proves rot. |
 | 429, refusal, timeout | Retry serially. For persistent YouTube throttling check `https://www.youtube.com/oembed?url=<watch-url>`. |
 | 5xx | Recheck across days before declaring persistent failure. |
+| TLS/certificate errors | Real reader-facing breakage, often transient renewal lag. Record the expiry date, recheck across days before changing the canonical, and find an alternate via the availability API below. |
 | DNS failure | Confirm twice with serial checks. |
 | 404/410 or unrelated destination | Verify the rendered page and search for a move before declaring loss. |
 
