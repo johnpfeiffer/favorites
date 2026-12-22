@@ -180,7 +180,8 @@
         "eBay",
         "General Magic",
         "Blog"
-      ]
+      ],
+      "archivedAt": "https://www.cake.co/conversations/VXHSjBG/the-untold-origin-story-of-ebay-that-i-lived-and-the-times-that-could-have-killed-it"
     },
     {
       "@type": "PodcastEpisode",
@@ -227,7 +228,8 @@
         "Apple",
         "NeXT",
         "Blog"
-      ]
+      ],
+      "archivedAt": "https://www.cake.co/conversations/g4CP6zJ/the-secret-call-to-andy-grove-that-may-have-helped-apple-buy-next"
     },
     {
       "@type": "PodcastEpisode",
@@ -924,7 +926,8 @@
         "Leslie Lamport",
         "Edsger Dijkstra",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260609173229/https://www.developing.dev/p/turing-award-winner-on-working-with"
     },
     {
       "@type": "PodcastEpisode",
@@ -938,7 +941,8 @@
         "Apollo 11",
         "Margaret Hamilton",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261024094823/https://www.bbc.co.uk/programmes/w3csz4dn"
     },
     {
       "@type": "PodcastEpisode",
@@ -954,7 +958,8 @@
         "Richard Helm",
         "Ralph Johnson",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260815061903/https://se-radio.net/2014/11/episode-215-gang-of-four-20-years-later/"
     },
     {
       "@type": "Article",

@@ -13,7 +13,8 @@
         "Machine Learning",
         "History",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261205105036/https://www.wired.com/story/eight-google-employees-invented-modern-ai-transformers-paper/"
     },
     {
       "@type": "PodcastEpisode",
@@ -38,7 +39,8 @@
         "AI",
         "Machine Learning",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261124190448/https://lexfridman.com/gustav-soderstrom/"
     },
     {
       "@type": "PodcastEpisode",
@@ -49,7 +51,8 @@
         "AI",
         "LLM",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260410081132/https://www.youtube.com/watch?v=QnpPY5ubgPU"
     },
     {
       "@type": "VideoObject",
@@ -61,7 +64,8 @@
         "LLM",
         "Andrej Karpathy",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20250125114557/https://m.youtube.com/watch?v=zjkBMFhNj_g"
     },
     {
       "@type": "Article",
@@ -72,7 +76,8 @@
         "AI",
         "LLM",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20240819210354/https://dl.acm.org/doi/pdf/10.1145/3624724"
     },
     {
       "@type": "Article",
@@ -83,7 +88,8 @@
         "AI",
         "LLM",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261214091355/https://the-decoder.com/apple-ai-researchers-question-openais-claims-about-o1s-reasoning-capabilities/"
     },
     {
       "@type": "PodcastEpisode",
@@ -131,7 +137,8 @@
         "Economics",
         "Cloudflare",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260809070922/https://www.youtube.com/watch?trk=public_post_comment-text&v=ZttW75ys0BQ"
     },
     {
       "@type": "PodcastEpisode",
@@ -157,7 +164,8 @@
         "Agents",
         "Workflow",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261002231557/https://www.firstround.com/ai/carta"
     },
     {
       "@type": "BlogPosting",
@@ -168,7 +176,8 @@
         "AI",
         "Coding",
         "Blog"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261030080113/https://antirez.com/news/154"
     },
     {
       "@type": "BlogPosting",
@@ -206,7 +215,8 @@
         "Engineering",
         "Architecture",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261216041828/https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"
     },
     {
       "@type": "Article",
@@ -245,7 +255,8 @@
         "Engineering",
         "Architecture",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261206035839/https://research.google/blog/looking-back-at-speculative-decoding/"
     },
     {
       "@type": "PodcastEpisode",
@@ -258,7 +269,8 @@
         "Engineering",
         "CTO",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260720004628/https://se-radio.net/2026/01/se-radio-703-sahaj-garg-on-low-latency-ai/"
     },
     {
       "@type": "VideoObject",
@@ -283,7 +295,8 @@
         "Coding",
         "Agents",
         "Blog"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261013232058/https://www.humanlayer.dev/blog/context-efficient-backpressure"
     },
     {
       "@type": "BlogPosting",
@@ -295,7 +308,8 @@
         "Coding",
         "Agents",
         "Blog"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261120120424/https://mariozechner.at/posts/2026-03-25-thoughts-on-slowing-the-fuck-down/"
     },
     {
       "@type": "VideoObject",
@@ -361,7 +375,8 @@
         "Context Engineering",
         "HumanLayer",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261207062422/https://www.youtube.com/watch?v=rmvDxxNubIg"
     },
     {
       "@type": "PodcastEpisode",
@@ -390,7 +405,8 @@
         "Engineering",
         "Architecture",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://www.tensorops.ai/post/emerging-architectures-of-llm-applications-2025-update"
     },
     {
       "@type": "Article",
@@ -449,7 +465,8 @@
       "keywords": [
         "AI",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261019100118/https://www.youtube.com/watch?v=jrK3PsD3APk"
     },
     {
       "@type": "PodcastEpisode",
@@ -594,7 +611,8 @@
         "Machine Learning",
         "Yaser Abu-Mostafa",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260825152432/https://www.youtube.com/watch?v=mbyG85GZ0PI"
     },
     {
       "@type": "VideoObject",
@@ -606,7 +624,8 @@
         "Machine Learning",
         "Andrew Ng",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260601065406/https://www.youtube.com/watch?v=n1l-9lIMW7E"
     },
     {
       "@type": "VideoObject",
@@ -618,7 +637,8 @@
         "LLM",
         "Jeff Dean",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261018102000/https://www.youtube.com/watch?v=UTTeXZrpMR0"
     },
     {
       "@type": "VideoObject",
@@ -631,7 +651,8 @@
         "LangChain",
         "Harrison Chase",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261019104226/https://www.youtube.com/watch?v=HI2q3ci3Iuc"
     },
     {
       "@type": "PodcastEpisode",
@@ -643,7 +664,8 @@
         "Agents",
         "Context Engineering",
         "Podcast"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20260711171223/https://linearb.io/dev-interrupted/podcast/inventing-the-ralph-wiggum-loop"
     },
     {
       "@type": "PodcastEpisode",
@@ -809,7 +831,8 @@
         "AI",
         "Relationships",
         "Article"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261209071751/https://www.theverge.com/c/24300623/ai-companions-replika-openai-chatgpt-assistant-romance"
     },
     {
       "@type": "ScholarlyArticle",
@@ -946,7 +969,8 @@
         "Agents",
         "OpenProse",
         "Video"
-      ]
+      ],
+      "archivedAt": "https://web.archive.org/web/20261105092206/https://www.youtube.com/watch?v=7T-gldvgfpo"
     },
     {
       "@type": "PodcastEpisode",
