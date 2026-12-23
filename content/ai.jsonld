@@ -1451,6 +1451,36 @@
         "Baseten",
         "Podcast"
       ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "LLM as a Judge: Evaluating AI Outputs and Agent Behavior",
+      "url": "https://soundcloud.com/linear-digressions/llm-as-a-judge",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/llm-as-a-judge/id941219323?i=1000791942418",
+      "datePublished": "2026-09-28",
+      "keywords": [
+        "AI",
+        "Evals",
+        "LLM",
+        "Agents",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Andrew Moore: Improving AI Systems with Probabilistic Reasoning and Game Theory (ELC 278)",
+      "url": "https://elc.community/public/podcasts/improving-ai-systems-with-probabilistic-reasoning-and-game-theory-w-andrew-moore-lovelace-ai",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-engineering-leadership-podcast/id1481996448?i=1000805343069",
+      "datePublished": "2026-12-02",
+      "keywords": [
+        "AI",
+        "Probabilistic Reasoning",
+        "Game Theory",
+        "LLM",
+        "Agents",
+        "Andrew Moore",
+        "Podcast"
+      ]
     }
   ]
 }
