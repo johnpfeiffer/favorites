@@ -2311,6 +2311,98 @@
     {
       "id": "A8D6DFA3-7518-4D7B-9DE9-5BF073B6952E",
       "name": "Andrew Moore"
+    },
+    {
+      "id": "A6CE2041-5DA3-488D-9ED5-1717469D3651",
+      "name": "Gustav Soderstrom"
+    },
+    {
+      "id": "9D2A590D-92F4-44E7-926D-90DFC26DA43A",
+      "name": "Sebastian Mallaby"
+    },
+    {
+      "id": "AAFCBBFD-A016-468E-A0C4-DD91BDD366BF",
+      "name": "Bill Gurley"
+    },
+    {
+      "id": "DB498AE6-2072-40A1-BBB7-9FDA7388955A",
+      "name": "Michael Mauboussin"
+    },
+    {
+      "id": "AF3A9F2C-DC59-460B-98FB-14A176B514D1",
+      "name": "Patrick Dougherty"
+    },
+    {
+      "id": "FAF0EEC9-FF58-41A4-A1DE-9C268198FF9D",
+      "name": "Paul Kedrosky"
+    },
+    {
+      "id": "5024A416-4F7F-4E4C-9CAE-B9DF8F19AF53",
+      "name": "Jayant Tikmani"
+    },
+    {
+      "id": "AEF94D30-676C-42D8-8F92-CA59E829B482",
+      "name": "Vrushali Paunikar"
+    },
+    {
+      "id": "EAF27DAB-E45B-4F07-B1B1-5C6E31FB5382",
+      "name": "Salvatore Sanfilippo"
+    },
+    {
+      "id": "381E1D0D-7DB9-4C19-809D-2F781DAACFFA",
+      "name": "Thomas Ptacek"
+    },
+    {
+      "id": "3E3B714F-0BDB-49A6-8482-FB5FF2A2ECC7",
+      "name": "Horace He"
+    },
+    {
+      "id": "5B4150D9-A8E3-4A91-9B3B-9652B2C8C24E",
+      "name": "Liz Fong-Jones"
+    },
+    {
+      "id": "553100BE-AF97-443F-AD71-534BB501093D",
+      "name": "Dylan Patel"
+    },
+    {
+      "id": "F6B5E01F-8795-4587-B10A-0313DA271DA8",
+      "name": "Geoffrey Hinton"
+    },
+    {
+      "id": "F4443F82-0EBD-40F4-B3A5-BCA043D721B4",
+      "name": "Geoffrey Huntley"
+    },
+    {
+      "id": "0F60A0FD-605A-4F4E-87E8-6A31F6CB7DB4",
+      "name": "Drew Breunig"
+    },
+    {
+      "id": "983BE548-85F9-4A7D-B986-C48D2E4DAB7C",
+      "name": "Alex Bovee"
+    },
+    {
+      "id": "FB996D0B-B4E7-4C63-B100-751EDE65EFC9",
+      "name": "Rasgo"
+    },
+    {
+      "id": "1339B1D5-81EE-47B4-813D-BFA0D26D79CD",
+      "name": "XBOW"
+    },
+    {
+      "id": "3AD4B3FF-601A-4DB1-B042-F0A4F2A67650",
+      "name": "Thinking Machines Lab"
+    },
+    {
+      "id": "9F39A872-6E82-4F45-91D5-A4BA83AB50B8",
+      "name": "SemiAnalysis"
+    },
+    {
+      "id": "00EE5FD3-6903-47D0-BCC5-29094D6794F9",
+      "name": "Sourcegraph"
+    },
+    {
+      "id": "93167FBE-1C21-497C-926F-45E24AB7F33B",
+      "name": "C1.ai"
     }
   ]
 }

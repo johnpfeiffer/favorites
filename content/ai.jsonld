@@ -12,6 +12,8 @@
         "AI",
         "Machine Learning",
         "History",
+        "Transformers",
+        "Google",
         "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261205105036/https://www.wired.com/story/eight-google-employees-invented-modern-ai-transformers-paper/"
@@ -25,8 +27,11 @@
       "keywords": [
         "AI",
         "Business",
+        "LLM",
         "Agents",
+        "Customer Service",
         "Intercom",
+        "Des Traynor",
         "Podcast"
       ]
     },
@@ -38,6 +43,7 @@
       "keywords": [
         "AI",
         "Machine Learning",
+        "Gustav Soderstrom",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20261124190448/https://lexfridman.com/gustav-soderstrom/"
@@ -49,7 +55,10 @@
       "datePublished": "2026-04-03",
       "keywords": [
         "AI",
-        "LLM",
+        "History",
+        "DeepMind",
+        "Demis Hassabis",
+        "Sebastian Mallaby",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260410081132/https://www.youtube.com/watch?v=QnpPY5ubgPU"
@@ -62,6 +71,7 @@
       "keywords": [
         "AI",
         "LLM",
+        "Security",
         "Andrej Karpathy",
         "Video"
       ],
@@ -75,6 +85,8 @@
       "keywords": [
         "AI",
         "LLM",
+        "Philosophy",
+        "Murray Shanahan",
         "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20240819210354/https://dl.acm.org/doi/pdf/10.1145/3624724"
@@ -87,6 +99,9 @@
       "keywords": [
         "AI",
         "LLM",
+        "Evals",
+        "Apple",
+        "OpenAI",
         "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261214091355/https://the-decoder.com/apple-ai-researchers-question-openais-claims-about-o1s-reasoning-capabilities/"
@@ -99,7 +114,10 @@
       "datePublished": "2024-03-05",
       "keywords": [
         "AI",
+        "LLM",
+        "Search",
         "Perplexity",
+        "Aravind Srinivas",
         "Podcast"
       ]
     },
@@ -113,6 +131,8 @@
         "AI",
         "Business",
         "VC",
+        "Bill Gurley",
+        "Michael Mauboussin",
         "Podcast"
       ]
     },
@@ -124,6 +144,10 @@
       "keywords": [
         "AI",
         "Agents",
+        "SQL",
+        "Context Engineering",
+        "Rasgo",
+        "Patrick Dougherty",
         "Video"
       ]
     },
@@ -136,6 +160,7 @@
         "AI",
         "Economics",
         "Cloudflare",
+        "Matthew Prince",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260809070922/https://www.youtube.com/watch?trk=public_post_comment-text&v=ZttW75ys0BQ"
@@ -150,6 +175,8 @@
         "AI",
         "Business",
         "Economics",
+        "Data Centers",
+        "Paul Kedrosky",
         "Podcast"
       ]
     },
@@ -161,8 +188,13 @@
       "keywords": [
         "AI",
         "Business",
+        "LLM",
         "Agents",
         "Workflow",
+        "Context Engineering",
+        "Carta",
+        "Jayant Tikmani",
+        "Vrushali Paunikar",
         "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261002231557/https://www.firstround.com/ai/carta"
@@ -175,6 +207,8 @@
       "keywords": [
         "AI",
         "Coding",
+        "LLM",
+        "Salvatore Sanfilippo",
         "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20261030080113/https://antirez.com/news/154"
@@ -188,7 +222,10 @@
       "keywords": [
         "AI",
         "Coding",
+        "LLM",
         "Agents",
+        "Security",
+        "XBOW",
         "Blog"
       ]
     },
@@ -201,7 +238,9 @@
       "keywords": [
         "AI",
         "Coding",
+        "LLM",
         "Agents",
+        "Thomas Ptacek",
         "Blog"
       ]
     },
@@ -212,8 +251,12 @@
       "datePublished": "2025-09-10",
       "keywords": [
         "AI",
+        "LLM",
         "Engineering",
         "Architecture",
+        "Inference",
+        "Thinking Machines Lab",
+        "Horace He",
         "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261216041828/https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"
@@ -226,8 +269,10 @@
       "datePublished": "2023-06-20",
       "keywords": [
         "AI",
+        "LLM",
         "Engineering",
         "Architecture",
+        "RAG",
         "Article"
       ]
     },
@@ -239,6 +284,7 @@
       "datePublished": "2023-10-30",
       "keywords": [
         "AI",
+        "LLM",
         "Engineering",
         "Architecture",
         "Article"
@@ -254,6 +300,8 @@
         "LLM",
         "Engineering",
         "Architecture",
+        "Inference",
+        "Google",
         "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261206035839/https://research.google/blog/looking-back-at-speculative-decoding/"
@@ -267,7 +315,9 @@
         "AI",
         "LLM",
         "Engineering",
-        "CTO",
+        "Latency",
+        "Wispr AI",
+        "Sahaj Garg",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260720004628/https://se-radio.net/2026/01/se-radio-703-sahaj-garg-on-low-latency-ai/"
@@ -282,6 +332,7 @@
         "LLM",
         "Engineering",
         "History",
+        "Grady Booch",
         "Video"
       ]
     },
@@ -294,6 +345,9 @@
         "AI",
         "Coding",
         "Agents",
+        "Context Engineering",
+        "HumanLayer",
+        "Dex Horthy",
         "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20261013232058/https://www.humanlayer.dev/blog/context-efficient-backpressure"
@@ -307,6 +361,8 @@
         "AI",
         "Coding",
         "Agents",
+        "Quality",
+        "Mario Zechner",
         "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20261120120424/https://mariozechner.at/posts/2026-03-25-thoughts-on-slowing-the-fuck-down/"
@@ -319,6 +375,7 @@
       "keywords": [
         "AI",
         "LLM",
+        "Evals",
         "Observability",
         "Agents",
         "Video"
@@ -333,6 +390,11 @@
         "AI",
         "LLM",
         "Agents",
+        "Durable Execution",
+        "Open Source",
+        "ZenML",
+        "Kitaru",
+        "Hamza Tahir",
         "Podcast"
       ]
     },
@@ -344,9 +406,14 @@
       "datePublished": "2026-07-16",
       "keywords": [
         "AI",
+        "LLM",
+        "Coding",
         "Engineering",
         "Productivity",
         "Continuous Delivery",
+        "Observability",
+        "Honeycomb",
+        "Liz Fong-Jones",
         "Blog"
       ]
     },
@@ -360,6 +427,11 @@
         "AI",
         "Business",
         "LLM",
+        "Infrastructure",
+        "Inference",
+        "Semiconductors",
+        "SemiAnalysis",
+        "Dylan Patel",
         "Podcast"
       ]
     },
@@ -374,6 +446,7 @@
         "Agents",
         "Context Engineering",
         "HumanLayer",
+        "Dex Horthy",
         "Video"
       ],
       "archivedAt": "https://web.archive.org/web/20261207062422/https://www.youtube.com/watch?v=rmvDxxNubIg"
@@ -402,6 +475,7 @@
       "keywords": [
         "AI",
         "LLM",
+        "Agents",
         "Engineering",
         "Architecture",
         "Article"
@@ -417,6 +491,8 @@
       "keywords": [
         "AI",
         "LLM",
+        "Prompt Engineering",
+        "Interpretability",
         "Article"
       ]
     },
@@ -441,7 +517,11 @@
       "keywords": [
         "AI",
         "Startup",
+        "Scaling",
+        "Inference",
+        "Open Source",
         "Fireworks AI",
+        "Lin Qiao",
         "Video"
       ]
     },
@@ -454,6 +534,10 @@
       "keywords": [
         "AI",
         "Agents",
+        "Coding",
+        "Testing",
+        "Context Engineering",
+        "Lada Kesseler",
         "Blog"
       ]
     },
@@ -464,6 +548,8 @@
       "datePublished": "2025-10-09",
       "keywords": [
         "AI",
+        "Machine Learning",
+        "Geoffrey Hinton",
         "Video"
       ],
       "archivedAt": "https://web.archive.org/web/20261019100118/https://www.youtube.com/watch?v=jrK3PsD3APk"
@@ -476,6 +562,7 @@
       "datePublished": "2025-07-23",
       "keywords": [
         "AI",
+        "Engineering",
         "Productivity",
         "Metrics",
         "DX",
@@ -507,8 +594,11 @@
       "keywords": [
         "AI",
         "LLM",
+        "Agents",
+        "Coding",
         "Testing",
         "History",
+        "Extreme Programming",
         "Kent Beck",
         "Podcast"
       ]
@@ -523,6 +613,8 @@
         "AI",
         "LLM",
         "Coding",
+        "Vibe Coding",
+        "History",
         "Amazon",
         "Google",
         "Steve Yegge",
@@ -538,7 +630,12 @@
       "keywords": [
         "AI",
         "LLM",
+        "Agents",
         "Coding",
+        "Context Engineering",
+        "Requirements",
+        "Technical Specifications",
+        "Kiro",
         "AWS",
         "Amit Patel",
         "Podcast"
@@ -554,6 +651,8 @@
         "AI",
         "LLM",
         "Coding",
+        "Vibe Coding",
+        "Quality",
         "Addy Osmani",
         "Podcast"
       ]
@@ -566,6 +665,8 @@
       "datePublished": "2023-12-01",
       "keywords": [
         "AI",
+        "Coding",
+        "Product Management",
         "GitHub",
         "Copilot",
         "Inbal Shani",
@@ -581,7 +682,11 @@
       "keywords": [
         "AI",
         "LLM",
+        "Agents",
         "Coding",
+        "Evals",
+        "Inference",
+        "Model Training",
         "Windsurf",
         "Varun Mohan",
         "Podcast"
@@ -596,6 +701,8 @@
       "keywords": [
         "AI",
         "Engineering",
+        "Team",
+        "Hiring",
         "Vercel",
         "Lee Robinson",
         "Podcast"
@@ -635,6 +742,9 @@
       "keywords": [
         "AI",
         "LLM",
+        "Machine Learning",
+        "History",
+        "Google",
         "Jeff Dean",
         "Video"
       ],
@@ -648,6 +758,10 @@
       "keywords": [
         "AI",
         "Agents",
+        "Context Engineering",
+        "Evals",
+        "Observability",
+        "Harbor",
         "LangChain",
         "Harrison Chase",
         "Video"
@@ -662,7 +776,10 @@
       "keywords": [
         "AI",
         "Agents",
+        "Coding",
+        "Engineering",
         "Context Engineering",
+        "Geoffrey Huntley",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260711171223/https://linearb.io/dev-interrupted/podcast/inventing-the-ralph-wiggum-loop"
@@ -675,6 +792,12 @@
       "datePublished": "2023-07-20",
       "keywords": [
         "AI",
+        "Coding",
+        "History",
+        "Amazon",
+        "Google",
+        "Sourcegraph",
+        "Cody",
         "Steve Yegge",
         "Podcast"
       ]
@@ -689,6 +812,10 @@
         "AI",
         "Agents",
         "Evals",
+        "Engineering",
+        "Architecture",
+        "Scalability",
+        "Production",
         "Uber",
         "Soumya Gupta",
         "Jai Chopra",
@@ -705,6 +832,9 @@
         "AI",
         "Agents",
         "Engineering",
+        "Context Engineering",
+        "Security",
+        "Strategy",
         "Box",
         "Ben Kus",
         "Podcast"
@@ -719,7 +849,11 @@
       "keywords": [
         "AI",
         "LLM",
+        "Agents",
+        "Evals",
         "Legal",
+        "Product Management",
+        "Startup",
         "Harvey",
         "Winston Weinberg",
         "Podcast"
@@ -733,7 +867,10 @@
       "datePublished": "2025-09-25",
       "keywords": [
         "AI",
+        "LLM",
         "Evals",
+        "Product Management",
+        "Requirements",
         "Hamel Husain",
         "Shreya Shankar",
         "Podcast"
@@ -748,7 +885,12 @@
       "keywords": [
         "AI",
         "Agents",
+        "Engineering",
+        "Architecture",
         "Context Engineering",
+        "Prompt Engineering",
+        "Evals",
+        "Search",
         "Anthropic",
         "Blog"
       ]
@@ -762,6 +904,10 @@
       "keywords": [
         "AI",
         "Evals",
+        "Product Management",
+        "Best Practices",
+        "Anti-Patterns",
+        "Trust",
         "Aishwarya Naresh Reganti",
         "Kiriti Badam",
         "Podcast"
@@ -776,6 +922,7 @@
       "keywords": [
         "AI",
         "LLM",
+        "Writing",
         "Article"
       ]
     },
@@ -802,6 +949,9 @@
       "keywords": [
         "AI",
         "Business",
+        "Agents",
+        "Pivots",
+        "Founder Mode",
         "Intercom",
         "Eoghan McCabe",
         "Podcast"
@@ -816,7 +966,9 @@
       "keywords": [
         "AI",
         "Agents",
+        "Coding",
         "DevOps",
+        "Copilot",
         "GitHub",
         "Martin Woodward",
         "Podcast"
@@ -830,6 +982,9 @@
       "keywords": [
         "AI",
         "Relationships",
+        "Psychology",
+        "Ethics",
+        "Replika",
         "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261209071751/https://www.theverge.com/c/24300623/ai-companions-replika-openai-chatgpt-assistant-romance"
@@ -844,6 +999,8 @@
         "AI",
         "LLM",
         "Security",
+        "Privacy",
+        "Distillation",
         "Paper"
       ]
     },
@@ -856,6 +1013,8 @@
       "keywords": [
         "AI",
         "Agents",
+        "Coding",
+        "Harness Engineering",
         "Birgitta Böckeler",
         "Podcast"
       ]
@@ -870,6 +1029,9 @@
         "AI",
         "Context Engineering",
         "LLM",
+        "Agents",
+        "Coding",
+        "HumanLayer",
         "Dex Horthy",
         "Podcast"
       ]
@@ -883,6 +1045,7 @@
       "keywords": [
         "AI",
         "Vibe Coding",
+        "Coding",
         "Video"
       ]
     },
@@ -894,8 +1057,12 @@
       "datePublished": "2026-09-25",
       "keywords": [
         "AI",
-        "OpenRouter",
         "Open Source",
+        "Inference",
+        "Security",
+        "Startup",
+        "OpenRouter",
+        "Stripe",
         "Alex Atallah",
         "Anjney Midha",
         "Podcast"
@@ -911,6 +1078,7 @@
         "AI",
         "LLM",
         "Agents",
+        "Prompt Engineering",
         "FinOps",
         "James Barney",
         "MetLife",
@@ -927,6 +1095,9 @@
         "AI",
         "Startup",
         "Product Management",
+        "Privacy",
+        "Simplicity",
+        "Evals",
         "Granola",
         "Chris Pedregal",
         "Podcast"
@@ -941,6 +1112,8 @@
       "keywords": [
         "AI",
         "LLM",
+        "Model Training",
+        "Jev",
         "TypeSafe AI",
         "Diogo Almeida",
         "Podcast"
@@ -956,6 +1129,9 @@
         "AI",
         "LLM",
         "Agents",
+        "Feedback",
+        "DSPy",
+        "Drew Breunig",
         "Podcast"
       ]
     },
@@ -967,6 +1143,8 @@
       "keywords": [
         "AI",
         "Agents",
+        "Event Driven",
+        "Workflow",
         "OpenProse",
         "Video"
       ],
@@ -994,7 +1172,11 @@
       "keywords": [
         "AI",
         "Agents",
+        "Identity",
+        "Security",
+        "Governance",
         "C1.ai",
+        "Alex Bovee",
         "Podcast"
       ]
     },
@@ -1008,6 +1190,8 @@
         "AI",
         "Agents",
         "VC",
+        "Inference",
+        "Open Source",
         "LangChain",
         "Harrison Chase",
         "Podcast"
@@ -1022,6 +1206,7 @@
       "keywords": [
         "AI",
         "Coding",
+        "Agents",
         "Open Source",
         "Anthropic",
         "Factory",
@@ -1037,6 +1222,10 @@
       "datePublished": "2026-10-21",
       "keywords": [
         "AI",
+        "Agents",
+        "Software Engineering",
+        "Context Engineering",
+        "Incentives",
         "Tenex",
         "Alex Lieberman",
         "CJ Hess",
@@ -1052,6 +1241,7 @@
       "keywords": [
         "AI",
         "Machine Learning",
+        "Model Training",
         "DeepMind",
         "Blog"
       ]
@@ -1066,6 +1256,7 @@
         "AI",
         "Business",
         "Machine Learning",
+        "Trading",
         "Hudson River Trading",
         "Iain Dunning",
         "Podcast"
@@ -1080,6 +1271,8 @@
       "keywords": [
         "AI",
         "Machine Learning",
+        "Distillation",
+        "Model Training",
         "Open Source",
         "Blog"
       ]
@@ -1095,6 +1288,7 @@
         "Coding",
         "Agents",
         "Context Engineering",
+        "Documentation",
         "Lada Kesseler",
         "Video"
       ]
@@ -1109,7 +1303,10 @@
         "AI",
         "Agents",
         "Evals",
+        "Testing",
         "MCP",
+        "Open Source",
+        "EvalBench",
         "Google",
         "Kurtis Van Gent",
         "Haoyu Wang",
@@ -1127,6 +1324,8 @@
         "Coding",
         "Agents",
         "Context Engineering",
+        "Refactoring",
+        "Documentation",
         "Lada Kesseler",
         "Podcast"
       ]
@@ -1142,6 +1341,8 @@
         "Coding",
         "Agents",
         "Context Engineering",
+        "Anti-Patterns",
+        "Best Practices",
         "Lada Kesseler",
         "Article"
       ]
@@ -1172,6 +1373,9 @@
         "AI",
         "MCP",
         "Agents",
+        "Architecture",
+        "Platform Engineering",
+        "Security",
         "Uber",
         "Blog"
       ]
@@ -1186,6 +1390,7 @@
         "AI",
         "Agents",
         "Evals",
+        "Benchmarks",
         "Harbor",
         "Alex Shaw",
         "Manifest",
@@ -1203,8 +1408,9 @@
         "Machine Learning",
         "LLM",
         "Model Training",
+        "Distillation",
+        "Architecture",
         "Charlie O’Neill",
-        "Baseten",
         "Podcast"
       ]
     },
@@ -1219,6 +1425,7 @@
         "Agents",
         "Evals",
         "Benchmarks",
+        "Inference",
         "Artificial Analysis",
         "Micah Hill-Smith",
         "George Cameron",
@@ -1237,6 +1444,8 @@
         "Engineering",
         "Architecture",
         "Inference",
+        "Performance",
+        "Infrastructure",
         "Philip Kiely",
         "Ali Taha",
         "Baseten",
