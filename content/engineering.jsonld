@@ -11,7 +11,9 @@
       "keywords": [
         "Engineering",
         "Golang",
-        "Dependencies",
+        "Concurrency",
+        "Francesc Campoy",
+        "Isobel Redelmeier",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20250828112653/https://changelog.com/gotime/143"
@@ -24,6 +26,7 @@
       "keywords": [
         "Engineering",
         "Golang",
+        "Concurrency",
         "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20260721102531/https://dave.cheney.net/2017/08/20/context-isnt-for-cancellation"
@@ -49,6 +52,7 @@
       "keywords": [
         "Engineering",
         "Legacy Code",
+        "Testing",
         "Michael Feathers",
         "Podcast"
       ],
@@ -74,7 +78,9 @@
       "datePublished": "2016-06-23",
       "keywords": [
         "Engineering",
+        "Golang",
         "Performance",
+        "Bill Kennedy",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260903093528/https://changelog.com/gotime/6"
@@ -87,6 +93,8 @@
       "keywords": [
         "Engineering",
         "Career",
+        "Testing",
+        "Performance",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20251009150747/https://fragmentedpodcast.com/episodes/214/"
@@ -99,6 +107,7 @@
       "keywords": [
         "Engineering",
         "Software Design",
+        "Simplicity",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260610031324/https://fragmentedpodcast.com/episodes/41/"
@@ -110,7 +119,11 @@
       "datePublished": "2024-06-29",
       "keywords": [
         "Engineering",
-        "Career"
+        "Career",
+        "Quality",
+        "Debugging",
+        "Productivity",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20260918182751/https://mbuffett.com/posts/programming-advice-younger-self/"
     },
@@ -123,6 +136,7 @@
         "Engineering",
         "Senior Engineer",
         "Career",
+        "Swizec Teller",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260617190839/https://se-radio.net/2022/06/episode-515-swizec-teller-on-becoming-a-senior-engineer/"
@@ -136,6 +150,9 @@
       "keywords": [
         "Engineering",
         "Career",
+        "Staff Engineer",
+        "Open Source",
+        "Evan Phoenix",
         "Podcast"
       ]
     },
@@ -148,6 +165,9 @@
       "keywords": [
         "Engineering",
         "Quality",
+        "Refactoring",
+        "Anti-Patterns",
+        "Sandi Metz",
         "Video"
       ]
     },
@@ -161,6 +181,7 @@
         "Team",
         "Culture",
         "Code Review",
+        "Sandi Metz",
         "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20241126013635/https://sandimetz.com/blog/2017/6/1/why-we-argue-style"
@@ -174,6 +195,7 @@
       "keywords": [
         "Engineering",
         "Code Review",
+        "Continuous Delivery",
         "Blog"
       ]
     },
@@ -187,6 +209,7 @@
         "Engineering",
         "Code Review",
         "Quality",
+        "Software Design",
         "Blog"
       ]
     },
@@ -214,6 +237,8 @@
         "Culture",
         "Code Review",
         "Communication",
+        "Feedback",
+        "Quality",
         "Blog"
       ],
       "archivedAt": "https://www.alexandra-hill.com/2018/06/25/the-art-of-giving-and-receiving-code-reviews/"
@@ -224,9 +249,11 @@
       "url": "https://piechowski.io/post/git-commands-before-reading-code/",
       "datePublished": "2026-04-08",
       "keywords": [
+        "Engineering",
         "Git",
         "Code Review",
-        "Engineering",
+        "Technical Debt",
+        "Legacy Code",
         "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261216093724/https://piechowski.io/post/git-commands-before-reading-code/"
@@ -239,6 +266,7 @@
       "keywords": [
         "Engineering",
         "Distributed Systems",
+        "Eric Brewer",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260212044108/https://se-radio.net/2015/05/the-cap-theorem-then-and-now/"
@@ -251,6 +279,9 @@
       "keywords": [
         "Engineering",
         "Technical Debt",
+        "Quality",
+        "Sven Johann",
+        "Eberhard Wolff",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260612143855/https://se-radio.net/2015/04/episode-224-sven-johann-and-eberhard-wolff-on-technical-debt/"
@@ -264,7 +295,10 @@
       "keywords": [
         "Engineering",
         "Logging",
-        "Distributed Systems"
+        "Distributed Systems",
+        "Jay Kreps",
+        "LinkedIn",
+        "Article"
       ]
     },
     {
@@ -274,7 +308,8 @@
       "datePublished": "2018-08-01",
       "keywords": [
         "Engineering",
-        "Documentation"
+        "Documentation",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261113024554/https://increment.com/documentation/"
     },
@@ -288,7 +323,9 @@
         "Turing Award",
         "Requirements",
         "Quality",
-        "Leslie Lamport"
+        "Technical Specifications",
+        "Leslie Lamport",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261028002242/https://www.wired.com/2013/01/code-bugs-programming-why-we-need-specs/"
     },
@@ -314,6 +351,8 @@
       "keywords": [
         "Engineering",
         "Requirements",
+        "Karl Wiegers",
+        "Candase Hokanson",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260118202553/https://se-radio.net/2024/02/se-radio-604-karl-wiegers-and-candase-hokanson-on-software-requirements-essentials/"
@@ -326,7 +365,9 @@
       "keywords": [
         "Engineering",
         "Quality",
-        "History"
+        "History",
+        "Knight Capital",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20250326031629/https://medium.com/dataseries/the-rise-and-fall-of-knight-capital-buy-high-sell-low-rinse-and-repeat-ae17fae780f6"
     },
@@ -338,6 +379,8 @@
       "keywords": [
         "Engineering",
         "Quality",
+        "Complexity",
+        "Coupling",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20250520094449/https://timharford.com/2019/11/cautionary-tales-ep-3-lala-land-galileos-warning/"
@@ -350,7 +393,9 @@
       "keywords": [
         "Engineering",
         "Debugging",
-        "Quality"
+        "Quality",
+        "Software Design",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20260825144001/https://programmingisterrible.com/post/173883533613/code-to-debug"
     },
@@ -362,6 +407,7 @@
       "keywords": [
         "Engineering",
         "Quality",
+        "Gerald Weinberg",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260904203959/https://se-radio.net/2017/01/se-radio-episode-280-gerald-weinberg-on-bugs-errors-and-software-quality/"
@@ -410,7 +456,9 @@
       "datePublished": "2016-04-03",
       "keywords": [
         "Engineering",
-        "Code Review"
+        "Code Review",
+        "Process",
+        "Team"
       ],
       "archivedAt": "https://web.archive.org/web/20250711155906/https://news.ycombinator.com/item?id=11416746"
     },
@@ -422,7 +470,11 @@
       "keywords": [
         "Engineering",
         "Quality",
-        "DevOps"
+        "DevOps",
+        "E-Commerce",
+        "Scalability",
+        "Performance",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20260819061950/https://www.bluematador.com/blog/delight-customers-this-black-friday-7-surefire-strategies-to-prevent-downtime"
     },
@@ -433,7 +485,10 @@
       "datePublished": "2018-02-01",
       "keywords": [
         "Engineering",
-        "DevOps"
+        "DevOps",
+        "Documentation",
+        "Thomas Limoncelli",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20260716021609/https://queue.acm.org/detail.cfm?id=3197520"
     },
@@ -446,7 +501,9 @@
         "Engineering",
         "Quality",
         "DevOps",
-        "Continuous Delivery"
+        "Continuous Delivery",
+        "Thomas Limoncelli",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20250801053337/https://queue.acm.org/detail.cfm?id=2945077"
     },
@@ -471,7 +528,10 @@
       "keywords": [
         "Engineering",
         "Productivity",
-        "Martin Fowler"
+        "Tim Cochran",
+        "Spotify",
+        "Etsy",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261214042320/https://martinfowler.com/articles/developer-effectiveness.html"
     },
@@ -483,6 +543,8 @@
       "keywords": [
         "Engineering",
         "Testing",
+        "History",
+        "JUnit",
         "Kent Beck",
         "Podcast"
       ],
@@ -497,6 +559,9 @@
         "Engineering",
         "Production",
         "Quality",
+        "Architecture",
+        "Operations",
+        "Michael Nygard",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260515141025/https://se-radio.net/2009/05/episode-134-release-it-with-michael-nygard/"
@@ -510,6 +575,7 @@
         "Engineering",
         "Continuous Delivery",
         "DevOps",
+        "Jez Humble",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260904195304/https://se-radio.net/2015/02/episode-221-jez-humble-on-continuous-delivery/"
@@ -523,6 +589,8 @@
         "Engineering",
         "Infrastructure",
         "DevOps",
+        "Career",
+        "Shubheksha Jalan",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260815010543/https://changelog.com/gotime/142"
@@ -536,6 +604,9 @@
         "Engineering",
         "Kubernetes",
         "Containers",
+        "Scalability",
+        "John Wilkes",
+        "Google",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260616122440/https://se-radio.net/2016/01/se-radio-show-246-john-wilkes-on-borg-and-kubernetes/"
@@ -549,6 +620,8 @@
         "Engineering",
         "Infrastructure as Code",
         "DevOps",
+        "Terraform",
+        "Yevgeniy Brikman",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260722172540/https://se-radio.net/2020/04/episode-405-yevgeniy-brikman-on-infrastructure-as-code-best-practices/"
@@ -562,6 +635,9 @@
         "Engineering",
         "Cloud",
         "Architecture",
+        "Distributed Systems",
+        "Design Patterns",
+        "Cornelia Davis",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260720104737/https://softwareengineeringdaily.com/2020/12/30/cloud-native-applications-with-cornelia-davis-repeat/"
@@ -573,7 +649,10 @@
       "datePublished": null,
       "keywords": [
         "Engineering",
-        "Queueing Theory"
+        "Queueing Theory",
+        "Performance",
+        "Metrics",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20210517233527/https://github.com/joelparkerhenderson/queueing_theory"
     },
@@ -626,6 +705,8 @@
         "Engineering",
         "Data Structures",
         "Algorithms",
+        "Probability",
+        "Andrii Gakhov",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260719180106/https://se-radio.net/2019/02/se-radio-episode-358-probabilistic-data-structure-for-big-data-problems/"
@@ -637,7 +718,10 @@
       "datePublished": "2017-04-01",
       "keywords": [
         "Engineering",
-        "Algorithms"
+        "Algorithms",
+        "Data Structures",
+        "Probability",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20251123123456/https://queue.acm.org/detail.cfm?id=3104030"
     },
@@ -665,6 +749,9 @@
         "Anti-Patterns",
         "Systems Design",
         "Architecture",
+        "Decision Making",
+        "Metrics",
+        "Lisa Dusseault",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20250814021546/https://elc.community/public/podcasts/the-cost-of-aspirational-mismatches-and-how-to-avoid-them-lisa-dusseault-compaas"
@@ -678,7 +765,10 @@
       "keywords": [
         "Engineering",
         "Domain Driven Design",
-        "Architecture"
+        "Architecture",
+        "Design Patterns",
+        "Software Design",
+        "Article"
       ]
     },
     {
@@ -689,8 +779,9 @@
       "keywords": [
         "Engineering",
         "Domain Driven Design",
-        "Eric Evans",
         "Architecture",
+        "Microservices",
+        "Eric Evans",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260809073602/https://se-radio.net/2015/05/se-radio-episode-226-eric-evans-on-domain-driven-design-at-10-years/"
@@ -704,6 +795,8 @@
         "Engineering",
         "Clean Code",
         "Programming",
+        "Dependencies",
+        "Software Design",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260809142554/https://www.codingblocks.net/podcast/clean-code-programming-around-boundaries/"
@@ -716,7 +809,11 @@
       "keywords": [
         "Engineering",
         "Domain Driven Design",
-        "Microservices"
+        "Microservices",
+        "Architecture",
+        "Systems Design",
+        "Vlad Khononov",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261110193304/https://virtualddd.com/sessions/ddddd-20-bounded-contexts-microservices-and-everything-in-between/"
     },
@@ -729,6 +826,8 @@
         "Engineering",
         "Architecture",
         "Career",
+        "Communication",
+        "Neal Ford",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260616125249/https://se-radio.net/2017/04/se-radio-episode-287-success-skills-for-architects-with-neil-ford/"
@@ -742,6 +841,9 @@
         "Engineering",
         "Architecture",
         "Career",
+        "Quality",
+        "Dependencies",
+        "Ori Saporta",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260722173205/https://se-radio.net/2024/05/se-radio-616-ori-saporta-on-the-role-of-the-software-architect/"
@@ -754,7 +856,11 @@
       "keywords": [
         "Engineering",
         "Architecture",
-        "Career"
+        "Career",
+        "Career Transition",
+        "Decision Making",
+        "Lee Atchison",
+        "Article"
       ]
     },
     {
@@ -765,6 +871,9 @@
       "keywords": [
         "Engineering",
         "Twelve-Factor App",
+        "Architecture",
+        "Scalability",
+        "Joe Kutner",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260720224239/https://se-radio.net/2020/05/episode-409-joe-kutner-on-the-twelve-factor-app/"
@@ -778,6 +887,9 @@
         "Engineering",
         "Serverless",
         "Architecture",
+        "DevOps",
+        "Nate Taggart",
+        "Stackery",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260616121859/https://se-radio.net/2018/03/se-radio-episode-320-nate-taggart-on-serverless-paradigm/"
@@ -789,9 +901,12 @@
       "datePublished": "2018-05-22",
       "keywords": [
         "Engineering",
-        "Martin Fowler",
         "Serverless",
-        "Architecture"
+        "Architecture",
+        "Cloud",
+        "Dependencies",
+        "Mike Roberts",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261217062624/https://martinfowler.com/articles/serverless.html"
     },
@@ -805,6 +920,8 @@
         "Immutable Architecture",
         "Functional Programming",
         "Architecture",
+        "Distributed Systems",
+        "Michael Perry",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260905120417/https://se-radio.net/2021/02/episode-447-michael-perry-on-immutable-architecture/"
@@ -817,7 +934,10 @@
       "keywords": [
         "Engineering",
         "Event Driven",
-        "Distributed Systems"
+        "Distributed Systems",
+        "Laila Bougria",
+        "Udi Dahan",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261110193259/https://virtualddd.com/sessions/orchestration-and-choreography-with-laila-bougria-udi-dahan/"
     },
@@ -844,7 +964,9 @@
       "keywords": [
         "Engineering",
         "Event Driven",
-        "Architecture"
+        "Architecture",
+        "Event Sourcing",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261113015058/https://event-driven.io/en/whats_the_difference_between_event_and_command/"
     },
@@ -859,6 +981,7 @@
         "Scalability",
         "eBay",
         "Microservices",
+        "Randy Shoup",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260811075347/https://se-radio.net/2022/08/episode-525-randy-shoup-on-evolving-architecture-and-organization-at-ebay/"
@@ -874,6 +997,7 @@
         "Scalability",
         "eBay",
         "Microservices",
+        "Randy Shoup",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20261102005641/https://www.softwaresessions.com/episodes/ebay-architecture/"
@@ -887,7 +1011,9 @@
         "Engineering",
         "Microservices",
         "Architecture",
-        "Camille Fournier"
+        "Camille Fournier",
+        "Monolith",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20260925145121/https://www.elidedbranches.com/2016/08/microservices-real-architectural.html"
     },
@@ -900,7 +1026,8 @@
         "Engineering",
         "Conway's Law",
         "Microservices",
-        "Organization"
+        "Organization",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20250217135743/https://alibaba-cloud.medium.com/conways-law-a-theoretical-basis-for-the-microservice-architecture-c666f7fcc66a"
     },
@@ -913,7 +1040,8 @@
         "Engineering",
         "Modules",
         "Microservices",
-        "Architecture"
+        "Architecture",
+        "Monolith"
       ],
       "archivedAt": "https://web.archive.org/web/20250803095914/https://news.ycombinator.com/item?id=13960107"
     },
@@ -928,6 +1056,9 @@
         "Microservices",
         "Architecture",
         "Golang",
+        "Matt Heath",
+        "Tom Wilkie",
+        "Monzo",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260828115349/https://changelog.com/gotime/126"
@@ -941,7 +1072,9 @@
         "Engineering",
         "Netflix",
         "AWS",
-        "Scalability"
+        "Scalability",
+        "Resilience",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20231228101015/https://netflixtechblog.com/lessons-netflix-learned-from-the-aws-outage-deefe5fd0c04"
     },
@@ -954,7 +1087,10 @@
         "Engineering",
         "WhatsApp",
         "Architecture",
-        "Scalability"
+        "Scalability",
+        "Erlang",
+        "Rick Reed",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20240215050116/http://highscalability.com/blog/2014/2/26/the-whatsapp-architecture-facebook-bought-for-19-billion.html"
     },
@@ -968,7 +1104,10 @@
         "WhatsApp",
         "Scalability",
         "Growth",
-        "Architecture"
+        "Architecture",
+        "Erlang",
+        "Rick Reed",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20230127170626/http://highscalability.com/blog/2014/3/31/how-whatsapp-grew-to-nearly-500-million-users-11000-cores-an.html"
     },
@@ -980,7 +1119,10 @@
       "keywords": [
         "Engineering",
         "Scalability",
-        "Architecture"
+        "Architecture",
+        "Kyle Vogt",
+        "Justin.tv",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20240122175002/http://highscalability.com/blog/2010/3/16/justintvs-live-video-broadcasting-architecture.html"
     },
@@ -993,7 +1135,8 @@
         "Engineering",
         "Scalability",
         "Growth",
-        "Architecture"
+        "Architecture",
+        "AWS"
       ],
       "archivedAt": "https://web.archive.org/web/20250717152226/https://news.ycombinator.com/item?id=18760350"
     },
@@ -1006,6 +1149,7 @@
         "Engineering",
         "Distributed Systems",
         "L. Peter Deutsch",
+        "Networking",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260722165059/https://se-radio.net/2021/07/episode-470-l-peter-deutsch-on-the-fallacies-of-distributed-computing/"
@@ -1018,6 +1162,8 @@
       "keywords": [
         "Engineering",
         "Distributed Systems",
+        "Transactions",
+        "Saga",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260809142114/https://www.codingblocks.net/podcast/transactions-in-distributed-systems/"
@@ -1032,6 +1178,8 @@
         "Distributed Systems",
         "Algorithms",
         "Kyle Kingsbury",
+        "Consensus",
+        "CAP Theorem",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260905114436/https://se-radio.net/2015/11/se-radio-episode-241-kyle-kingsbury-on-consensus-in-distributed-systems/"
@@ -1045,6 +1193,9 @@
         "Engineering",
         "Distributed Systems",
         "Debugging",
+        "ZooKeeper",
+        "Donny Nadolny",
+        "PagerDuty",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20261110114836/https://se-radio.net/2017/02/se-radio-episode-282-donny-nadolny-on-debugging-distributed-systems/"
@@ -1058,6 +1209,8 @@
         "Engineering",
         "Dropbox",
         "James Cowling",
+        "Distributed Systems",
+        "Magic Pocket",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260509164356/https://se-radio.net/2017/03/se-radio-episode-285-james-cowling-on-dropboxs-distributed-storage-system/"
@@ -1071,6 +1224,8 @@
         "Engineering",
         "Hadoop",
         "Distributed Systems",
+        "MapReduce",
+        "Philip Zeyliger",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260722164102/https://se-radio.net/2010/03/episode-157-hadoop-with-philip-zeyliger/"
@@ -1084,6 +1239,9 @@
         "Engineering",
         "Golang",
         "Networking",
+        "DHCP",
+        "Sneha Inguva",
+        "DigitalOcean",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20251208051629/https://softwareengineeringdaily.com/2020/02/18/go-networking-with-sneha-inguva/"
@@ -1098,7 +1256,9 @@
         "Engineering",
         "Concurrency",
         "Golang",
-        "Rob Pike"
+        "Rob Pike",
+        "Parallelism",
+        "Article"
       ]
     },
     {
@@ -1111,6 +1271,7 @@
         "Turing Award",
         "Concurrency",
         "Tony Hoare",
+        "Programming Languages",
         "Paper"
       ],
       "archivedAt": "https://web.archive.org/web/20261109064615/https://www.cs.cmu.edu/~crary/819-f09/Hoare78.pdf"
@@ -1125,6 +1286,8 @@
         "Turing Award",
         "Complexity",
         "Tony Hoare",
+        "Programming Languages",
+        "Simplicity",
         "Paper"
       ],
       "archivedAt": "https://web.archive.org/web/20260817233605/https://www.labouseur.com/projects/codeReckon/papers/The-Emperors-Old-Clothes.pdf"
@@ -1139,6 +1302,8 @@
         "Turing Award",
         "Algorithms",
         "Butler Lampson",
+        "Paxos",
+        "Consensus",
         "Paper"
       ],
       "archivedAt": "https://web.archive.org/web/20230323181530/http://bwlampson.site/65-ABCDPaxos/Abstract.html"
@@ -1154,6 +1319,8 @@
         "Turing Award",
         "Algorithms",
         "Leslie Lamport",
+        "Paxos",
+        "Consensus",
         "Paper"
       ]
     },
@@ -1168,6 +1335,8 @@
         "Turing Award",
         "Algorithms",
         "Leslie Lamport",
+        "Paxos",
+        "Consensus",
         "Paper"
       ]
     },
@@ -1179,6 +1348,8 @@
       "keywords": [
         "Engineering",
         "Security",
+        "Magecart",
+        "Yonathan Klijnsma",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20261104002947/https://darknetdiaries.com/episode/52/"
@@ -1190,7 +1361,10 @@
       "datePublished": "2020-05-12",
       "keywords": [
         "Engineering",
-        "Security"
+        "Security",
+        "WannaCry",
+        "Marcus Hutchins",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261117091847/https://www.wired.com/story/confessions-marcus-hutchins-hacker-who-saved-the-internet/"
     },
@@ -1204,6 +1378,8 @@
         "Engineering",
         "Security",
         "Software Design",
+        "Daniel Deogun",
+        "Dan Bergh Johnsson",
         "Podcast"
       ]
     },
@@ -1216,7 +1392,9 @@
       "keywords": [
         "Engineering",
         "UUID",
-        "History"
+        "History",
+        "KSUID",
+        "Article"
       ]
     },
     {
@@ -1229,6 +1407,8 @@
         "Engineering",
         "HTTP",
         "Protocols",
+        "REST",
+        "Hypermedia",
         "Podcast"
       ]
     },
@@ -1242,6 +1422,7 @@
         "Engineering",
         "HTTP",
         "Protocols",
+        "Julia Evans",
         "Podcast"
       ]
     },
@@ -1254,6 +1435,8 @@
         "Engineering",
         "HTTP",
         "Protocols",
+        "HTTP/2",
+        "Mark Nottingham",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260904203325/https://se-radio.net/2015/07/episode-232-mark-nottingham-on-http2/"
@@ -1266,7 +1449,10 @@
       "keywords": [
         "Engineering",
         "HTTP",
-        "Protocols"
+        "Protocols",
+        "HTTP/2",
+        "Daniel Stenberg",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20260616205518/https://http2-explained.haxx.se/en/part2"
     },
@@ -1277,8 +1463,11 @@
       "datePublished": "2022-02-16",
       "keywords": [
         "Engineering",
-        "Blog",
-        "Web"
+        "Web",
+        "Static Sites",
+        "HTML",
+        "CSS",
+        "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20261120060753/https://rutar.org/writing/how-to-build-a-personal-webpage-from-scratch/"
     },
@@ -1289,9 +1478,10 @@
       "datePublished": null,
       "keywords": [
         "Engineering",
-        "Blog",
         "Programming",
-        "Systems Design"
+        "Systems Design",
+        "Dan Luu",
+        "Blog"
       ],
       "archivedAt": "https://archive.ph/20261013131413/http://danluu.com/"
     },
@@ -1303,6 +1493,7 @@
       "keywords": [
         "Engineering",
         "Estimation",
+        "Dan Luu",
         "Blog"
       ]
     },
@@ -1313,9 +1504,11 @@
       "datePublished": null,
       "keywords": [
         "Engineering",
-        "Blog",
         "Leadership",
-        "DevOps"
+        "DevOps",
+        "Observability",
+        "Charity Majors",
+        "Blog"
       ]
     },
     {
@@ -1329,6 +1522,8 @@
         "Career Transition",
         "Engineering Management",
         "Y Combinator",
+        "Meetings",
+        "Paul Graham",
         "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20261219180307/https://paulgraham.com/makersschedule.html"
@@ -1341,6 +1536,7 @@
       "keywords": [
         "Engineering",
         "Databases",
+        "Golang",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20261020011501/https://changelog.com/gotime/132"
@@ -1353,6 +1549,9 @@
       "keywords": [
         "Engineering",
         "Architecture",
+        "Distributed Systems",
+        "Memory Grids",
+        "Nati Shalom",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260722173349/https://se-radio.net/2010/11/episode-169-memory-grid-architecture-with-nati-shalom/"
@@ -1366,6 +1565,9 @@
         "Engineering",
         "RISC",
         "Architecture",
+        "RISC-V",
+        "RAID",
+        "David Patterson",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20261029232623/https://lexfridman.com/david-patterson/"
@@ -1380,6 +1582,7 @@
         "A/B Testing",
         "Product Management",
         "Etsy",
+        "Dan McKinley",
         "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20261001063633/https://mcfunley.com/data-driven-products-now"
@@ -1403,7 +1606,9 @@
       "datePublished": "2017-07-01",
       "keywords": [
         "Engineering",
-        "Game Theory"
+        "Game Theory",
+        "Prisoner's Dilemma",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261218141935/https://ncase.me/trust/"
     },
@@ -1415,6 +1620,8 @@
       "keywords": [
         "Engineering",
         "Game Theory",
+        "Prisoner's Dilemma",
+        "Golden Balls",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260303062513/https://radiolab.org/podcast/golden-rule-2304/"
@@ -1428,6 +1635,7 @@
         "Engineering",
         "Information Theory",
         "Claude Shannon",
+        "Entropy",
         "Paper"
       ],
       "archivedAt": "https://www.essrl.wustl.edu/~jao/itrg/shannon.pdf"
@@ -1443,6 +1651,8 @@
         "Turing Award",
         "Distributed Systems",
         "Leslie Lamport",
+        "Logical Clocks",
+        "State Machines",
         "Paper"
       ]
     },
@@ -1456,6 +1666,7 @@
         "Turing Award",
         "Systems Design",
         "Butler Lampson",
+        "Fault Tolerance",
         "Paper"
       ],
       "archivedAt": "https://web.archive.org/web/20221206172437/http://www.bwlampson.site/33-Hints/WebPage.html"
@@ -1471,6 +1682,7 @@
         "History",
         "Butler Lampson",
         "Jevons Paradox",
+        "Programming",
         "Paper"
       ],
       "archivedAt": "https://web.archive.org/web/20200111161337/http://www.bwlampson.site:80/10-SPEGuestEditorial/WebPage.html"
@@ -1485,6 +1697,8 @@
         "Turing Award",
         "Verification",
         "Tony Hoare",
+        "Formal Methods",
+        "Testing",
         "Paper"
       ],
       "archivedAt": "https://web.archive.org/web/20230615102218/https://cacm.acm.org/magazines/2009/10/42360-retrospective-an-axiomatic-basis-for-computer-programming/fulltext"
@@ -1499,6 +1713,9 @@
         "AWS",
         "Serverless",
         "Operating Systems",
+        "Firecracker",
+        "Virtualization",
+        "AWS Lambda",
         "Paper"
       ],
       "archivedAt": "https://web.archive.org/web/20261101100143/https://www.usenix.org/system/files/nsdi20-paper-agache.pdf"
@@ -1513,6 +1730,9 @@
         "AI",
         "LLM",
         "Complexity",
+        "Abstraction",
+        "Simplicity",
+        "Bryan Cantrill",
         "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20261216214714/https://bcantrill.dtrace.org/2026/04/12/the-peril-of-laziness-lost/"
@@ -1548,6 +1768,7 @@
         "DORA",
         "Nicole Forsgren",
         "Jez Humble",
+        "Metrics",
         "Podcast"
       ]
     },
@@ -1559,6 +1780,9 @@
       "keywords": [
         "Engineering",
         "Security",
+        "Physical Security",
+        "Penetration Testing",
+        "Deviant Ollam",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20261104000102/https://darknetdiaries.com/episode/134/"
@@ -1573,6 +1797,8 @@
         "Engineering",
         "Simplicity",
         "Golang",
+        "Complexity",
+        "Sam Boyer",
         "Podcast"
       ]
     },
@@ -1586,6 +1812,8 @@
         "Engineering",
         "Software Engineering",
         "Steve Yegge",
+        "Java",
+        "Object-Oriented Programming",
         "Blog"
       ]
     },
@@ -1599,6 +1827,8 @@
         "Engineering",
         "Software Engineering",
         "Complexity",
+        "Cognitive Load",
+        "Artem Zakirullin",
         "Article"
       ]
     },
@@ -1613,6 +1843,8 @@
         "Software Engineering",
         "Best Practices",
         "Feature Flags",
+        "Configuration Options",
+        "Christian Kästner",
         "Article"
       ]
     },
@@ -1626,6 +1858,9 @@
         "Engineering",
         "Netflix",
         "Machine Learning",
+        "Personalization",
+        "Contextual Bandits",
+        "Recommender Systems",
         "Blog"
       ]
     },
@@ -1638,6 +1873,9 @@
       "keywords": [
         "Engineering",
         "Databases",
+        "ACID",
+        "Storage Engines",
+        "Distributed Systems",
         "Blog"
       ]
     },
@@ -1652,6 +1890,8 @@
         "Quality",
         "Testing",
         "Microsoft",
+        "SDET",
+        "Test Automation",
         "Blog"
       ]
     },
@@ -1665,6 +1905,9 @@
         "Engineering",
         "Architecture",
         "Scalability",
+        "Security",
+        "OKWS",
+        "Maxwell Krohn",
         "Paper"
       ]
     },
@@ -1678,6 +1921,9 @@
         "Engineering",
         "Architecture",
         "Scalability",
+        "OKWS",
+        "Chris Coyne",
+        "OkCupid",
         "Article"
       ]
     },
@@ -1703,6 +1949,7 @@
       "keywords": [
         "Engineering",
         "Scalability",
+        "Testing",
         "Netflix",
         "Blog"
       ]
@@ -1740,6 +1987,8 @@
       "keywords": [
         "Engineering",
         "Microservices",
+        "Cloud",
+        "Scalability",
         "Netflix",
         "Adrian Cockcroft",
         "Article"
@@ -1753,7 +2002,10 @@
       "keywords": [
         "Engineering",
         "Microservices",
+        "Cloud",
+        "Culture",
         "Adrian Cockcroft",
+        "Netflix",
         "Video"
       ],
       "archivedAt": "https://web.archive.org/web/20220310174552/https://www.youtube.com/watch?v=EDZBYbEwhm8"
@@ -1807,6 +2059,8 @@
         "Engineering",
         "Architecture",
         "Layoffs",
+        "Vasilios Syrakis",
+        "Atlassian",
         "Podcast"
       ]
     },
@@ -1820,6 +2074,8 @@
         "Engineering",
         "Product Management",
         "Quality",
+        "David Crawshaw",
+        "Tailscale",
         "Podcast"
       ]
     },
@@ -1832,6 +2088,8 @@
       "keywords": [
         "Engineering",
         "Architecture",
+        "Murat Erder",
+        "Eoin Woods",
         "Podcast"
       ]
     },
@@ -1845,6 +2103,7 @@
         "Engineering",
         "Leadership",
         "Project Management",
+        "Managing Up",
         "Blog"
       ]
     },
@@ -1870,6 +2129,7 @@
         "Engineering",
         "Architecture",
         "Decision Making",
+        "Feedback",
         "Etsy",
         "John Allspaw",
         "Blog"
@@ -1884,6 +2144,7 @@
       "keywords": [
         "Engineering",
         "Career",
+        "Senior Engineer",
         "John Allspaw",
         "Blog"
       ]
@@ -1897,6 +2158,7 @@
       "keywords": [
         "Engineering",
         "Testing",
+        "Root Cause Analysis",
         "Knight Capital",
         "John Allspaw",
         "Blog"
@@ -1912,6 +2174,9 @@
         "Architecture",
         "Microservices",
         "Randy Shoup",
+        "eBay",
+        "Google",
+        "Stitch Fix",
         "Video"
       ]
     },
@@ -1940,6 +2205,7 @@
         "Engineering",
         "Product Management",
         "Project Management",
+        "Program Management",
         "Podcast"
       ]
     },
@@ -1952,6 +2218,7 @@
       "keywords": [
         "Engineering",
         "Career",
+        "Career Ladder",
         "Amazon",
         "Steve Huynh",
         "Podcast"
@@ -1967,6 +2234,8 @@
         "Engineering",
         "Documentation",
         "Process",
+        "Decision Making",
+        "Oxide",
         "Article"
       ]
     },
@@ -1978,6 +2247,9 @@
       "datePublished": "2025-10-26",
       "keywords": [
         "Engineering",
+        "Distributed Systems",
+        "DNS",
+        "Root Cause Analysis",
         "AWS",
         "Cloud",
         "Blog"
@@ -1992,6 +2264,8 @@
       "keywords": [
         "Engineering",
         "Project Management",
+        "Technical Specifications",
+        "Estimation",
         "Blog"
       ]
     },
@@ -2004,6 +2278,8 @@
       "keywords": [
         "Engineering",
         "Refactoring",
+        "Software Design",
+        "Coupling",
         "Kent Beck",
         "Podcast"
       ]
@@ -2017,6 +2293,8 @@
       "keywords": [
         "Engineering",
         "Agile",
+        "Extreme Programming",
+        "Testing",
         "Kent Beck",
         "Daniel Terhorst-North",
         "Podcast"
@@ -2032,6 +2310,8 @@
         "Engineering",
         "Golang",
         "Performance",
+        "Miriah Peterson",
+        "Bryan Boreham",
         "Podcast"
       ]
     },
@@ -2046,6 +2326,8 @@
         "Product Management",
         "Productivity",
         "Metrics",
+        "Quality",
+        "Collaboration",
         "Podcast"
       ]
     },
@@ -2058,7 +2340,10 @@
       "keywords": [
         "Engineering",
         "Product Management",
+        "Collaboration",
+        "Trust",
         "Ebi Atawodi",
+        "Uber",
         "Podcast"
       ]
     },
@@ -2071,6 +2356,9 @@
       "keywords": [
         "Engineering",
         "Career",
+        "Career Ladder",
+        "Culture",
+        "Interviewing",
         "Meta",
         "Michael Novati",
         "Podcast"
@@ -2085,7 +2373,10 @@
       "keywords": [
         "Engineering",
         "Mobile",
+        "Performance",
         "Notion",
+        "Austin Louden",
+        "Karn Saheb",
         "Podcast"
       ]
     },
@@ -2098,6 +2389,8 @@
         "Engineering",
         "AI",
         "Coding",
+        "Agents",
+        "Code Review",
         "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20260923175804/https://www.developerway.com/posts/building-the-playground-for-ai-coders"
@@ -2112,6 +2405,8 @@
         "Engineering",
         "Architecture",
         "Coupling",
+        "Complexity",
+        "Modules",
         "Vlad Khononov",
         "Podcast"
       ]
@@ -2125,6 +2420,7 @@
         "Engineering",
         "Quality",
         "Conway's Law",
+        "Software Design",
         "Adam Tornhill",
         "Podcast"
       ]
@@ -2138,6 +2434,8 @@
       "keywords": [
         "Engineering",
         "Security",
+        "Testing",
+        "Requirements",
         "Tanya Janca",
         "Podcast"
       ]
@@ -2151,6 +2449,8 @@
       "keywords": [
         "Engineering",
         "Quality",
+        "Software Design",
+        "Career",
         "Steve McConnell",
         "Podcast"
       ]
@@ -2163,7 +2463,9 @@
       "keywords": [
         "Engineering",
         "Microservices",
+        "Monolith",
         "Sam Newman",
+        "Martin Fowler",
         "Podcast"
       ]
     },
@@ -2175,6 +2477,8 @@
       "datePublished": "2025-12-04",
       "keywords": [
         "Engineering",
+        "Product Management",
+        "Scalability",
         "Kent Beck",
         "Blog"
       ]
@@ -2189,6 +2493,8 @@
         "Engineering",
         "Data Engineering",
         "AI",
+        "Governance",
+        "Quality",
         "Flavia Saldanha",
         "Podcast"
       ]
@@ -2205,6 +2511,9 @@
         "LLM",
         "Requirements",
         "Product Management",
+        "Decision Making",
+        "Technical Specifications",
+        "Synthetic Data",
         "Ruslan Belkin",
         "Podcast"
       ]
@@ -2219,6 +2528,7 @@
         "Engineering",
         "Software Design",
         "Complexity",
+        "Modules",
         "John Ousterhout",
         "Podcast"
       ]
@@ -2233,6 +2543,8 @@
         "Engineering",
         "Software Design",
         "Complexity",
+        "Dependencies",
+        "Modules",
         "John Ousterhout",
         "Article"
       ]
@@ -2247,6 +2559,8 @@
         "Engineering",
         "Architecture",
         "Anti-Patterns",
+        "Design Patterns",
+        "Technical Debt",
         "Blog"
       ]
     },
@@ -2260,6 +2574,8 @@
         "Engineering",
         "Metrics",
         "DevOps",
+        "DORA",
+        "Code Review",
         "LinearB",
         "Rob Zuber",
         "Tara Hernandez",
@@ -2276,6 +2592,8 @@
         "Engineering",
         "Engineering Management",
         "Prioritization",
+        "Operations",
+        "Productivity",
         "Blog"
       ]
     },
@@ -2288,6 +2606,8 @@
       "keywords": [
         "Engineering",
         "History",
+        "Engineering Management",
+        "Culture",
         "Podcast"
       ]
     },
@@ -2300,6 +2620,8 @@
       "keywords": [
         "Engineering",
         "Technical Debt",
+        "Dependencies",
+        "Legacy Code",
         "Jon Bevan",
         "Blog"
       ]
@@ -2313,6 +2635,8 @@
       "keywords": [
         "Engineering",
         "Project Management",
+        "Managing Up",
+        "Remote",
         "Sean Goedecke",
         "Podcast"
       ]
@@ -2327,7 +2651,10 @@
         "Engineering",
         "Platform Engineering",
         "DevOps",
+        "Metrics",
+        "Cloud",
         "Cory O'Daniel",
+        "MassDriver",
         "Podcast"
       ]
     },
@@ -2340,6 +2667,9 @@
       "keywords": [
         "Engineering",
         "Quality",
+        "Testing",
+        "Software Design",
+        "Culture",
         "Steve Smith",
         "Podcast"
       ]
@@ -2353,6 +2683,9 @@
       "keywords": [
         "Engineering",
         "Architecture",
+        "Legacy Code",
+        "Data Engineering",
+        "Domain Driven Design",
         "Nick Tune",
         "Jean-Georges Perrin",
         "Podcast"
@@ -2381,7 +2714,10 @@
         "Engineering",
         "Governance",
         "Platform Engineering",
+        "Microservices",
+        "Decision Making",
         "Sarah Wells",
+        "Financial Times",
         "Podcast"
       ]
     },
@@ -2394,6 +2730,8 @@
       "keywords": [
         "Engineering",
         "Code Review",
+        "Feedback",
+        "Psychological Safety",
         "Michaela Greiler",
         "Podcast"
       ]
@@ -2408,6 +2746,9 @@
         "Engineering",
         "Code Review",
         "AI",
+        "Agents",
+        "Context Engineering",
+        "Security",
         "CodeRabbit",
         "David Loker",
         "Podcast"
@@ -2436,6 +2777,9 @@
       "keywords": [
         "Engineering",
         "AI",
+        "Testing",
+        "Modules",
+        "Context Engineering",
         "Jason Gorman",
         "Podcast"
       ]
@@ -2451,6 +2795,9 @@
         "AI",
         "Agents",
         "LLM",
+        "Context Engineering",
+        "Quality",
+        "Risk Management",
         "Birgitta Böckeler",
         "Podcast"
       ]
@@ -2468,6 +2815,9 @@
         "Operations",
         "Scaling",
         "Matthew Lee",
+        "Scythe Robotics",
+        "Aurora",
+        "Phantom Auto",
         "Podcast"
       ]
     },
@@ -2480,7 +2830,10 @@
       "keywords": [
         "Engineering",
         "AI",
+        "Agents",
+        "Infrastructure",
         "Uber",
+        "Uday Kiran Medisetty",
         "Podcast"
       ]
     },
@@ -2493,6 +2846,9 @@
       "keywords": [
         "Engineering",
         "Cloud",
+        "Agents",
+        "Infrastructure",
+        "Bare Metal",
         "Railway",
         "Jake Cooper",
         "Podcast"
@@ -2508,6 +2864,8 @@
         "Engineering",
         "Code Review",
         "Continuous Delivery",
+        "Quality",
+        "Feedback",
         "Thierry de Pauw",
         "Video"
       ]
@@ -2523,6 +2881,8 @@
         "Data Engineering",
         "Databases",
         "Analytics",
+        "Procella",
+        "Scalability",
         "YouTube",
         "Podcast"
       ]
@@ -2539,6 +2899,8 @@
         "Coding",
         "Agents",
         "Ghostty",
+        "Code Review",
+        "Verification",
         "Mitchell Hashimoto",
         "Podcast"
       ]
@@ -2555,6 +2917,8 @@
         "Infrastructure",
         "Bare Metal",
         "Security",
+        "Agents",
+        "Verification",
         "Jake Cooper",
         "Railway",
         "Podcast"
