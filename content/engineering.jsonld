@@ -2542,6 +2542,23 @@
         "Mitchell Hashimoto",
         "Podcast"
       ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Railway: Building a Bare-Metal Cloud Provider with 48 People (Jake Cooper)",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/the-pragmatic-engineer/id1769051199?i=1000806594189",
+      "datePublished": "2026-12-09",
+      "keywords": [
+        "Engineering",
+        "Cloud",
+        "Infrastructure",
+        "Bare Metal",
+        "Security",
+        "Jake Cooper",
+        "Railway",
+        "Podcast"
+      ]
     }
   ]
 }
