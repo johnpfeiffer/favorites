@@ -1829,6 +1829,51 @@
       "source": "F3E11B67-EC14-4460-AE0E-3AC864DA2403",
       "target": "BDB32F0A-1454-4C0C-BFB3-88798D6AA46D",
       "type": "Founder_of"
+    },
+    {
+      "source": "EE834390-7A18-4F58-9D10-964710BE1697",
+      "target": "DD32E425-55A2-4698-82C7-949A620F3715",
+      "type": "Author_of"
+    },
+    {
+      "source": "53BC7B51-B26B-46DA-942D-8D7E65B3C90D",
+      "target": "1FD8BB42-DA25-4D84-A244-BADA751238CC",
+      "type": "Author_of"
+    },
+    {
+      "source": "7AEAB5A6-84E2-45B9-9240-7ADAD6561A48",
+      "target": "C2CA82CB-A7E9-452E-B85A-F0550BF436FF",
+      "type": "Author_of"
+    },
+    {
+      "source": "FDB1C822-8398-46E1-B18D-5CA4033B5950",
+      "target": "C1A03EAA-C96F-43B6-9CDD-E836EAB89CCA",
+      "type": "Author_of"
+    },
+    {
+      "source": "075AA6A2-8D0E-47FC-89B6-C0A44D5A0634",
+      "target": "C1A03EAA-C96F-43B6-9CDD-E836EAB89CCA",
+      "type": "Author_of"
+    },
+    {
+      "source": "9349A892-36E4-4B71-ABD7-23A73F5B9E7A",
+      "target": "1FD8BB42-DA25-4D84-A244-BADA751238CC",
+      "type": "Author_of"
+    },
+    {
+      "source": "0145C668-0A36-4F89-B665-832442C9C394",
+      "target": "987E3EFA-ADB7-48CB-988D-BB117BEEF838",
+      "type": "Author_of"
+    },
+    {
+      "source": "0145C668-0A36-4F89-B665-832442C9C394",
+      "target": "CD42925E-61D4-4389-B8E4-41B2DB2980B1",
+      "type": "Founder_of"
+    },
+    {
+      "source": "13660614-8D49-4F36-B3B6-4575A1B5F374",
+      "target": "5DAD78CF-22D8-4404-AE3E-E83C042F4C62",
+      "type": "Author_of"
     }
   ]
 }
