@@ -12,6 +12,8 @@
         "People",
         "Engineering Management",
         "Leadership",
+        "Fred Brooks",
+        "IBM",
         "Book"
       ],
       "archivedAt": "https://web.archive.org/web/20261218075013/https://en.wikipedia.org/wiki/The_Mythical_Man-Month"
@@ -25,6 +27,8 @@
         "People",
         "Engineering Management",
         "Leadership",
+        "Tom DeMarco",
+        "Tim Lister",
         "Book"
       ],
       "archivedAt": "https://web.archive.org/web/20261214032613/https://en.wikipedia.org/wiki/Peopleware:_Productive_Projects_and_Teams"
@@ -38,6 +42,7 @@
         "People",
         "Engineering Management",
         "Leadership",
+        "Camille Fournier",
         "Book"
       ],
       "archivedAt": "https://web.archive.org/web/20260519024250/https://www.oreilly.com/library/view/the-managers-path/9781491973882/"
@@ -51,6 +56,9 @@
         "People",
         "Engineering Management",
         "Leadership",
+        "Gene Kim",
+        "Kevin Behr",
+        "George Spafford",
         "Book"
       ],
       "archivedAt": "https://web.archive.org/web/20261121083937/https://itrevolution.com/product/the-phoenix-project"
@@ -64,7 +72,9 @@
         "People",
         "Engineering Management",
         "Software Engineering",
-        "Team"
+        "Team",
+        "Alistair Cockburn",
+        "Article"
       ],
       "archivedAt": "https://alistair.cockburn.us/Characterizing+people+as+non-linear%2c+first-order+components+in+software+development"
     },
@@ -80,6 +90,7 @@
         "Career Transition",
         "Leadership",
         "Career",
+        "Cate Huston",
         "Blog"
       ]
     },
@@ -93,6 +104,7 @@
         "Engineering Management",
         "Leadership",
         "Career",
+        "Cate Huston",
         "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20251129030435/https://cate.blog/management/"
@@ -118,7 +130,8 @@
       "datePublished": null,
       "keywords": [
         "People",
-        "Engineering Management"
+        "Engineering Management",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20260416214858/https://github.com/ksindi/managers-playbook"
     },
@@ -130,8 +143,10 @@
       "keywords": [
         "People",
         "Engineering Management",
-        "Podcast",
-        "Leadership"
+        "Leadership",
+        "Ashley Willis",
+        "Ela Krief",
+        "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20261015115127/https://changelog.com/gotime/203"
     },
@@ -142,8 +157,9 @@
       "datePublished": "2017-10-17",
       "keywords": [
         "People",
-        "Podcast",
-        "Engineering Management"
+        "Engineering Management",
+        "Ron Lichty",
+        "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260616122919/https://se-radio.net/2017/10/se-radio-episode-306-ron-lichty-on-managing-programmers/"
     },
@@ -154,9 +170,10 @@
       "datePublished": "2019-07-25",
       "keywords": [
         "People",
-        "Podcast",
         "Motivation",
-        "Engineering Management"
+        "Engineering Management",
+        "Marcus Blankenship",
+        "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260719184734/https://se-radio.net/2019/07/episode-374-marcus-blankenship-on-motivating-programmers/"
     },
@@ -182,10 +199,11 @@
       "datePublished": "2019-02-08",
       "keywords": [
         "People",
-        "Podcast",
         "Scaling",
         "Organization",
-        "Engineering Management"
+        "Engineering Management",
+        "Randy Shoup",
+        "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260616123737/https://se-radio.net/2019/02/se-radio-episode-355-randy-shoup-scaling-technology-and-organization/"
     },
@@ -225,10 +243,12 @@
       "datePublished": "2018-10-03",
       "keywords": [
         "People",
-        "Podcast",
         "Product Management",
         "Engineering Management",
-        "Collaboration"
+        "Collaboration",
+        "Lara Hogan",
+        "Deepa Subramaniam",
+        "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260811141555/https://se-radio.net/2018/10/se-radio-episode-340-lara-hogan-and-deepa-subramaniam-on-revitalizing-a-cross-functional-product-organization/"
     },
@@ -338,6 +358,7 @@
         "Time Management",
         "Productivity",
         "Ownership",
+        "Brad Henrickson",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20210923214245/https://sfelc.com/podcasts/energy-audit-reclaiming-time-increasing-ownership-brad-henrickson"
@@ -367,6 +388,7 @@
         "People",
         "Time Management",
         "Prioritization",
+        "Steven Sinofsky",
         "Blog"
       ]
     },
@@ -390,10 +412,10 @@
       "datePublished": "2023-10-09",
       "keywords": [
         "People",
-        "Podcast",
         "Decision Making",
         "Leadership",
-        "Shane Parrish"
+        "Shane Parrish",
+        "Podcast"
       ]
     },
     {
@@ -403,9 +425,10 @@
       "datePublished": "2023-06-05",
       "keywords": [
         "People",
-        "Podcast",
         "Time Management",
-        "Productivity"
+        "Productivity",
+        "Laura Vanderkam",
+        "Podcast"
       ]
     },
     {
@@ -417,7 +440,9 @@
         "People",
         "Decision Making",
         "Risk Management",
-        "Strategy"
+        "Strategy",
+        "Annie Duke",
+        "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260314204209/https://www.lennysnewsletter.com/p/making-better-decisions-annie-duke"
     },
@@ -431,8 +456,9 @@
         "Leadership",
         "Strategy",
         "Decision Making",
-        "Podcast",
-        "Communication"
+        "Communication",
+        "Megan Kacholia",
+        "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20230130073118/https://sfelc.com/podcasts/lessons-on-being-deliberate"
     },
@@ -461,6 +487,7 @@
         "Meetings",
         "Productivity",
         "Communication",
+        "Tim Harford",
         "Blog"
       ]
     },
@@ -473,9 +500,10 @@
         "People",
         "Meetings",
         "Productivity",
+        "Time Management",
+        "Steven Rogelberg",
         "TED",
-        "Podcast",
-        "Time Management"
+        "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260713234023/https://www.ted.com/podcasts/worklife/why-meetings-suck-and-how-to-fix-them-transcript"
     },
@@ -500,8 +528,9 @@
       "keywords": [
         "People",
         "Decision Making",
-        "Podcast",
-        "Strategy"
+        "Strategy",
+        "Todd Simkin",
+        "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260113221539/https://fs.blog/knowledge-project-podcast/todd-simkin/"
     },
@@ -515,6 +544,8 @@
         "People",
         "Decision Making",
         "Process",
+        "Gokul Rajaram",
+        "Square",
         "Blog"
       ]
     },
@@ -556,6 +587,9 @@
         "Goals",
         "Performance",
         "Results",
+        "John Doerr",
+        "Google",
+        "Intel",
         "Blog"
       ]
     },
@@ -583,6 +617,7 @@
         "Metrics",
         "Goals",
         "OKRs",
+        "Divya Bhat",
         "Y Combinator",
         "Video"
       ],
@@ -597,8 +632,10 @@
         "People",
         "Goals",
         "OKRs",
-        "Y Combinator",
         "Strategy",
+        "Michael Seibel",
+        "Dalton Caldwell",
+        "Y Combinator",
         "Video"
       ],
       "archivedAt": "https://web.archive.org/web/20260615201032/https://www.ycombinator.com/library/Id-dalton-michael-setting-smarter-goals"
@@ -724,6 +761,7 @@
         "People",
         "Team",
         "Psychology",
+        "Bruce Tuckman",
         "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20261119035921/https://en.wikipedia.org/wiki/Tuckman%27s_stages_of_group_development"
@@ -918,6 +956,7 @@
         "Engineering Management",
         "Leadership",
         "CTO",
+        "Kimber Lockhart",
         "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20250702061124/https://medium.com/@kimber_lockhart"
@@ -944,6 +983,7 @@
       "keywords": [
         "People",
         "Communication",
+        "Julia Evans",
         "Blog"
       ]
     },
@@ -999,6 +1039,7 @@
         "People",
         "Difficult Conversations",
         "Communication",
+        "Sarah Clatterbuck",
         "Podcast"
       ]
     },
@@ -1011,6 +1052,7 @@
         "People",
         "Difficult Conversations",
         "Communication",
+        "Sarah Clatterbuck",
         "Video"
       ],
       "archivedAt": "https://web.archive.org/web/20250824024654/https://www.youtube.com/watch?v=3Gep3IDc8ow"
@@ -1024,6 +1066,7 @@
         "People",
         "Difficult Conversations",
         "Communication",
+        "Sheila Heen",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20261113031344/https://fs.blog/knowledge-project-podcast/sheila-heen/"
@@ -1039,6 +1082,7 @@
         "Communication",
         "Psychology",
         "Difficult Conversations",
+        "Deborah Tannen",
         "Podcast"
       ]
     },
@@ -1052,6 +1096,7 @@
         "Relationships",
         "Communication",
         "Leadership",
+        "Carole Robin",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20261023012858/https://www.lennysnewsletter.com/p/build-robust-relationships-carole-robin"
@@ -1121,6 +1166,7 @@
         "People",
         "Feedback",
         "Communication",
+        "Massella Dukuly",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20261002103738/https://www.npr.org/2021/08/20/1029652315/5-tips-to-help-you-give-good-feedback"
@@ -1136,6 +1182,7 @@
         "Communication",
         "Feedback",
         "Leadership",
+        "Eisar Lipkovitz",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260617012711/https://sfelc.com/podcasts/the-value-of-being-direct-eisar-lipkovitz"
@@ -1166,6 +1213,7 @@
         "Interviewing",
         "Hiring",
         "Recruiting",
+        "Neil Roseman",
         "Blog"
       ]
     },
@@ -1181,6 +1229,9 @@
         "Hiring",
         "Recruiting",
         "Leadership",
+        "Michael Morell",
+        "Ali Behnam",
+        "Riviera Partners",
         "Blog"
       ]
     },
@@ -1210,6 +1261,7 @@
         "Hiring",
         "Career",
         "Recruiting",
+        "Ken Norton",
         "Blog"
       ]
     },
@@ -1247,6 +1299,8 @@
         "People",
         "Interviewing",
         "Career",
+        "Austen McDonald",
+        "Meta",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20261109171547/https://www.youtube.com/watch?v=nOapM8i5jr0"
@@ -1318,6 +1372,7 @@
         "Engineering Management",
         "CTO",
         "Leadership",
+        "Jean-Denis Greze",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260616114123/https://se-radio.net/2019/03/se-radio-episode-359-engineering-maturity-with-jean-denis-greze/"
@@ -1333,6 +1388,8 @@
         "Pivots",
         "Engineering Management",
         "Leadership",
+        "Vivian Shen",
+        "Juni Learning",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20220127135322/https://sfelc.com/podcasts/changing-priorities-and-making-massive-engineering-pivots-vivian-shen"
@@ -1359,6 +1416,7 @@
         "People",
         "Public Speaking",
         "Career",
+        "Karl Hughes",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20251113013845/https://se-radio.net/2020/03/episode-403-karl-hughes-on-speaking-at-tech-conferences/"
@@ -1373,6 +1431,8 @@
         "Engineering Management",
         "Strategy",
         "Leadership",
+        "Bill Coughran",
+        "Melody Meckfessel",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20251113082029/https://sfelc.com/podcasts/engineering-execution-is-a-strategic-weapon-bill-coughran-sequoia-capital-melody-meckfessel-observable"
@@ -1413,8 +1473,8 @@
       "keywords": [
         "People",
         "Manager Tools",
-        "Podcast",
-        "Engineering Management"
+        "Engineering Management",
+        "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20251103014050/https://www.manager-tools.com/2008/11/race-don%E2%80%99t-chase-part-2"
     },
@@ -1426,8 +1486,8 @@
       "keywords": [
         "People",
         "Manager Tools",
-        "Podcast",
-        "Engineering Management"
+        "Engineering Management",
+        "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260225084913/https://www.manager-tools.com/all-podcasts"
     },
@@ -1440,6 +1500,7 @@
         "People",
         "Product Management",
         "Leadership",
+        "Christian Idiodi",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20261025165514/https://www.lennysnewsletter.com/p/the-essence-of-product-management"
@@ -1454,6 +1515,7 @@
         "Product Management",
         "Strategy",
         "Best Practices",
+        "Marty Cagan",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260802212433/https://www.lennysnewsletter.com/p/product-management-theater-marty"
@@ -1468,6 +1530,7 @@
         "Product Management",
         "Strategy",
         "Philosophy",
+        "Marty Cagan",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20261120050900/https://www.lennysnewsletter.com/p/the-nature-of-product-marty-cagan"
@@ -1482,6 +1545,7 @@
         "Product Management",
         "Strategy",
         "Leadership",
+        "Maggie Crowley",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20261025134954/https://www.lennysnewsletter.com/p/mastering-product-strategy-and-growing"
@@ -1496,6 +1560,7 @@
         "Product Management",
         "Collaboration",
         "Process",
+        "Hubert Palan",
         "Podcast"
       ]
     },
@@ -1602,7 +1667,8 @@
         "Engineering Management",
         "Recruiting",
         "Culture",
-        "Stripe"
+        "Stripe",
+        "Article"
       ]
     },
     {
@@ -1646,6 +1712,7 @@
         "Culture",
         "Team",
         "Psychology",
+        "Jon Smart",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260904201714/https://se-radio.net/2022/12/episode-543-jon-smart-on-patterns-and-anti-patterns-for-successful-software-delivery-in-enterprises/"
@@ -1705,6 +1772,8 @@
         "Team",
         "Communication",
         "Process",
+        "Jason Warner",
+        "GitHub",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20220626122241/https://sfelc.com/podcasts/leadership-principles-for-remote-teams-and-all"
@@ -1789,6 +1858,9 @@
         "Career",
         "Career Ladder",
         "Software Engineering",
+        "Netflix",
+        "Atlassian",
+        "Amazon",
         "Podcast"
       ]
     },
@@ -1846,8 +1918,8 @@
         "Work-Life Balance",
         "Performance",
         "HBR",
-        "Podcast",
-        "Results"
+        "Results",
+        "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20250907182220/https://hbr.org/podcast/2024/03/how-do-i-get-results-without-feeling-burned-out"
     },
@@ -1861,6 +1933,8 @@
         "Toxic Employees",
         "HR",
         "Management",
+        "Dylan Minor",
+        "Brenda Ellington Booth",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20251115114520/https://insight.kellogg.northwestern.edu/article/how-to-rid-your-company-of-toxic-employees"
@@ -1874,6 +1948,7 @@
         "People",
         "Layoffs",
         "Career Transition",
+        "Julie Teague",
         "Podcast"
       ]
     },
@@ -1886,6 +1961,7 @@
         "People",
         "Layoffs",
         "Career Transition",
+        "Scott Anthony Barlow",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260314192746/https://coachingforleaders.com/podcast/what-to-do-after-layoff-scott-anthony-barlow/"
@@ -1900,6 +1976,7 @@
         "Reorganizations",
         "Change Management",
         "Difficult Conversations",
+        "Han Yuan",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260813183127/https://se-radio.net/2024/02/se-radio-601-han-yuan-on-reorganizations/"
@@ -1914,6 +1991,8 @@
         "Reorganizations",
         "Change Management",
         "Leadership",
+        "Aaron Erickson",
+        "Mike Tria",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260307035019/https://sfelc.com/podcasts/how-to-do-an-effective-re-org-aaron-erickson-orgspace-mike-tria-atlassian"
@@ -2000,6 +2079,8 @@
         "Engineering Management",
         "Leadership",
         "CTO",
+        "Sri Viswanath",
+        "Atlassian",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20230130075011/https://sfelc.com/podcasts/building-autonomous-teams-and-engineering-career-ladders-sri-viswanath"
@@ -2015,6 +2096,8 @@
         "Leadership",
         "CTO",
         "Executive Leadership",
+        "Farhan Thawar",
+        "Jerry Krikheli",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20220626102833/https://sfelc.com/podcasts/debate-flat-vs-hierarchical-organizations-farhan-thawar-jerry-krikheli"
@@ -2091,6 +2174,7 @@
         "Startup",
         "Career",
         "VP Engineering",
+        "Martin Casado",
         "Podcast"
       ]
     },
@@ -2148,6 +2232,7 @@
         "People",
         "Career",
         "Leadership",
+        "Wade Chambers",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260920024512/https://sfelc.com/podcasts/conscious-career-growth-wade-chambers-part-1"
@@ -2161,6 +2246,7 @@
         "People",
         "Career",
         "Leadership",
+        "Wade Chambers",
         "Podcast"
       ],
       "archivedAt": "https://web.archive.org/web/20260715222548/https://sfelc.com/podcasts/conscious-career-growth-part-2"
@@ -2188,8 +2274,8 @@
         "People",
         "Engineering Management",
         "Leadership",
-        "Blog",
-        "Camille Fournier"
+        "Camille Fournier",
+        "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20260925145117/https://www.elidedbranches.com/"
     },
@@ -2202,8 +2288,8 @@
         "People",
         "Engineering Management",
         "Leadership",
-        "Blog",
-        "Camille Fournier"
+        "Camille Fournier",
+        "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20260921070245/https://www.elidedbranches.com/2016/11/building-and-motivating-engineering.html"
     },
@@ -2217,6 +2303,7 @@
         "People",
         "Career Transition",
         "Career",
+        "Kim Moir",
         "Blog"
       ]
     },
@@ -2227,7 +2314,8 @@
       "datePublished": null,
       "keywords": [
         "People",
-        "Engineering Management"
+        "Engineering Management",
+        "Article"
       ],
       "archivedAt": "https://web.archive.org/web/20261124062428/https://softwareleadweekly.com/issues"
     },
@@ -2267,8 +2355,8 @@
       "keywords": [
         "People",
         "Intercom",
-        "Blog",
-        "Leadership"
+        "Leadership",
+        "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20261121182748/https://www.intercom.com/blog/run-less-software"
     },
@@ -2299,6 +2387,7 @@
         "Leadership",
         "Culture",
         "Feedback",
+        "Honeycomb",
         "Blog"
       ]
     },
@@ -2327,6 +2416,7 @@
         "Hiring",
         "Interviewing",
         "Startup",
+        "Linear",
         "Blog"
       ]
     },
@@ -2340,6 +2430,7 @@
         "People",
         "Hiring",
         "Interviewing",
+        "Steve Yegge",
         "Blog"
       ]
     },
@@ -2354,6 +2445,7 @@
         "Radical Candor",
         "Startup",
         "Leadership",
+        "Eric Ries",
         "Podcast"
       ]
     },
@@ -2382,6 +2474,7 @@
         "Product Management",
         "AI",
         "Career",
+        "Nikhyl Singhal",
         "Podcast"
       ]
     },
@@ -2396,6 +2489,7 @@
         "Charity Majors",
         "Engineering Management",
         "Hiring",
+        "Honeycomb",
         "Podcast"
       ]
     },
@@ -2410,6 +2504,7 @@
         "VP Engineering",
         "Engineering Management",
         "Leadership",
+        "Emily Nakashima",
         "Article"
       ]
     },
@@ -2456,6 +2551,7 @@
         "Leadership",
         "Engineering Management",
         "Culture",
+        "Thuan Pham",
         "Podcast"
       ]
     },
@@ -2600,6 +2696,7 @@
       "keywords": [
         "People",
         "Testing",
+        "Joe Colantonio",
         "Podcast"
       ]
     },
@@ -2670,6 +2767,7 @@
         "People",
         "Strategy",
         "Product Management",
+        "Richard Rumelt",
         "Podcast"
       ]
     },
@@ -2711,6 +2809,7 @@
         "People",
         "Focus",
         "Productivity",
+        "Nir Eyal",
         "Podcast"
       ]
     },
@@ -2738,6 +2837,8 @@
         "Leadership",
         "Founder Mode",
         "Management",
+        "Brian Chesky",
+        "Airbnb",
         "Podcast"
       ]
     },
@@ -2752,6 +2853,7 @@
         "Y Combinator",
         "MVP",
         "Startup",
+        "Michael Seibel",
         "Video"
       ]
     },
@@ -2765,6 +2867,8 @@
         "People",
         "Product Management",
         "Best Practices",
+        "Lenny Rachitsky",
+        "Airbnb",
         "Article"
       ]
     },
@@ -2777,6 +2881,9 @@
       "keywords": [
         "People",
         "Hiring",
+        "Interviewing",
+        "Thomas Ptacek",
+        "Matasano",
         "Blog"
       ]
     },
@@ -2803,6 +2910,8 @@
         "People",
         "Product Management",
         "Communication",
+        "Trust",
+        "John Cutler",
         "Blog"
       ]
     },
@@ -2830,6 +2939,8 @@
         "People",
         "Engineering Management",
         "Leadership",
+        "Staff Engineer",
+        "Alex Ewerlöf",
         "Blog"
       ]
     },
@@ -2843,6 +2954,8 @@
         "People",
         "Career",
         "Influence",
+        "Staff Engineer",
+        "Irina Stanescu",
         "Blog"
       ]
     },
@@ -2856,6 +2969,7 @@
         "People",
         "Engineering Management",
         "Change Management",
+        "Lukasz Korecki",
         "Blog"
       ]
     },
@@ -2869,6 +2983,7 @@
         "People",
         "Engineering Management",
         "Productivity",
+        "Jade Rubick",
         "Blog"
       ]
     },
@@ -2882,6 +2997,7 @@
         "People",
         "Management",
         "Hiring",
+        "Jim Collins",
         "Article"
       ]
     },
@@ -2895,6 +3011,7 @@
         "People",
         "Management",
         "Hiring",
+        "Jim Collins",
         "Blog"
       ]
     },
@@ -2920,6 +3037,8 @@
         "People",
         "Layoffs",
         "Management",
+        "Adi Khurana",
+        "Edmodo",
         "Article"
       ],
       "archivedAt": "https://www.platohq.com/articles/handling-layoffs-for-the-first-time-926003353"
@@ -2963,6 +3082,7 @@
         "People",
         "Team",
         "Engineering Management",
+        "Álvaro Moya",
         "Blog"
       ]
     },
@@ -3007,6 +3127,7 @@
         "People",
         "Career",
         "Negotiation",
+        "Aline Lerner",
         "Blog"
       ]
     },
@@ -3048,6 +3169,7 @@
         "People",
         "Organization",
         "Leadership",
+        "Simon Wardley",
         "Blog"
       ]
     },
@@ -3074,6 +3196,7 @@
       "keywords": [
         "People",
         "Product Management",
+        "Documentation",
         "Blog"
       ]
     },
@@ -3086,6 +3209,8 @@
       "keywords": [
         "People",
         "Leadership",
+        "Warren Bennis",
+        "Robert J. Thomas",
         "Article"
       ]
     },
@@ -3124,6 +3249,7 @@
         "People",
         "Interviewing",
         "Career",
+        "Andrew Hu",
         "Video"
       ],
       "archivedAt": "https://web.archive.org/web/20260108211500/https://www.youtube.com/watch?v=ajI9R-6saEk"
@@ -3139,6 +3265,7 @@
         "Career",
         "Influence",
         "Amazon",
+        "Ethan Evans",
         "Podcast"
       ]
     },
@@ -3152,6 +3279,8 @@
         "People",
         "Collaboration",
         "Communication",
+        "Ritendra Datta",
+        "Meta",
         "Podcast"
       ]
     },
@@ -3165,6 +3294,7 @@
         "People",
         "Engineering Management",
         "Leadership",
+        "Michael Lopp",
         "Podcast"
       ]
     },
@@ -3178,6 +3308,8 @@
         "People",
         "Coaching",
         "Leadership",
+        "Scaling",
+        "James Birchler",
         "Podcast"
       ]
     },
@@ -3191,6 +3323,7 @@
         "People",
         "Engineering Management",
         "Career Transition",
+        "Marcel Weekes",
         "Podcast"
       ]
     },
@@ -3203,6 +3336,7 @@
         "People",
         "Communication",
         "Managing Up",
+        "Wes Kao",
         "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20260917094239/https://newsletter.weskao.com/p/question-behind-the-question"
@@ -3216,6 +3350,7 @@
         "People",
         "Leadership",
         "Team",
+        "Addy Osmani",
         "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20260721141041/https://addyosmani.com/blog/14-more-lessons/"
@@ -3231,6 +3366,7 @@
         "Engineering Management",
         "Hiring",
         "Netflix",
+        "David Ronca",
         "Podcast"
       ]
     },
@@ -3245,6 +3381,7 @@
         "Leadership",
         "Coaching",
         "Radical Candor",
+        "Muriel Wilkins",
         "Podcast"
       ]
     },
@@ -3258,6 +3395,8 @@
         "People",
         "Interviewing",
         "Career",
+        "Kyle Cooper",
+        "Meta",
         "Podcast"
       ]
     },
@@ -3270,6 +3409,8 @@
         "People",
         "Interviewing",
         "Hiring",
+        "Lior Neu-ner",
+        "Meta",
         "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20260929063724/https://interviewing.io/blog/how-software-engineering-behavioral-interviews-are-evaluated-meta"
@@ -3344,6 +3485,8 @@
         "Hiring",
         "Career",
         "Career Ladder",
+        "Hillary Mager",
+        "Chris Running",
         "Podcast"
       ]
     },
@@ -3400,6 +3543,7 @@
         "People",
         "Engineering Management",
         "Goals",
+        "Yishai Beeri",
         "Podcast"
       ]
     },
@@ -3533,6 +3677,7 @@
       "keywords": [
         "People",
         "Career",
+        "Jordan Cutler",
         "Blog"
       ]
     },
@@ -3573,6 +3718,7 @@
         "People",
         "Engineering Management",
         "Coaching",
+        "Peter Anderton",
         "Podcast"
       ]
     },
@@ -3627,6 +3773,7 @@
         "People",
         "Interviewing",
         "Culture",
+        "Matthew Jones",
         "Podcast"
       ]
     },
@@ -3652,6 +3799,9 @@
         "People",
         "Engineering Management",
         "AI",
+        "Vibe Coding",
+        "Elliot Graebert",
+        "Skydio",
         "Blog"
       ],
       "archivedAt": "https://web.archive.org/web/20251106180131/https://medium.com/@elliotgraebert/agentic-ai-has-changed-my-career-2c6e3dd29708"
@@ -3737,6 +3887,7 @@
         "Engineering Management",
         "Productivity",
         "Goals",
+        "Two Sigma",
         "Camille Fournier",
         "Podcast"
       ]
@@ -3750,6 +3901,7 @@
       "keywords": [
         "People",
         "Career",
+        "Career Ladder",
         "Podcast"
       ]
     },
@@ -3792,7 +3944,9 @@
         "People",
         "Radical Candor",
         "Meetings",
+        "One on Ones",
         "Communication",
+        "Steven Rogelberg",
         "Podcast"
       ]
     },
@@ -3944,6 +4098,8 @@
         "Feedback",
         "Culture",
         "Startup",
+        "Founder",
+        "Julia Austin",
         "Podcast"
       ]
     },
@@ -4070,6 +4226,8 @@
         "People",
         "Manager Tools",
         "Career",
+        "Executive Leadership",
+        "Networking",
         "Podcast"
       ]
     },
@@ -4111,6 +4269,9 @@
         "People",
         "Leadership",
         "Business",
+        "Product Management",
+        "Goals",
+        "Decision Making",
         "Gokul Rajaram",
         "Podcast"
       ]
@@ -4153,6 +4314,7 @@
         "Career",
         "Career Ladder",
         "Rent the Runway",
+        "Camille Fournier",
         "Blog"
       ]
     },
@@ -4182,6 +4344,9 @@
         "Leadership",
         "Engineering Management",
         "Career",
+        "CTO",
+        "VP Engineering",
+        "Eric Brooke",
         "Blog"
       ]
     },
@@ -4195,6 +4360,9 @@
         "People",
         "Career",
         "Kubernetes",
+        "Open Source",
+        "AI",
+        "Google",
         "Kelsey Hightower",
         "Podcast"
       ]
@@ -4249,6 +4417,8 @@
         "People",
         "Career",
         "Meta",
+        "Square",
+        "Snapchat",
         "Rong Yan",
         "Podcast"
       ]
@@ -4276,8 +4446,11 @@
       "keywords": [
         "People",
         "Systems Design",
+        "Distributed Systems",
         "Career",
+        "AI",
         "Dropbox",
+        "Convex",
         "James Cowling",
         "Podcast"
       ]
@@ -4292,6 +4465,7 @@
         "People",
         "Career",
         "Negotiation",
+        "Colin Lernell",
         "Podcast"
       ]
     },
@@ -4305,6 +4479,7 @@
         "Interviewing",
         "Career",
         "Communication",
+        "Ibrahim Abouhashish",
         "Podcast"
       ]
     },
@@ -4333,6 +4508,7 @@
         "Leadership",
         "Career",
         "CTO",
+        "Scaling",
         "Uber",
         "Thuan Pham",
         "Li Fan",
@@ -4393,6 +4569,7 @@
       "keywords": [
         "People",
         "Product Management",
+        "Elad Gil",
         "Article"
       ]
     },
@@ -4404,6 +4581,9 @@
       "keywords": [
         "People",
         "Product Management",
+        "Prioritization",
+        "Decision Making",
+        "Involve.ai",
         "Saumya Bhatnagar",
         "Podcast"
       ],
@@ -4418,6 +4598,9 @@
       "keywords": [
         "People",
         "Career",
+        "Influence",
+        "Managing Up",
+        "Networking",
         "Amazon",
         "Ethan Evans",
         "Podcast"
@@ -4433,6 +4616,7 @@
         "People",
         "Engineering Management",
         "Feedback",
+        "Managing Up",
         "Podcast"
       ]
     },
@@ -4459,6 +4643,9 @@
       "keywords": [
         "People",
         "Engineering Management",
+        "AI",
+        "Career Ladder",
+        "Digg",
         "Will Larson",
         "Podcast"
       ]

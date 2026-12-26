@@ -1874,6 +1874,11 @@
       "source": "13660614-8D49-4F36-B3B6-4575A1B5F374",
       "target": "5DAD78CF-22D8-4404-AE3E-E83C042F4C62",
       "type": "Author_of"
+    },
+    {
+      "source": "F35508E1-2B59-454B-AD1D-40B5BFCD121F",
+      "target": "C94C2C66-9A51-4B3E-8557-1DE61EC82D6E",
+      "type": "Founder_of"
     }
   ]
 }
