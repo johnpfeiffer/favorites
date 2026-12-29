@@ -2348,19 +2348,6 @@
       ]
     },
     {
-      "@type": "BlogPosting",
-      "name": "Intercom: Run Less Software - Tech Stack Philosophy",
-      "url": "https://www.intercom.com/blog/run-less-software/",
-      "datePublished": "2018-02-26",
-      "keywords": [
-        "People",
-        "Intercom",
-        "Leadership",
-        "Blog"
-      ],
-      "archivedAt": "https://web.archive.org/web/20261121182748/https://www.intercom.com/blog/run-less-software"
-    },
-    {
       "@type": "PodcastEpisode",
       "name": "Manager Tools: Using An Influence/Stakeholder Map To Improve Your Relationships",
       "url": "https://www.manager-tools.com/2024/12/using-influencestakeholder-map-improve-your-relationships",
@@ -2689,19 +2676,6 @@
     },
     {
       "@type": "PodcastEpisode",
-      "name": "TestGuild: Automation Score Card Quiz (What's Your Score?) with Joe Colantonio",
-      "url": "https://testguild.com/automation-scorecard-scorequizz/",
-      "archivedAt": "https://podcasts.apple.com/us/podcast/testguild-automation-podcast/id826722706?i=1000622821191",
-      "datePublished": "2023-07-30",
-      "keywords": [
-        "People",
-        "Testing",
-        "Joe Colantonio",
-        "Podcast"
-      ]
-    },
-    {
-      "@type": "PodcastEpisode",
       "name": "Manager Tools: Timely Meetings - Part 2",
       "url": "https://www.manager-tools.com/2009/09/timely-meetings-part-2",
       "archivedAt": "https://podcasts.apple.com/us/podcast/the-effective-manager-book/id1451618807?i=1000429235329",
@@ -2754,20 +2728,6 @@
         "Leadership",
         "CTO",
         "Engineering Management",
-        "Podcast"
-      ]
-    },
-    {
-      "@type": "PodcastEpisode",
-      "name": "Lenny's Podcast: Good Strategy, Bad Strategy with Richard Rumelt",
-      "url": "https://www.lennysnewsletter.com/p/good-strategy-bad-strategy-richard",
-      "archivedAt": "https://podcasts.apple.com/us/podcast/lennys-podcast-product-career-growth/id1627920305?i=1000642377324",
-      "datePublished": "2024-01-21",
-      "keywords": [
-        "People",
-        "Strategy",
-        "Product Management",
-        "Richard Rumelt",
         "Podcast"
       ]
     },
@@ -2843,36 +2803,6 @@
       ]
     },
     {
-      "@type": "VideoObject",
-      "name": "Y Combinator: How to Build an MVP with Michael Seibel (Startup School)",
-      "url": "https://www.ycombinator.com/library/Io-how-to-build-an-mvp",
-      "archivedAt": "https://podcasts.apple.com/us/podcast/y-combinator/id1236907421?i=1000609019856",
-      "datePublished": "2023-04-14",
-      "keywords": [
-        "People",
-        "Y Combinator",
-        "MVP",
-        "Startup",
-        "Michael Seibel",
-        "Video"
-      ]
-    },
-    {
-      "@type": "Article",
-      "name": "Lenny Rachitsky: A Three-Step Framework for Solving Product Problems (nail the problem statement first)",
-      "url": "https://uxdesign.cc/how-to-solve-problems-6bf14222e424",
-      "archivedAt": "https://web.archive.org/web/20250126185954/https://uxdesign.cc/how-to-solve-problems-6bf14222e424",
-      "datePublished": "2019-04-10",
-      "keywords": [
-        "People",
-        "Product Management",
-        "Best Practices",
-        "Lenny Rachitsky",
-        "Airbnb",
-        "Article"
-      ]
-    },
-    {
       "@type": "BlogPosting",
       "name": "Thomas Ptacek: The Hiring Post - hilarious because it is true",
       "url": "https://sockpuppet.org/blog/2015/03/06/the-hiring-post/",
@@ -2884,19 +2814,6 @@
         "Interviewing",
         "Thomas Ptacek",
         "Matasano",
-        "Blog"
-      ]
-    },
-    {
-      "@type": "BlogPosting",
-      "name": "The Ultimate Guide to PRDs",
-      "url": "https://blog.academyofpm.com/p/prds",
-      "archivedAt": "https://web.archive.org/web/20260415100831/https://blog.academyofpm.com/p/prds",
-      "datePublished": "2023-11-27",
-      "keywords": [
-        "People",
-        "Product Management",
-        "Documentation",
         "Blog"
       ]
     },
@@ -3174,33 +3091,6 @@
       ]
     },
     {
-      "@type": "BlogPosting",
-      "name": "Facebook's 'Aha' Moment Was Simpler Than You Think (Benn Stancil) - Product Market Fit and Retention",
-      "url": "https://mode.com/blog/facebook-aha-moment-simpler-than-you-think/",
-      "archivedAt": "https://web.archive.org/web/20260801182325/https://mode.com/blog/facebook-aha-moment-simpler-than-you-think/",
-      "datePublished": "2015-01-30",
-      "keywords": [
-        "People",
-        "Product Management",
-        "Growth",
-        "Facebook",
-        "Blog"
-      ]
-    },
-    {
-      "@type": "BlogPosting",
-      "name": "Reforge: How to Write a PRD That Actually Helps You Build Products (evolving PRDs)",
-      "url": "https://www.reforge.com/blog/evolving-product-requirement-documents",
-      "archivedAt": "https://web.archive.org/web/20250305053640/https://www.reforge.com/blog/evolving-product-requirement-documents",
-      "datePublished": "2022-11-08",
-      "keywords": [
-        "People",
-        "Product Management",
-        "Documentation",
-        "Blog"
-      ]
-    },
-    {
       "@type": "Article",
       "name": "Crucibles of Leadership (Bennis and Thomas: shared meaning, authentic voice, integrity, adaptive capacity)",
       "url": "https://hbr.org/2002/09/crucibles-of-leadership",
@@ -3213,20 +3103,6 @@
         "Robert J. Thomas",
         "Article"
       ]
-    },
-    {
-      "@type": "VideoObject",
-      "name": "Shreyas Doshi: AI and Product Management (compilation of his videos on PM adapting to AI)",
-      "url": "https://www.youtube.com/watch?v=2M56QjV4nWw",
-      "datePublished": "2026-01-14",
-      "keywords": [
-        "People",
-        "Product Management",
-        "AI",
-        "Shreyas Doshi",
-        "Video"
-      ],
-      "archivedAt": "https://web.archive.org/web/20260116064948/https://www.youtube.com/watch?v=2M56QjV4nWw"
     },
     {
       "@type": "VideoObject",

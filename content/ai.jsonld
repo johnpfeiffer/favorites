@@ -1481,6 +1481,19 @@
         "Andrew Moore",
         "Podcast"
       ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Shreyas Doshi: AI and Product Management (compilation of his videos on PM adapting to AI)",
+      "url": "https://www.youtube.com/watch?v=2M56QjV4nWw",
+      "datePublished": "2026-01-14",
+      "keywords": [
+        "AI",
+        "Product Management",
+        "Shreyas Doshi",
+        "Video"
+      ],
+      "archivedAt": "https://web.archive.org/web/20260116064948/https://www.youtube.com/watch?v=2M56QjV4nWw"
     }
   ]
 }
