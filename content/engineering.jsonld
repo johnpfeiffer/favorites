@@ -2923,6 +2923,32 @@
         "Railway",
         "Podcast"
       ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "TestGuild: Automation Score Card Quiz (What's Your Score?) with Joe Colantonio",
+      "url": "https://testguild.com/automation-scorecard-scorequizz/",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/testguild-automation-podcast/id826722706?i=1000622821191",
+      "datePublished": "2023-07-30",
+      "keywords": [
+        "Engineering",
+        "Testing",
+        "Joe Colantonio",
+        "Podcast"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "name": "Intercom: Run Less Software - Tech Stack Philosophy",
+      "url": "https://www.intercom.com/blog/run-less-software/",
+      "datePublished": "2018-02-26",
+      "keywords": [
+        "Engineering",
+        "Intercom",
+        "Leadership",
+        "Blog"
+      ],
+      "archivedAt": "https://web.archive.org/web/20261121182748/https://www.intercom.com/blog/run-less-software"
     }
   ]
 }

@@ -986,6 +986,90 @@
         "Hugh Wimberly",
         "Podcast"
       ]
+    },
+    {
+      "@type": "BlogPosting",
+      "name": "Facebook's 'Aha' Moment Was Simpler Than You Think (Benn Stancil) - Product Market Fit and Retention",
+      "url": "https://mode.com/blog/facebook-aha-moment-simpler-than-you-think/",
+      "archivedAt": "https://web.archive.org/web/20260801182325/https://mode.com/blog/facebook-aha-moment-simpler-than-you-think/",
+      "datePublished": "2015-01-30",
+      "keywords": [
+        "Business",
+        "Product Management",
+        "Growth",
+        "Facebook",
+        "Blog"
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Y Combinator: How to Build an MVP with Michael Seibel (Startup School)",
+      "url": "https://www.ycombinator.com/library/Io-how-to-build-an-mvp",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/y-combinator/id1236907421?i=1000609019856",
+      "datePublished": "2023-04-14",
+      "keywords": [
+        "Business",
+        "Y Combinator",
+        "MVP",
+        "Startup",
+        "Michael Seibel",
+        "Video"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "name": "The Ultimate Guide to PRDs",
+      "url": "https://blog.academyofpm.com/p/prds",
+      "archivedAt": "https://web.archive.org/web/20260415100831/https://blog.academyofpm.com/p/prds",
+      "datePublished": "2023-11-27",
+      "keywords": [
+        "Business",
+        "Product Management",
+        "Documentation",
+        "Blog"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "name": "Reforge: How to Write a PRD That Actually Helps You Build Products (evolving PRDs)",
+      "url": "https://www.reforge.com/blog/evolving-product-requirement-documents",
+      "archivedAt": "https://web.archive.org/web/20250305053640/https://www.reforge.com/blog/evolving-product-requirement-documents",
+      "datePublished": "2022-11-08",
+      "keywords": [
+        "Business",
+        "Product Management",
+        "Documentation",
+        "Blog"
+      ]
+    },
+    {
+      "@type": "Article",
+      "name": "Lenny Rachitsky: A Three-Step Framework for Solving Product Problems (nail the problem statement first)",
+      "url": "https://uxdesign.cc/how-to-solve-problems-6bf14222e424",
+      "archivedAt": "https://web.archive.org/web/20250126185954/https://uxdesign.cc/how-to-solve-problems-6bf14222e424",
+      "datePublished": "2019-04-10",
+      "keywords": [
+        "Business",
+        "Product Management",
+        "Best Practices",
+        "Lenny Rachitsky",
+        "Airbnb",
+        "Article"
+      ]
+    },
+    {
+      "@type": "PodcastEpisode",
+      "name": "Lenny's Podcast: Good Strategy, Bad Strategy with Richard Rumelt",
+      "url": "https://www.lennysnewsletter.com/p/good-strategy-bad-strategy-richard",
+      "archivedAt": "https://podcasts.apple.com/us/podcast/lennys-podcast-product-career-growth/id1627920305?i=1000642377324",
+      "datePublished": "2024-01-21",
+      "keywords": [
+        "Business",
+        "Strategy",
+        "Product Management",
+        "Richard Rumelt",
+        "Podcast"
+      ]
     }
   ]
 }
